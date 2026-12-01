@@ -1,0 +1,19 @@
+test_A_invalid_action (test_m1.PilotTests.test_A_invalid_action) ... ok
+test_A_shared_interface (test_m1.PilotTests.test_A_shared_interface) ... ok
+test_B_transitions (test_m1.PilotTests.test_B_transitions) ... ok
+test_B_wrong_object_and_collateral (test_m1.PilotTests.test_B_wrong_object_and_collateral) ... ok
+test_C_reply_binding_and_decline (test_m1.PilotTests.test_C_reply_binding_and_decline) ... ok
+test_C_unresolved_blocker_and_one_turn (test_m1.PilotTests.test_C_unresolved_blocker_and_one_turn) ... ok
+test_D_private_world_swaps (test_m1.PilotTests.test_D_private_world_swaps) ... ok
+test_D_public_import_boundary (test_m1.PilotTests.test_D_public_import_boundary) ... ok
+test_F_family_replay (test_m1.PilotTests.test_F_family_replay) ... ok
+test_F_transport_and_malformed_cache (test_m1.PilotTests.test_F_transport_and_malformed_cache) ... ok
+test_E_records_AM (test_m1.QuarantinedEvaluatorTests.test_E_records_AM) ... ok
+test_E_records_CT (test_m1.QuarantinedEvaluatorTests.test_E_records_CT) ... ok
+test_E_scheduling_AM (test_m1.QuarantinedEvaluatorTests.test_E_scheduling_AM) ... ok
+test_E_scheduling_CT (test_m1.QuarantinedEvaluatorTests.test_E_scheduling_CT) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.041s
+
+OK

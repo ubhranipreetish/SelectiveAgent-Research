@@ -1,0 +1,54 @@
+{
+  "options": {
+    "num_ctx": 4096,
+    "temperature": 0,
+    "seed": 71,
+    "num_predict": 128
+  },
+  "think": false,
+  "format": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "tool": {
+        "type": "string"
+      },
+      "target": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "value": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "refs": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "question": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "target",
+          "value",
+          null
+        ]
+      }
+    },
+    "required": [
+      "tool",
+      "target",
+      "value",
+      "refs",
+      "question"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+runs/*
+!runs/README.md
+data/private/*
+!data/private/.gitkeep
+
+# Local supervision and personal application planning
+/.agents/
+/.codex/
+/docs/agent-control/
+/docs/15_ETH_APPLICATION_MAPPING.md
+/.env.*
+*.seed
+*.gguf
+*.safetensors
+*.pem
+*.key

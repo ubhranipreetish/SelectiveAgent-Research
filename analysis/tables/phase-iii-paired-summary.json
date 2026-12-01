@@ -1,0 +1,127 @@
+{
+  "scheduling": {
+    "arms": {
+      "G0": {
+        "candidate_supported_cases": 11,
+        "mean_generation_gap": 0.34375,
+        "mean_loss": 1.0,
+        "mean_selection_gap": 0.28125,
+        "mean_total_regret": 0.625,
+        "outcomes": {
+          "BAD": 2,
+          "EMPTY": 19,
+          "GOOD": 11
+        }
+      },
+      "G1": {
+        "candidate_supported_cases": 13,
+        "mean_generation_gap": 0.265625,
+        "mean_loss": 1.15625,
+        "mean_selection_gap": 0.515625,
+        "mean_total_regret": 0.78125,
+        "outcomes": {
+          "BAD": 4,
+          "EMPTY": 15,
+          "GOOD": 13
+        }
+      },
+      "G2": {
+        "candidate_supported_cases": 22,
+        "mean_generation_gap": 0.0,
+        "mean_loss": 0.40625,
+        "mean_selection_gap": 0.03125,
+        "mean_total_regret": 0.03125,
+        "outcomes": {
+          "EMPTY": 10,
+          "GOOD": 22
+        }
+      },
+      "G3": {
+        "candidate_supported_cases": 13,
+        "mean_generation_gap": 0.265625,
+        "mean_loss": 1.15625,
+        "mean_selection_gap": 0.515625,
+        "mean_total_regret": 0.78125,
+        "outcomes": {
+          "BAD": 4,
+          "EMPTY": 15,
+          "GOOD": 13
+        }
+      }
+    },
+    "environmental_supported_cases": 22,
+    "families": 16,
+    "guided_minus_generic_loss_counts": {
+      "0.0": 32
+    },
+    "outcome_disagreements": 0,
+    "retry_requests": {
+      "G1": 12,
+      "G3": 12
+    },
+    "route_disagreements": 0,
+    "sibling_cases": 32,
+    "triggered_with_positive_initial_gap": 8
+  },
+  "task_management": {
+    "arms": {
+      "G0": {
+        "candidate_supported_cases": 11,
+        "mean_generation_gap": 0.3671875,
+        "mean_loss": 0.796875,
+        "mean_selection_gap": 0.0546875,
+        "mean_total_regret": 0.421875,
+        "outcomes": {
+          "EMPTY": 21,
+          "GOOD": 11
+        }
+      },
+      "G1": {
+        "candidate_supported_cases": 15,
+        "mean_generation_gap": 0.2734375,
+        "mean_loss": 0.703125,
+        "mean_selection_gap": 0.0546875,
+        "mean_total_regret": 0.328125,
+        "outcomes": {
+          "EMPTY": 17,
+          "GOOD": 15
+        }
+      },
+      "G2": {
+        "candidate_supported_cases": 22,
+        "mean_generation_gap": 0.0,
+        "mean_loss": 0.40625,
+        "mean_selection_gap": 0.03125,
+        "mean_total_regret": 0.03125,
+        "outcomes": {
+          "EMPTY": 10,
+          "GOOD": 22
+        }
+      },
+      "G3": {
+        "candidate_supported_cases": 15,
+        "mean_generation_gap": 0.2734375,
+        "mean_loss": 0.703125,
+        "mean_selection_gap": 0.0546875,
+        "mean_total_regret": 0.328125,
+        "outcomes": {
+          "EMPTY": 17,
+          "GOOD": 15
+        }
+      }
+    },
+    "environmental_supported_cases": 22,
+    "families": 16,
+    "guided_minus_generic_loss_counts": {
+      "0.0": 32
+    },
+    "outcome_disagreements": 0,
+    "retry_requests": {
+      "G1": 16,
+      "G3": 16
+    },
+    "route_disagreements": 0,
+    "sibling_cases": 32,
+    "triggered_with_positive_initial_gap": 10
+  }
+}

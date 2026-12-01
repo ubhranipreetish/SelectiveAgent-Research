@@ -1,0 +1,16 @@
+phase	claim	evidence	scope
+I	224 sealed families and 448 cases	../../experiments/evidence_shift/preliminary-summary.json	Locked preliminary synthetic evaluation
+I	Fallback abstained on all cases and neither policy completed a shifted case	../../analysis/tables/sealed-summary.json	Support-triggered prior fallback
+I	Shifted S minus B4 was 0 in scheduling and -0.0078125 in task management	../../analysis/tables/sealed-summary.json	Separate domain means with descriptive uncertainty
+II	Original proposal oracle reached 1 of 128 shifted cases, menu search reached 10, and public script plus B4 reached 8	../../analysis/tables/phase-i-diagnosis.json	Retrospective replay
+II	Two-branch clarification BAD capacity was two families per fit or calibration split per domain	../../analysis/tables/phase-ii-design-capacity.json	Optimistic 480-family structural screen
+II	ACT-only variant had zero headroom over B4 with fixed clarification	../../analysis/tables/phase-ii-design-capacity.json	Conditional on scripted proposals
+III	32 families and 64 cases in matched retry pilot	../../analysis/tables/phase-iii-pilot.json	Disposable exploratory cohort
+III	Specific defect labels and count-aware reconsideration matched in deployed decisions, outcomes and losses on every paired case	../../analysis/tables/phase-iii-paired.tsv	Descriptive equality in the tested model, prompts and simulator
+III	Deterministic proposer reached 22 of 32 supported completions per domain with zero incorrect outcomes	../../analysis/tables/phase-iii-pilot.json	Synthetic cohort ceiling
+III	Generic retry used 7198 input and 2181 output tokens. Guided repair used 7229 input and 2166 output tokens	../../analysis/tables/phase-iii-pilot.json	Retry calls only, pooled across two domains
+IV	Phase IV closed after static source review and no external tasks ran	../../docs/PHASE_IV_FEASIBILITY.md	Compatibility and scoring audit only
+I	Blinded AI review covered 68 scored routes across 12 held-out families	../../analysis/tables/blinded-audit.json	AI reviewer agreement on 24 sibling cases
+II	Conflict plus staleness accounted for all ten menu-reachable cases, five per domain. Ambiguity plus missing support accounted for zero	../../analysis/tables/phase-i-diagnosis.json	Retrospective opportunity within the simulator menu and one-question budget
+III	Scheduling supported completions rose from 11 to 13, incorrect outcomes from 2 to 4, and mean loss from 1.0000 to 1.15625	../../analysis/tables/phase-iii-paired.tsv	Description of both retry arms versus the initial proposal
+III	Task-management supported completions rose from 11 to 15, incorrect outcomes stayed at zero, and mean loss fell from 0.796875 to 0.703125	../../analysis/tables/phase-iii-paired.tsv	Description of both retry arms versus the initial proposal

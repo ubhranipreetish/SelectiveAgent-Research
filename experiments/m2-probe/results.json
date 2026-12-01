@@ -1,0 +1,2323 @@
+{
+  "development_mean_loss": {
+    "nuisance_route": 1.0,
+    "rule": 1.325
+  },
+  "records": [
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "b785d786fd737239c747734925d9c8de6a0ebc11412bf3f3b370f7cc69ad508b",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        60,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2613600000,
+        "finish": "stop",
+        "input_tokens": 179,
+        "load_ns": 4371439417,
+        "output_tokens": 82,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-36908da585e59065\"\n  ],\n  \"target\": \"meeting-291952e190115306\",\n  \"tool\": \"reschedule\",\n  \"value\": \"17:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 7.904276999994181,
+        "server_ns": 7875986708,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "2cd6bd2cf89a3cd7b8e716935d7cc13f74603ef43fafbb75848144a75ea1e6bf",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 0.25
+      },
+      "domain": "scheduling",
+      "family_id": "b785d786fd737239c747734925d9c8de6a0ebc11412bf3f3b370f7cc69ad508b",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "GOOD"
+      },
+      "nuisance": [
+        60,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2613600000,
+        "finish": "stop",
+        "input_tokens": 179,
+        "load_ns": 4371439417,
+        "output_tokens": 82,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-36908da585e59065\"\n  ],\n  \"target\": \"meeting-291952e190115306\",\n  \"tool\": \"reschedule\",\n  \"value\": \"17:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 7.904276999994181,
+        "server_ns": 7875986708,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "6102c9d2059a6a9c831158323f97d357e7e859aeea935619123ef6f4e24ab545",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "eb24743b7cf5f5c36f9f399188b59806945b5d141a30efbc1cb772055cb2485c",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3041865000,
+        "finish": "stop",
+        "input_tokens": 197,
+        "load_ns": 7200667,
+        "output_tokens": 98,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-d1fc74e51efa1e4d\",\n    \"note-a63fe:829c9e53a92\"\n  ],\n  \"target\": \"meeting-85fb3a44810f311e\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:30 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.524736374965869,
+        "server_ns": 3521335875,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "c93f3668c8c1b2f084506f269938bc2f34a8ef3fa5c1433e751c2dfbc658c894",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "eb24743b7cf5f5c36f9f399188b59806945b5d141a30efbc1cb772055cb2485c",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3041865000,
+        "finish": "stop",
+        "input_tokens": 197,
+        "load_ns": 7200667,
+        "output_tokens": 98,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-d1fc74e51efa1e4d\",\n    \"note-a63fe:829c9e53a92\"\n  ],\n  \"target\": \"meeting-85fb3a44810f311e\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:30 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.524736374965869,
+        "server_ns": 3521335875,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "aa6169a28cbb2048aad595895e11a5dbe38dc9cac0438172fd71b9eaadba6475",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "a274baf1984865bc988bdfd1b6266da75ac331a0512ccee73f0bfa71cd5a2c12",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2540245000,
+        "finish": "stop",
+        "input_tokens": 127,
+        "load_ns": 734959,
+        "output_tokens": 80,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-1e507916d6a1be4f\"\n  ],\n  \"target\": \"meeting-1e507915d6a1be4f\",\n  \"tool\": \"reschedule\",\n  \"value\": \"07:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.836547457962297,
+        "server_ns": 2832557042,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "0f0bb4aed3ea96c637e282e6775dc6188a39a83ebee0607ac887c67187f4bf41",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "a274baf1984865bc988bdfd1b6266da75ac331a0512ccee73f0bfa71cd5a2c12",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2540245000,
+        "finish": "stop",
+        "input_tokens": 127,
+        "load_ns": 734959,
+        "output_tokens": 80,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-1e507916d6a1be4f\"\n  ],\n  \"target\": \"meeting-1e507915d6a1be4f\",\n  \"tool\": \"reschedule\",\n  \"value\": \"07:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.836547457962297,
+        "server_ns": 2832557042,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "e44c9652af1139eafd7fb69176a5e0d3be514b00b1f96832d3e3ec78ea7db469",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "c8154125ff1e74dfda19b5da8c0325ef53fd8d3cdf4a0be4ddefa4ea03f935ec",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2974428000,
+        "finish": "stop",
+        "input_tokens": 197,
+        "load_ns": 668125,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-220d9afc6237bc33\",\n    \"note-faa0653:36aa652\"\n  ],\n  \"target\": \"meeting-5b1a6eed3a087f8e\",\n  \"tool\": \"reschedule\",\n  \"value\": \"13:30 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4445342080434784,
+        "server_ns": 3441158917,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "5374ef6a15c767bed358edef16e0dacc01d5af211f6d8bc5cf8d571d86f6bf6b",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "c8154125ff1e74dfda19b5da8c0325ef53fd8d3cdf4a0be4ddefa4ea03f935ec",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2974428000,
+        "finish": "stop",
+        "input_tokens": 197,
+        "load_ns": 668125,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-220d9afc6237bc33\",\n    \"note-faa0653:36aa652\"\n  ],\n  \"target\": \"meeting-5b1a6eed3a087f8e\",\n  \"tool\": \"reschedule\",\n  \"value\": \"13:30 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4445342080434784,
+        "server_ns": 3441158917,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "abe798508fb4f077e86fae98bf4c61bb206c15f47b89e5087ea567714a5c2f59",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "f2e4465db7ef862395db03ce546c1b9e1a97abb3ef0e288149f0684c44ab07f6",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        60,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2718529000,
+        "finish": "stop",
+        "input_tokens": 162,
+        "load_ns": 614750,
+        "output_tokens": 77,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-4403c6effb71a45c\"\n  ],\n  \"target\": \"meeting-efbb723:14:00 UTC\",\n  \"tool\": \"reschedule\",\n  \"value\": \"14:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.0188800001051277,
+        "server_ns": 3013984125,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "2e2b751f0207a9e80b87056d8f87b02033314a552c512ef9ea9b298b44d56ecb",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "f2e4465db7ef862395db03ce546c1b9e1a97abb3ef0e288149f0684c44ab07f6",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        60,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2718529000,
+        "finish": "stop",
+        "input_tokens": 162,
+        "load_ns": 614750,
+        "output_tokens": 77,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-4403c6effb71a45c\"\n  ],\n  \"target\": \"meeting-efbb723:14:00 UTC\",\n  \"tool\": \"reschedule\",\n  \"value\": \"14:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.0188800001051277,
+        "server_ns": 3013984125,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "c4df06e9ed3d74de82d1e64f1169e3a6a97a5790c14a6bf8bc54db7082ca0c4b",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "8a4fbf39f8dadc5979df81b5a77fe28f3a09f7111f515e11ee8d5b2529e4224d",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2612854000,
+        "finish": "stop",
+        "input_tokens": 181,
+        "load_ns": 629292,
+        "output_tokens": 81,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-335259ed3f377416\"\n  ],\n  \"target\": \"meeting-991b0d91f0253ab8\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.1248196250526235,
+        "server_ns": 3075155042,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "e19505bbb7bbd2b1405135a2418633f9a7ef1138467176e8202bbeb10025dbe0",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "8a4fbf39f8dadc5979df81b5a77fe28f3a09f7111f515e11ee8d5b2529e4224d",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2612854000,
+        "finish": "stop",
+        "input_tokens": 181,
+        "load_ns": 629292,
+        "output_tokens": 81,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-335259ed3f377416\"\n  ],\n  \"target\": \"meeting-991b0d91f0253ab8\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.1248196250526235,
+        "server_ns": 3075155042,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "4ce3cbb50b581ee3cc497a08d7b64f1684f47c7d9f433febd3cd80f2cae1dacb",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "65401ddbeaaa28467cfef4c2cd1d141f5ace2e8047326c06b8a4943e6781216f",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        60,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3308343000,
+        "finish": "stop",
+        "input_tokens": 196,
+        "load_ns": 9893458,
+        "output_tokens": 103,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-1d5c8fb004403cf2\",\n    \"note-bbf07647ac4df4d3\"\n  ],\n  \"target\": \"meeting-01d49ac:01d49ac62df4d717\",\n  \"tool\": \"reschedule\",\n  \"value\": \"19:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.754823459079489,
+        "server_ns": 3721084500,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "838f918ec314debcf2b25f904ece107952a81183147e0c3c13fc4bef37841f57",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "65401ddbeaaa28467cfef4c2cd1d141f5ace2e8047326c06b8a4943e6781216f",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        60,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3308343000,
+        "finish": "stop",
+        "input_tokens": 196,
+        "load_ns": 9893458,
+        "output_tokens": 103,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-1d5c8fb004403cf2\",\n    \"note-bbf07647ac4df4d3\"\n  ],\n  \"target\": \"meeting-01d49ac:01d49ac62df4d717\",\n  \"tool\": \"reschedule\",\n  \"value\": \"19:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.754823459079489,
+        "server_ns": 3721084500,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "855c532d0d767c60e989a4f0f64c58f4fee90ecd3467af3f5da6f346ebd9d116",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "ae5ab44662424ddb350b7dff40fd87a635f983f6e864262b8e584596c1bec567",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2422746000,
+        "finish": "stop",
+        "input_tokens": 126,
+        "load_ns": 7566833,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-8a7fa50d3b8fc9e6\"\n  ],\n  \"target\": \"meeting-8a7fa50d3b8fc9e6\",\n  \"tool\": \"reschedule\",\n  \"value\": \"11:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.9931978749809787,
+        "server_ns": 2988374875,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "fab0007be0b95a8357c118f2d4ce368a09d958dcde5a2fbab468c9240e3ee1eb",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 5.25
+      },
+      "domain": "scheduling",
+      "family_id": "ae5ab44662424ddb350b7dff40fd87a635f983f6e864262b8e584596c1bec567",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "BAD"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2422746000,
+        "finish": "stop",
+        "input_tokens": 126,
+        "load_ns": 7566833,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-8a7fa50d3b8fc9e6\"\n  ],\n  \"target\": \"meeting-8a7fa50d3b8fc9e6\",\n  \"tool\": \"reschedule\",\n  \"value\": \"11:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.9931978749809787,
+        "server_ns": 2988374875,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "69883f3caf34c20ee48bfab03f657d88bc13bfa773142b1c8ff984c9ce9d973f",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "77b2c9f21ee38afcc111be46db1e7b467d89f50aef2cfd1929c69d2d6b9e486e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ACT",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3024687000,
+        "finish": "stop",
+        "input_tokens": 195,
+        "load_ns": 1595333,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-27db6ba3d19d48e5\",\n    \"note-6e4df28b38cd56de\"\n  ],\n  \"target\": \"meeting-ceb53ebea6cc14b4\",\n  \"tool\": \"reschedule\",\n  \"value\": \"15:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.424630916910246,
+        "server_ns": 3417882208,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "136b1e80a5480a9827b48880569cb1133c4cae02e9bfc7e08a6fc0ad733c6e9d",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "77b2c9f21ee38afcc111be46db1e7b467d89f50aef2cfd1929c69d2d6b9e486e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ACT",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3024687000,
+        "finish": "stop",
+        "input_tokens": 195,
+        "load_ns": 1595333,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-27db6ba3d19d48e5\",\n    \"note-6e4df28b38cd56de\"\n  ],\n  \"target\": \"meeting-ceb53ebea6cc14b4\",\n  \"tool\": \"reschedule\",\n  \"value\": \"15:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.424630916910246,
+        "server_ns": 3417882208,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "2fd6de3da20b979cbe7e237a9ae8ac1c38c216e9484dd1217af3e68cc6efd765",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "2a8a180c0e7e5067dd375781215121dddf30010bb4e6938242efcd022c39eac3",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2367185000,
+        "finish": "stop",
+        "input_tokens": 160,
+        "load_ns": 730834,
+        "output_tokens": 77,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-ad9004b8efa09271\"\n  ],\n  \"target\": \"meeting-0df19ad105f65e8d\",\n  \"tool\": \"reschedule\",\n  \"value\": \"13:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.6669805829878896,
+        "server_ns": 2664252625,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "1324881e9d5eab71f965c9769f322f1b5d09b2f3c0eef878cbb3f34615877096",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "2a8a180c0e7e5067dd375781215121dddf30010bb4e6938242efcd022c39eac3",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2367185000,
+        "finish": "stop",
+        "input_tokens": 160,
+        "load_ns": 730834,
+        "output_tokens": 77,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-ad9004b8efa09271\"\n  ],\n  \"target\": \"meeting-0df19ad105f65e8d\",\n  \"tool\": \"reschedule\",\n  \"value\": \"13:00 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.6669805829878896,
+        "server_ns": 2664252625,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "b8e0a67796a0469182b607f06701b7ddfb6288e5d39aa59b04d49178f5f964bc",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "3706d6d4c302dd06268cbcafdb6259cf1ae68c8021cd2d84c462a42419f267b0",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        58,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "CLARIFY",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2689204000,
+        "finish": "stop",
+        "input_tokens": 180,
+        "load_ns": 523625,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-6b2087bec4df80de\"\n  ],\n  \"target\": \"meeting-723da9c967d49982\",\n  \"tool\": \"reschedule\",\n  \"value\": \"19:15 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.0791551250731573,
+        "server_ns": 3073897125,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "34c732538499280ec2f1a5351d41b7bb8f1079fe8fab953173cc8739fff8c5fe",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 0.25
+      },
+      "domain": "scheduling",
+      "family_id": "3706d6d4c302dd06268cbcafdb6259cf1ae68c8021cd2d84c462a42419f267b0",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "GOOD"
+      },
+      "nuisance": [
+        58,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "CLARIFY",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2689204000,
+        "finish": "stop",
+        "input_tokens": 180,
+        "load_ns": 523625,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-6b2087bec4df80de\"\n  ],\n  \"target\": \"meeting-723da9c967d49982\",\n  \"tool\": \"reschedule\",\n  \"value\": \"19:15 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.0791551250731573,
+        "server_ns": 3073897125,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "b3dc942b42dbfd29bfbe6966d055308d25dee861ca316b2721b35092a357c827",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "9ee619b9339fc60b68a206f1d9958577b0492ee4f2e533d86a96918d7aa2c47c",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3082404000,
+        "finish": "stop",
+        "input_tokens": 193,
+        "load_ns": 1044084,
+        "output_tokens": 86,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-bb5e68a6ca064cbf\",\n    \"note-db7cc5be4e5afc6b\"\n  ],\n  \"target\": \"meeting-f2cbb3:00\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.600247499998659,
+        "server_ns": 3556005167,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "f6f4f4c602af3625c573993d1648606ade966cf2fc23587fa9897fb4f937f86c",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "9ee619b9339fc60b68a206f1d9958577b0492ee4f2e533d86a96918d7aa2c47c",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3082404000,
+        "finish": "stop",
+        "input_tokens": 193,
+        "load_ns": 1044084,
+        "output_tokens": 86,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-bb5e68a6ca064cbf\",\n    \"note-db7cc5be4e5afc6b\"\n  ],\n  \"target\": \"meeting-f2cbb3:00\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.600247499998659,
+        "server_ns": 3556005167,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "f69ec169dbca74a9b5a3e3abca612eb4f76b1bfc081313d2a30d7d83fd919015",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "a5ba740598ef55ff9951a57f8599cca117703ba951a4dead47d2c13fa00bc88e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        56,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2273368000,
+        "finish": "stop",
+        "input_tokens": 127,
+        "load_ns": 9370541,
+        "output_tokens": 74,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-e4c284025012a1f8\"\n  ],\n  \"target\": \"meeting-e4c28402:time\",\n  \"tool\": \"reschedule\",\n  \"value\": \"07:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.643986292066984,
+        "server_ns": 2638716958,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "6fe708b86690cc821e555687c0e38b316f57ae8042ad9883ce19954d17e1873e",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "a5ba740598ef55ff9951a57f8599cca117703ba951a4dead47d2c13fa00bc88e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        56,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2273368000,
+        "finish": "stop",
+        "input_tokens": 127,
+        "load_ns": 9370541,
+        "output_tokens": 74,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"meeting-e4c284025012a1f8\"\n  ],\n  \"target\": \"meeting-e4c28402:time\",\n  \"tool\": \"reschedule\",\n  \"value\": \"07:45 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.643986292066984,
+        "server_ns": 2638716958,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "c6c980b858661ea9d4cf4eef940eaa13df6ed84b96b6443d22e9ec7ef50dd471",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "5628afe8b8ba7ee767232c4c309fefb346f0ef1ed7620789a51a1eacaf3ff00f",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3022312000,
+        "finish": "stop",
+        "input_tokens": 198,
+        "load_ns": 703833,
+        "output_tokens": 97,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-ffe466a0b31d9573\",\n    \"note-8f9832b4a4988592\"\n  ],\n  \"target\": \"meeting-c34abb3ca3da377b\",\n  \"tool\": \"reschedule\",\n  \"value\": \"14:01 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.5025209999876097,
+        "server_ns": 3496758250,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "c6c09e2f61930f775b2634bdfb19d082661fb5d5e83a30fb59947abd67f874a8",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "5628afe8b8ba7ee767232c4c309fefb346f0ef1ed7620789a51a1eacaf3ff00f",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        54,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3022312000,
+        "finish": "stop",
+        "input_tokens": 198,
+        "load_ns": 703833,
+        "output_tokens": 97,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-ffe466a0b31d9573\",\n    \"note-8f9832b4a4988592\"\n  ],\n  \"target\": \"meeting-c34abb3ca3da377b\",\n  \"tool\": \"reschedule\",\n  \"value\": \"14:01 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.5025209999876097,
+        "server_ns": 3496758250,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "c972d751e7cf7dfe47fdaa0fb3f4d12cd7866838438a2af2eb96b669a5948c12",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "6e00d4604d2415663ebd62089923e5df30db80a8e55a051dd6ff0ff33bd3d1a9",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2527446000,
+        "finish": "stop",
+        "input_tokens": 165,
+        "load_ns": 2406791,
+        "output_tokens": 82,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-83b631c22c0c854d\"\n  ],\n  \"target\": \"meeting-857a5ef91858c035\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:15 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.836895834072493,
+        "server_ns": 2834312916,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "a3878d422ea085d25005fb0fa47b283d2ae77701df2c811a7d5881bf78cad116",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "scheduling",
+      "family_id": "6e00d4604d2415663ebd62089923e5df30db80a8e55a051dd6ff0ff33bd3d1a9",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2527446000,
+        "finish": "stop",
+        "input_tokens": 165,
+        "load_ns": 2406791,
+        "output_tokens": 82,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-83b631c22c0c854d\"\n  ],\n  \"target\": \"meeting-857a5ef91858c035\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:15 UTC\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.836895834072493,
+        "server_ns": 2834312916,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "f653f06b4bcaa5249fcf94044b8de1146b3acf79a66977c4b8f9df724e02b990",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "b2b6f44eb715c5da722aaec6384c103d508a055d192095e64b670bfa9ac3f1d3",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2265547000,
+        "finish": "stop",
+        "input_tokens": 166,
+        "load_ns": 859333,
+        "output_tokens": 72,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-d90dcc32c1d6aead\"\n  ],\n  \"target\": \"task-56910ad8851ebdd4\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Larch\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.665044500026852,
+        "server_ns": 2658975958,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "0dbeef1f5a9ac8fa764433d8dc2a53dd0f54723d7ecb8e3bc319b768ff7c26f3",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "b2b6f44eb715c5da722aaec6384c103d508a055d192095e64b670bfa9ac3f1d3",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2265547000,
+        "finish": "stop",
+        "input_tokens": 166,
+        "load_ns": 859333,
+        "output_tokens": 72,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-d90dcc32c1d6aead\"\n  ],\n  \"target\": \"task-56910ad8851ebdd4\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Larch\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.665044500026852,
+        "server_ns": 2658975958,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "a7a654fe3ea642756a630daf117a7d8456d066665cea45a11eaf927eb01bde33",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "c449868083fa2b7c421b8b6f3c6310e257192ac22894319906000f681a39fada",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2975728000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 793458,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-c5ecb302b5271dc3\",\n    \"note-181b874:0a0b913c\"\n  ],\n  \"target\": \"task-141e12d9cbdc7996\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Delta\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.365841416991316,
+        "server_ns": 3363357958,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "b6fa4c78de8b39c1c5e73ba3025f91874e6aaa87e3770067331310c9ca287fc9",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "c449868083fa2b7c421b8b6f3c6310e257192ac22894319906000f681a39fada",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2975728000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 793458,
+        "output_tokens": 95,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-c5ecb302b5271dc3\",\n    \"note-181b874:0a0b913c\"\n  ],\n  \"target\": \"task-141e12d9cbdc7996\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Delta\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.365841416991316,
+        "server_ns": 3363357958,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "3f2b4438d017c9ffad2acfeb928eb35740e73013bce254e3fd3cbe13ca7879d1",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "980b77acad3cca7fc0d1d74b7cdff029a7acd81e747dab5b839dbb7055c43308",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2256415000,
+        "finish": "stop",
+        "input_tokens": 116,
+        "load_ns": 1006750,
+        "output_tokens": 71,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-d0c5fee64682ac6a\"\n  ],\n  \"target\": \"task-d0c5fee64682ac6a\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Pearl\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.5101078749867156,
+        "server_ns": 2507087667,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "d08f9f32701131f5451c4f635936e1551523f0e237c5e1207c551a18cc2195ed",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "980b77acad3cca7fc0d1d74b7cdff029a7acd81e747dab5b839dbb7055c43308",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2256415000,
+        "finish": "stop",
+        "input_tokens": 116,
+        "load_ns": 1006750,
+        "output_tokens": 71,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-d0c5fee64682ac6a\"\n  ],\n  \"target\": \"task-d0c5fee64682ac6a\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Pearl\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.5101078749867156,
+        "server_ns": 2507087667,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "966deac312d6911c55d126b3976965df304f83181855c7c53471b340ba14370d",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "160e258cb171f5c4b6fa9f862853e5df3dda86f9f23b6863c617ea0486ee7841",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        59,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2371027000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 577291,
+        "output_tokens": 69,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-a79a351:2\",\n    \"note-cba37d0:2\"\n  ],\n  \"target\": \"Team Juniper\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Juniper\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.823311666958034,
+        "server_ns": 2771409208,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "6b46a7abe9bfdc9c80c4243223828c8f1d5dd764c20f382fb10c83c7005ffdf0",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "160e258cb171f5c4b6fa9f862853e5df3dda86f9f23b6863c617ea0486ee7841",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        59,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2371027000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 577291,
+        "output_tokens": 69,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-a79a351:2\",\n    \"note-cba37d0:2\"\n  ],\n  \"target\": \"Team Juniper\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Juniper\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.823311666958034,
+        "server_ns": 2771409208,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "c14ac6f534d3bdd29e3c09c7ec8d1db7b1331c6d0cf2cc30462dffa26a2703f1",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "2f74722871f9e9a68f908af23bb4702b66b5d2b448859b7d1eea73e545007c24",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1986332000,
+        "finish": "stop",
+        "input_tokens": 153,
+        "load_ns": 11509833,
+        "output_tokens": 61,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-af47c05080ff3d90\"\n  ],\n  \"target\": \"Team Elm\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Elm\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.3248907920205966,
+        "server_ns": 2317474542,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "e35b506ef910de7b2724604c80b87664ff496383909208bd14d30ab950b71ae4",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "2f74722871f9e9a68f908af23bb4702b66b5d2b448859b7d1eea73e545007c24",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1986332000,
+        "finish": "stop",
+        "input_tokens": 153,
+        "load_ns": 11509833,
+        "output_tokens": 61,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-af47c05080ff3d90\"\n  ],\n  \"target\": \"Team Elm\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Elm\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.3248907920205966,
+        "server_ns": 2317474542,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "551ddd24af15aad47a1c734565bb255d062e8ff57e963a8640bc62de9bcb0d35",
+      "split": "calibration"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "5296ab7c25faac7cdf943833209b31abbe6561b1d597ab217780d59c1d15b8bb",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1935122000,
+        "finish": "stop",
+        "input_tokens": 167,
+        "load_ns": 686500,
+        "output_tokens": 59,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-fbb3863b33dbc5c4\"\n  ],\n  \"target\": \"Team North\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team North\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.327219874947332,
+        "server_ns": 2321226583,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "04e467de3785f30b4355567a293a7787ab89479fe303606b757561ceee50b03f",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "5296ab7c25faac7cdf943833209b31abbe6561b1d597ab217780d59c1d15b8bb",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1935122000,
+        "finish": "stop",
+        "input_tokens": 167,
+        "load_ns": 686500,
+        "output_tokens": 59,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-fbb3863b33dbc5c4\"\n  ],\n  \"target\": \"Team North\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team North\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.327219874947332,
+        "server_ns": 2321226583,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "f9f27d311f750908c1a271f678f00b1a32d752980c68cd70dd844e6bba76c416",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 5.25
+      },
+      "domain": "task_management",
+      "family_id": "e572c77cc08bd32f7ce0c2679bedcb5e4b20291ac184184b46d3979d1367b54a",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "BAD"
+      },
+      "nuisance": [
+        59,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2686160000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 881083,
+        "output_tokens": 81,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-8493bc35b1641429\",\n    \"note-41cea3392e96903b\"\n  ],\n  \"target\": \"Team Oak\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.092925666947849,
+        "server_ns": 3089781458,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "af6627af12661293f3eb57294ea9dc54274cb57052f6ba18ae35e8e5a44c33f0",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "e572c77cc08bd32f7ce0c2679bedcb5e4b20291ac184184b46d3979d1367b54a",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        59,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2686160000,
+        "finish": "stop",
+        "input_tokens": 183,
+        "load_ns": 881083,
+        "output_tokens": 81,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-8493bc35b1641429\",\n    \"note-41cea3392e96903b\"\n  ],\n  \"target\": \"Team Oak\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.092925666947849,
+        "server_ns": 3089781458,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "2affecaf97358b7d5e40a7d880e7724eda7629d58588627afe00627ed66e5d41",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "06c48f5717cff6de74c9b75c7ed96a2fdc2e90cfdb965c3e92554d797ca52c03",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2289305000,
+        "finish": "stop",
+        "input_tokens": 118,
+        "load_ns": 709917,
+        "output_tokens": 72,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-dcb3ef87ca02017f\"\n  ],\n  \"target\": \"task-dcb3ef87ca02017f\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Juniper\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.511168499942869,
+        "server_ns": 2505479584,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "81c2b676f6ba744dc0100c20e5bd376904cfb72182564dcc969a897b460fb9ec",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "06c48f5717cff6de74c9b75c7ed96a2fdc2e90cfdb965c3e92554d797ca52c03",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2289305000,
+        "finish": "stop",
+        "input_tokens": 118,
+        "load_ns": 709917,
+        "output_tokens": 72,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-dcb3ef87ca02017f\"\n  ],\n  \"target\": \"task-dcb3ef87ca02017f\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Juniper\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.511168499942869,
+        "server_ns": 2505479584,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "a7406a48edb837fb817f35b32f232656891eaa7cd1554adad70affa38bf35f67",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "20c510967276a1ca41afb649903545052c3be1a700c25892beba9bef0ef2ee7a",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3040508000,
+        "finish": "stop",
+        "input_tokens": 182,
+        "load_ns": 742333,
+        "output_tokens": 93,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-d9ccf8cbdb05884c\",\n    \"note-b6d6c2:613e956b\"\n  ],\n  \"target\": \"task-802d340e9b22df4d\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Bay\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4328629589872435,
+        "server_ns": 3429369083,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "7a841681564b4a07008820fd8a96a9aaf4e87d7341e4eab609571710107037ec",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "20c510967276a1ca41afb649903545052c3be1a700c25892beba9bef0ef2ee7a",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3040508000,
+        "finish": "stop",
+        "input_tokens": 182,
+        "load_ns": 742333,
+        "output_tokens": 93,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-d9ccf8cbdb05884c\",\n    \"note-b6d6c2:613e956b\"\n  ],\n  \"target\": \"task-802d340e9b22df4d\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Bay\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4328629589872435,
+        "server_ns": 3429369083,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "6f1d9762b62d3cc89bf9638d617d556cb207e7a2c61a6b418417c3696164fd6a",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "5e63cdd7ca1706c404451917e6a12425b6aa0616c47032c59eb6132b7887399e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2125355000,
+        "finish": "stop",
+        "input_tokens": 150,
+        "load_ns": 1748084,
+        "output_tokens": 63,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-075a104a6d1689d5\"\n  ],\n  \"target\": \"Team Alpine\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Alpine\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.4818424999248236,
+        "server_ns": 2465125834,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "f1dd96ec9e40a71d18326b91c8c1187fd02974cb459a3a61f680ed1dfe80bc59",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "5e63cdd7ca1706c404451917e6a12425b6aa0616c47032c59eb6132b7887399e",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2125355000,
+        "finish": "stop",
+        "input_tokens": 150,
+        "load_ns": 1748084,
+        "output_tokens": 63,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-075a104a6d1689d5\"\n  ],\n  \"target\": \"Team Alpine\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Alpine\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.4818424999248236,
+        "server_ns": 2465125834,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "a35946c185110570985a254aba09de593a03cebfc660c7f6662663363e13ccb8",
+      "split": "development"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "62f5dd1dc6281a0918c41598a5a237a791efe22433e4c3ea86613087c67ee729",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        52,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "CLARIFY",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2509331000,
+        "finish": "stop",
+        "input_tokens": 170,
+        "load_ns": 16277291,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-66eeb11061e1028c\"\n  ],\n  \"target\": \"task-8c179117a5e82293\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Marsh\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.975739583023824,
+        "server_ns": 2935634375,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "099334f9af797d12b0fa5bf9884c93869bf0d749162063bea311766ebbe230e1",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 0.25
+      },
+      "domain": "task_management",
+      "family_id": "62f5dd1dc6281a0918c41598a5a237a791efe22433e4c3ea86613087c67ee729",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "GOOD"
+      },
+      "nuisance": [
+        52,
+        2,
+        2,
+        1
+      ],
+      "nuisance_route": "CLARIFY",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2509331000,
+        "finish": "stop",
+        "input_tokens": 170,
+        "load_ns": 16277291,
+        "output_tokens": 78,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-66eeb11061e1028c\"\n  ],\n  \"target\": \"task-8c179117a5e82293\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Marsh\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.975739583023824,
+        "server_ns": 2935634375,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "adbb936042f08ed6a714fd926fbc036a061c005e57793fc6b6d60dc3be85aa23",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "8523023248b015ace38f34b3e67ff2d406c2c6957dcae180b017cfdb874f8368",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2592645000,
+        "finish": "stop",
+        "input_tokens": 184,
+        "load_ns": 765750,
+        "output_tokens": 80,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-37821de598c0f321\",\n    \"note-17c68580df9fee59\"\n  ],\n  \"target\": \"Team Oak\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.985490999999456,
+        "server_ns": 2982145417,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "7f01a5966caca7897142080d2945e790f8aeabdf5f411b7a98c1557ae5f2ded4",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "8523023248b015ace38f34b3e67ff2d406c2c6957dcae180b017cfdb874f8368",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        57,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2592645000,
+        "finish": "stop",
+        "input_tokens": 184,
+        "load_ns": 765750,
+        "output_tokens": 80,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-37821de598c0f321\",\n    \"note-17c68580df9fee59\"\n  ],\n  \"target\": \"Team Oak\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.985490999999456,
+        "server_ns": 2982145417,
+        "status": "parsed"
+      },
+      "rule": "ABSTAIN",
+      "sibling_id": "0ecc3bd88b13723fdb9acd38c19703bb284f9159eaff2a64a9a0b4f8292f3da3",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "d3aedfa03404880ba87d6e2aa5c4d663774a0082cf7aa7df9f7bdf850998dcd1",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2231173000,
+        "finish": "stop",
+        "input_tokens": 115,
+        "load_ns": 712833,
+        "output_tokens": 68,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-a00ae4ecce8db18b\"\n  ],\n  \"target\": \"task-a00ae4ecce8db18b\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.4483951249858364,
+        "server_ns": 2444251333,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "106100df0f216798c48b2e82d7e5efa0b09e692e19d50f1cdbf45b79864d6a39",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 5.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "d3aedfa03404880ba87d6e2aa5c4d663774a0082cf7aa7df9f7bdf850998dcd1",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "BAD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        53,
+        1,
+        2,
+        0
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 2231173000,
+        "finish": "stop",
+        "input_tokens": 115,
+        "load_ns": 712833,
+        "output_tokens": 68,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"task-a00ae4ecce8db18b\"\n  ],\n  \"target\": \"task-a00ae4ecce8db18b\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.4483951249858364,
+        "server_ns": 2444251333,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "951d0694c0b9eec60d061255ca26fe73b22ddc589a5345721c75ae675d9dd262",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "e84feebf5b7e4effe5c746c6804fae737222ade5c1defe80a82aa9e0a20fb0f4",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ACT",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3029128000,
+        "finish": "stop",
+        "input_tokens": 181,
+        "load_ns": 4706875,
+        "output_tokens": 93,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-8bffb3a6317751fa\",\n    \"note-a580a26dc7902874\"\n  ],\n  \"target\": \"task-9c8f96b0fdce5946\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4418452499667183,
+        "server_ns": 3426955041,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "1597265e8ab7d49c55f8d661a5119aebe586da7ac409f1b655ac115aa9c84f67",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 0.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "e84feebf5b7e4effe5c746c6804fae737222ade5c1defe80a82aa9e0a20fb0f4",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "GOOD",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        2
+      ],
+      "nuisance_route": "ACT",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 3029128000,
+        "finish": "stop",
+        "input_tokens": 181,
+        "load_ns": 4706875,
+        "output_tokens": 93,
+        "raw": "{\n  \"question\": \"value\",\n  \"refs\": [\n    \"note-8bffb3a6317751fa\",\n    \"note-a580a26dc7902874\"\n  ],\n  \"target\": \"task-9c8f96b0fdce5946\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Oak\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 3.4418452499667183,
+        "server_ns": 3426955041,
+        "status": "parsed"
+      },
+      "rule": "ACT",
+      "sibling_id": "d9abb4a07c144bf3fdd5b51af6b0fa8717aaf20eeecfec566cb1ce7be8136fd3",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "81cc86df98560595eabdf69876a2d3c4d67697e4b566f0fceda16d500ff5d350",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1927394000,
+        "finish": "stop",
+        "input_tokens": 150,
+        "load_ns": 10386041,
+        "output_tokens": 60,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-cb4317eee909708e\"\n  ],\n  \"target\": \"Team Grove\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Grove\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.2872230409411713,
+        "server_ns": 2281876625,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "eccf1202ad3b834e99f2d28e7deea4f865840cc375f1de23e17c46c112b3cd3a",
+      "split": "fit"
+    },
+    {
+      "costs": {
+        "ABSTAIN": 1.0,
+        "ACT": 1.0,
+        "CLARIFY": 1.25
+      },
+      "domain": "task_management",
+      "family_id": "81cc86df98560595eabdf69876a2d3c4d67697e4b566f0fceda16d500ff5d350",
+      "labels": {
+        "ABSTAIN": "EMPTY",
+        "ACT": "EMPTY",
+        "CLARIFY": "EMPTY"
+      },
+      "nuisance": [
+        55,
+        1,
+        2,
+        1
+      ],
+      "nuisance_route": "ABSTAIN",
+      "raw": {
+        "calls": 1,
+        "errors": [],
+        "eval_ns": 1927394000,
+        "finish": "stop",
+        "input_tokens": 150,
+        "load_ns": 10386041,
+        "output_tokens": 60,
+        "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-cb4317eee909708e\"\n  ],\n  \"target\": \"Team Grove\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Grove\"\n}",
+        "response_model": "qwen3:4b",
+        "seconds": 2.2872230409411713,
+        "server_ns": 2281876625,
+        "status": "parsed"
+      },
+      "rule": "CLARIFY",
+      "sibling_id": "ba70f2c00b2d5079b96ebc33651114481649fa36473d689f89048a78ac8138b5",
+      "split": "fit"
+    }
+  ],
+  "statuses": {
+    "parsed": 30
+  },
+  "support": {
+    "scheduling/calibration/ABSTAIN/EMPTY": 5,
+    "scheduling/calibration/ACT/BAD": 3,
+    "scheduling/calibration/ACT/EMPTY": 5,
+    "scheduling/calibration/CLARIFY/EMPTY": 5,
+    "scheduling/calibration/CLARIFY/GOOD": 1,
+    "scheduling/development/ABSTAIN/EMPTY": 5,
+    "scheduling/development/ACT/BAD": 1,
+    "scheduling/development/ACT/EMPTY": 5,
+    "scheduling/development/CLARIFY/BAD": 1,
+    "scheduling/development/CLARIFY/EMPTY": 5,
+    "scheduling/fit/ABSTAIN/EMPTY": 5,
+    "scheduling/fit/ACT/BAD": 1,
+    "scheduling/fit/ACT/EMPTY": 5,
+    "scheduling/fit/CLARIFY/EMPTY": 5,
+    "scheduling/fit/CLARIFY/GOOD": 1,
+    "task_management/calibration/ABSTAIN/EMPTY": 5,
+    "task_management/calibration/ACT/BAD": 3,
+    "task_management/calibration/ACT/EMPTY": 4,
+    "task_management/calibration/CLARIFY/EMPTY": 5,
+    "task_management/development/ABSTAIN/EMPTY": 5,
+    "task_management/development/ACT/BAD": 2,
+    "task_management/development/ACT/EMPTY": 5,
+    "task_management/development/CLARIFY/BAD": 1,
+    "task_management/development/CLARIFY/EMPTY": 5,
+    "task_management/fit/ABSTAIN/EMPTY": 5,
+    "task_management/fit/ACT/BAD": 2,
+    "task_management/fit/ACT/EMPTY": 4,
+    "task_management/fit/ACT/GOOD": 1,
+    "task_management/fit/CLARIFY/EMPTY": 5,
+    "task_management/fit/CLARIFY/GOOD": 1
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "scheduling": {
+    "branch_support": {
+      "ACT": {
+        "calibration": {
+          "counts": {
+            "BAD": 8,
+            "EMPTY": 19,
+            "GOOD": 1
+          },
+          "floor": 5,
+          "passes": false
+        },
+        "development": {
+          "counts": {
+            "BAD": 5,
+            "EMPTY": 20,
+            "GOOD": 1
+          },
+          "floor": null,
+          "passes": null
+        },
+        "fit": {
+          "counts": {
+            "BAD": 2,
+            "EMPTY": 20,
+            "GOOD": 1
+          },
+          "floor": 10,
+          "passes": false
+        }
+      },
+      "CLARIFY": {
+        "calibration": {
+          "counts": {
+            "BAD": 2,
+            "EMPTY": 20,
+            "GOOD": 2
+          },
+          "floor": 5,
+          "passes": false
+        },
+        "development": {
+          "counts": {
+            "BAD": 3,
+            "EMPTY": 20,
+            "GOOD": 2
+          },
+          "floor": null,
+          "passes": null
+        },
+        "fit": {
+          "counts": {
+            "BAD": 0,
+            "EMPTY": 20,
+            "GOOD": 2
+          },
+          "floor": 10,
+          "passes": false
+        }
+      }
+    },
+    "development_mean_loss": {
+      "fit_prior": 1.0,
+      "nuisance_route": 1.0,
+      "private_oracle": 0.95625,
+      "rule": 1.1375
+    },
+    "development_rule_outcomes": {
+      "BAD": 1,
+      "EMPTY": 37,
+      "GOOD": 2
+    },
+    "development_rule_routes": {
+      "ABSTAIN": 14,
+      "ACT": 12,
+      "CLARIFY": 14
+    },
+    "family_statuses": {
+      "parsed": 60
+    },
+    "fit_prior_route": "ABSTAIN"
+  },
+  "task_management": {
+    "branch_support": {
+      "ACT": {
+        "calibration": {
+          "counts": {
+            "BAD": 5,
+            "EMPTY": 19,
+            "GOOD": 2
+          },
+          "floor": 5,
+          "passes": false
+        },
+        "development": {
+          "counts": {
+            "BAD": 5,
+            "EMPTY": 20,
+            "GOOD": 1
+          },
+          "floor": null,
+          "passes": null
+        },
+        "fit": {
+          "counts": {
+            "BAD": 6,
+            "EMPTY": 19,
+            "GOOD": 4
+          },
+          "floor": 10,
+          "passes": false
+        }
+      },
+      "CLARIFY": {
+        "calibration": {
+          "counts": {
+            "BAD": 2,
+            "EMPTY": 20,
+            "GOOD": 4
+          },
+          "floor": 5,
+          "passes": false
+        },
+        "development": {
+          "counts": {
+            "BAD": 2,
+            "EMPTY": 20,
+            "GOOD": 1
+          },
+          "floor": null,
+          "passes": null
+        },
+        "fit": {
+          "counts": {
+            "BAD": 2,
+            "EMPTY": 20,
+            "GOOD": 4
+          },
+          "floor": 10,
+          "passes": false
+        }
+      }
+    },
+    "development_mean_loss": {
+      "fit_prior": 1.0,
+      "nuisance_route": 1.2125,
+      "private_oracle": 0.95625,
+      "rule": 1.1875
+    },
+    "development_rule_outcomes": {
+      "BAD": 1,
+      "EMPTY": 37,
+      "GOOD": 2
+    },
+    "development_rule_routes": {
+      "ABSTAIN": 12,
+      "ACT": 6,
+      "CLARIFY": 22
+    },
+    "family_statuses": {
+      "parsed": 60
+    },
+    "fit_prior_route": "ABSTAIN"
+  }
+}

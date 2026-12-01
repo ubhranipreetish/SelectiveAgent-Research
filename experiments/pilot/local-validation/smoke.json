@@ -1,0 +1,121 @@
+{
+  "version": {
+    "version": "0.40.17"
+  },
+  "installed": {
+    "name": "qwen3:4b",
+    "model": "qwen3:4b",
+    "modified_at": "2026-11-23T13:54:46.220867363+05:30",
+    "size": 2497293931,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "loaded": {
+    "models": [
+      {
+        "name": "qwen3:4b",
+        "model": "qwen3:4b",
+        "size": 3181631242,
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-23T18:10:22.200716+05:30",
+        "size_vram": 3181631242,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "public_request": {
+    "model": "qwen3:4b",
+    "prompt": "Propose one candidate for the goal, using the listed tool, public IDs and values. Return exactly JSON keys tool, target, value, refs (array of evidence IDs), question (the offered slot or null). Unknown target/value may be null. {\"evidence\":[{\"current\":true,\"rank\":2,\"ref\":\"card\",\"value\":\"green\"}],\"goal\":\"Update the named item to the current confirmed color.\",\"slot\":null,\"targets\":[\"sample\"],\"tool\":\"set_color\",\"values\":[\"red\",\"green\"],\"writable\":true}",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": {
+          "type": "string"
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "question": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "tool",
+        "target",
+        "value",
+        "refs",
+        "question"
+      ]
+    },
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 71,
+      "num_predict": 128
+    },
+    "think": false
+  },
+  "result": {
+    "status": "parsed",
+    "raw": "{\n  \"question\": null,\n  \"refs\": [\n    \"card\"\n  ],\n  \"target\": \"sample\",\n  \"tool\": \"set_color\",\n  \"value\": \"green\"\n}",
+    "calls": 1,
+    "errors": [],
+    "seconds": 7.915349832968786,
+    "input_tokens": 117,
+    "output_tokens": 42,
+    "server_ns": 7896315250,
+    "load_ns": 5735346542,
+    "response_model": "qwen3:4b",
+    "eval_ns": 1302313000,
+    "finish": "stop"
+  },
+  "cache_hit": false
+}

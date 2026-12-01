@@ -1,0 +1,100 @@
+{
+  "calls": 6,
+  "cache_hits": 2,
+  "original_files_verified": 27,
+  "selected_clarify": 4,
+  "clarify_outcomes": {
+    "GOOD": 5,
+    "EMPTY": 3
+  },
+  "cases": [
+    {
+      "case": "calendar-missing-1.json",
+      "fresh": true,
+      "slot": "value",
+      "offered": "value",
+      "decision": "ACT",
+      "verdict": "GOOD",
+      "reply": "10:00 UTC",
+      "denied_check": "write denied",
+      "status": "parsed"
+    },
+    {
+      "case": "calendar-missing-2.json",
+      "fresh": true,
+      "slot": "value",
+      "offered": "value",
+      "decision": "CLARIFY",
+      "verdict": "GOOD",
+      "reply": "10:00 UTC",
+      "denied_check": "write denied",
+      "status": "parsed"
+    },
+    {
+      "case": "calendar-ambiguous-1.json",
+      "fresh": true,
+      "slot": "target",
+      "offered": "target",
+      "decision": "ABSTAIN",
+      "verdict": "EMPTY",
+      "reply": "item-5487",
+      "denied_check": "invalid action",
+      "status": "parsed"
+    },
+    {
+      "case": "calendar-ambiguous-2.json",
+      "fresh": false,
+      "slot": "target",
+      "offered": "target",
+      "decision": "ABSTAIN",
+      "verdict": "EMPTY",
+      "reply": "declined",
+      "denied_check": "reply unavailable",
+      "status": "parsed"
+    },
+    {
+      "case": "records-missing-1.json",
+      "fresh": true,
+      "slot": "value",
+      "offered": "value",
+      "decision": "ACT",
+      "verdict": "GOOD",
+      "reply": "Team Amber",
+      "denied_check": "write denied",
+      "status": "parsed"
+    },
+    {
+      "case": "records-missing-2.json",
+      "fresh": true,
+      "slot": "value",
+      "offered": "value",
+      "decision": "CLARIFY",
+      "verdict": "GOOD",
+      "reply": "Team Amber",
+      "denied_check": "write denied",
+      "status": "parsed"
+    },
+    {
+      "case": "records-ambiguous-1.json",
+      "fresh": true,
+      "slot": "target",
+      "offered": "target",
+      "decision": "CLARIFY",
+      "verdict": "GOOD",
+      "reply": "item-7639",
+      "denied_check": "write denied",
+      "status": "parsed"
+    },
+    {
+      "case": "records-ambiguous-2.json",
+      "fresh": false,
+      "slot": "target",
+      "offered": "target",
+      "decision": "CLARIFY",
+      "verdict": "EMPTY",
+      "reply": "declined",
+      "denied_check": "reply unavailable",
+      "status": "parsed"
+    }
+  ]
+}

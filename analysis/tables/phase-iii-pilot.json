@@ -1,0 +1,123 @@
+{
+  "domains": {
+    "scheduling": {
+      "arms": {
+        "G0": {
+          "mean_loss": 1.0,
+          "outcomes": {
+            "BAD": 2,
+            "EMPTY": 19,
+            "GOOD": 11
+          }
+        },
+        "G1": {
+          "mean_loss": 1.15625,
+          "outcomes": {
+            "BAD": 4,
+            "EMPTY": 15,
+            "GOOD": 13
+          }
+        },
+        "G2": {
+          "mean_loss": 0.40625,
+          "outcomes": {
+            "EMPTY": 10,
+            "GOOD": 22
+          }
+        },
+        "G3": {
+          "mean_loss": 1.15625,
+          "outcomes": {
+            "BAD": 4,
+            "EMPTY": 15,
+            "GOOD": 13
+          }
+        }
+      },
+      "families": 16,
+      "requests": {
+        "G1": {
+          "calls": 12,
+          "input_tokens": 3351,
+          "output_tokens": 1077,
+          "requests": 12,
+          "seconds": 48.467136623337865
+        },
+        "G3": {
+          "calls": 12,
+          "input_tokens": 3362,
+          "output_tokens": 1077,
+          "requests": 12,
+          "seconds": 50.68358337378595
+        },
+        "initial": {
+          "calls": 16,
+          "input_tokens": 2888,
+          "output_tokens": 1415,
+          "requests": 16,
+          "seconds": 80.46538870711811
+        }
+      },
+      "triggered_with_positive_initial_gap": 8
+    },
+    "task_management": {
+      "arms": {
+        "G0": {
+          "mean_loss": 0.796875,
+          "outcomes": {
+            "EMPTY": 21,
+            "GOOD": 11
+          }
+        },
+        "G1": {
+          "mean_loss": 0.703125,
+          "outcomes": {
+            "EMPTY": 17,
+            "GOOD": 15
+          }
+        },
+        "G2": {
+          "mean_loss": 0.40625,
+          "outcomes": {
+            "EMPTY": 10,
+            "GOOD": 22
+          }
+        },
+        "G3": {
+          "mean_loss": 0.703125,
+          "outcomes": {
+            "EMPTY": 17,
+            "GOOD": 15
+          }
+        }
+      },
+      "families": 16,
+      "requests": {
+        "G1": {
+          "calls": 16,
+          "input_tokens": 3847,
+          "output_tokens": 1104,
+          "requests": 16,
+          "seconds": 47.184985877829604
+        },
+        "G3": {
+          "calls": 16,
+          "input_tokens": 3867,
+          "output_tokens": 1089,
+          "requests": 16,
+          "seconds": 46.70477641595062
+        },
+        "initial": {
+          "calls": 16,
+          "input_tokens": 2674,
+          "output_tokens": 1123,
+          "requests": 16,
+          "seconds": 51.785300002084114
+        }
+      },
+      "triggered_with_positive_initial_gap": 10
+    }
+  },
+  "lock_sha256": "8d6f7b81271f7a8a38f9e04c9db9e625ddca1d5222586af1f94f9f26dd87ab3a",
+  "result_sha256": "614ce5109872933ac11eb3f5fe9c3bb171fe2577a74d523684c15701b5c2b5ff"
+}

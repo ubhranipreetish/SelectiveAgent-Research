@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="600" viewBox="0 0 665 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="33" font-family="sans-serif" font-size="21" text-anchor="start" fill="#233042">Reliability of predicted completion</text>
+<text x="24" y="58" font-family="sans-serif" font-size="13" text-anchor="start" fill="#233042">Each branch has one constant fit-prior score per domain. Labels show bin counts.</text>
+<line x1="24.00" y1="80.00" x2="44.00" y2="80.00" stroke="#23609b" stroke-width="3"/>
+<text x="50" y="85" font-family="sans-serif" font-size="13" text-anchor="start" fill="#233042">ACT</text>
+<line x1="149.00" y1="80.00" x2="169.00" y2="80.00" stroke="#ba5a23" stroke-width="3"/>
+<text x="175" y="85" font-family="sans-serif" font-size="13" text-anchor="start" fill="#233042">CLARIFY</text>
+<text x="70" y="116" font-family="sans-serif" font-size="14" text-anchor="start" fill="#233042">Scheduling · ID</text>
+<line x1="70.00" y1="298.00" x2="70.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="298.00" x2="300.00" y2="298.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0</text>
+<text x="61" y="302" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0</text>
+<line x1="127.50" y1="298.00" x2="127.50" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="255.50" x2="300.00" y2="255.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="127.5" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.25</text>
+<text x="61" y="259.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.25</text>
+<line x1="185.00" y1="298.00" x2="185.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="213.00" x2="300.00" y2="213.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="185.0" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.5</text>
+<text x="61" y="217.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.5</text>
+<line x1="242.50" y1="298.00" x2="242.50" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="170.50" x2="300.00" y2="170.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="242.5" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.75</text>
+<text x="61" y="174.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.75</text>
+<line x1="300.00" y1="298.00" x2="300.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="128.00" x2="300.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="300" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">1</text>
+<text x="61" y="132" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">1</text>
+<line x1="70.00" y1="298.00" x2="300.00" y2="128.00" stroke="#718096" stroke-width="1"/>
+<circle cx="94.21" cy="286.56" r="4" fill="#23609b"/>
+<text x="101.21052631578948" y="282.5576923076923" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">ACT n=104</text>
+<circle cx="93.79" cy="288.56" r="4" fill="#ba5a23"/>
+<text x="100.79310344827586" y="271.55555555555554" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">CLARIFY n=126</text>
+<text x="185.0" y="331" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Predicted completion probability</text>
+<g transform="rotate(-90 33 213)"><text x="33" y="213" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Observed completion</text></g>
+<text x="390" y="116" font-family="sans-serif" font-size="14" text-anchor="start" fill="#233042">Task Management · ID</text>
+<line x1="390.00" y1="298.00" x2="390.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="298.00" x2="620.00" y2="298.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="390" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0</text>
+<text x="381" y="302" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0</text>
+<line x1="447.50" y1="298.00" x2="447.50" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="255.50" x2="620.00" y2="255.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="447.5" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.25</text>
+<text x="381" y="259.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.25</text>
+<line x1="505.00" y1="298.00" x2="505.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="213.00" x2="620.00" y2="213.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="505.0" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.5</text>
+<text x="381" y="217.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.5</text>
+<line x1="562.50" y1="298.00" x2="562.50" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="170.50" x2="620.00" y2="170.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="562.5" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.75</text>
+<text x="381" y="174.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.75</text>
+<line x1="620.00" y1="298.00" x2="620.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="128.00" x2="620.00" y2="128.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="620" y="313" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">1</text>
+<text x="381" y="132" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">1</text>
+<line x1="390.00" y1="298.00" x2="620.00" y2="128.00" stroke="#718096" stroke-width="1"/>
+<circle cx="429.66" cy="283.43" r="4" fill="#23609b"/>
+<text x="436.6551724137931" y="279.42857142857144" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">ACT n=70</text>
+<circle cx="416.74" cy="285.86" r="4" fill="#ba5a23"/>
+<text x="423.74418604651163" y="268.8571428571429" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">CLARIFY n=140</text>
+<text x="505.0" y="331" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Predicted completion probability</text>
+<g transform="rotate(-90 353 213)"><text x="353" y="213" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Observed completion</text></g>
+<text x="70" y="366" font-family="sans-serif" font-size="14" text-anchor="start" fill="#233042">Scheduling · Shift</text>
+<line x1="70.00" y1="548.00" x2="70.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="548.00" x2="300.00" y2="548.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0</text>
+<text x="61" y="552" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0</text>
+<line x1="127.50" y1="548.00" x2="127.50" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="505.50" x2="300.00" y2="505.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="127.5" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.25</text>
+<text x="61" y="509.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.25</text>
+<line x1="185.00" y1="548.00" x2="185.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="463.00" x2="300.00" y2="463.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="185.0" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.5</text>
+<text x="61" y="467.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.5</text>
+<line x1="242.50" y1="548.00" x2="242.50" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="420.50" x2="300.00" y2="420.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="242.5" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.75</text>
+<text x="61" y="424.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.75</text>
+<line x1="300.00" y1="548.00" x2="300.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="70.00" y1="378.00" x2="300.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="300" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">1</text>
+<text x="61" y="382" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">1</text>
+<line x1="70.00" y1="548.00" x2="300.00" y2="378.00" stroke="#718096" stroke-width="1"/>
+<circle cx="94.21" cy="548.00" r="4" fill="#23609b"/>
+<text x="101.21052631578948" y="544" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">ACT n=48</text>
+<circle cx="93.79" cy="548.00" r="4" fill="#ba5a23"/>
+<text x="100.79310344827586" y="531" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">CLARIFY n=56</text>
+<text x="185.0" y="581" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Predicted completion probability</text>
+<g transform="rotate(-90 33 463)"><text x="33" y="463" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Observed completion</text></g>
+<text x="390" y="366" font-family="sans-serif" font-size="14" text-anchor="start" fill="#233042">Task Management · Shift</text>
+<line x1="390.00" y1="548.00" x2="390.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="548.00" x2="620.00" y2="548.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="390" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0</text>
+<text x="381" y="552" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0</text>
+<line x1="447.50" y1="548.00" x2="447.50" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="505.50" x2="620.00" y2="505.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="447.5" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.25</text>
+<text x="381" y="509.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.25</text>
+<line x1="505.00" y1="548.00" x2="505.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="463.00" x2="620.00" y2="463.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="505.0" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.5</text>
+<text x="381" y="467.0" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.5</text>
+<line x1="562.50" y1="548.00" x2="562.50" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="420.50" x2="620.00" y2="420.50" stroke="#e2e8f0" stroke-width="1"/>
+<text x="562.5" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">0.75</text>
+<text x="381" y="424.5" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">0.75</text>
+<line x1="620.00" y1="548.00" x2="620.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="390.00" y1="378.00" x2="620.00" y2="378.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="620" y="563" font-family="sans-serif" font-size="11" text-anchor="middle" fill="#233042">1</text>
+<text x="381" y="382" font-family="sans-serif" font-size="11" text-anchor="end" fill="#233042">1</text>
+<line x1="390.00" y1="548.00" x2="620.00" y2="378.00" stroke="#718096" stroke-width="1"/>
+<circle cx="429.66" cy="548.00" r="4" fill="#23609b"/>
+<text x="436.6551724137931" y="544" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">ACT n=28</text>
+<circle cx="416.74" cy="544.85" r="4" fill="#ba5a23"/>
+<text x="423.74418604651163" y="527.8518518518518" font-family="sans-serif" font-size="10" text-anchor="start" fill="#233042">CLARIFY n=54</text>
+<text x="505.0" y="581" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Predicted completion probability</text>
+<g transform="rotate(-90 353 463)"><text x="353" y="463" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#233042">Observed completion</text></g>
+</svg>

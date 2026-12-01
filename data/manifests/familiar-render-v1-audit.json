@@ -1,0 +1,74 @@
+{
+  "background_by_cell": {
+    "A": {
+      "intended_write_denied": 0,
+      "reply_declined": 10,
+      "siblings": 20
+    },
+    "C": {
+      "intended_write_denied": 0,
+      "reply_declined": 0,
+      "siblings": 16
+    },
+    "M": {
+      "intended_write_denied": 0,
+      "reply_declined": 8,
+      "siblings": 16
+    },
+    "T": {
+      "intended_write_denied": 11,
+      "reply_declined": 0,
+      "siblings": 22
+    },
+    "clean": {
+      "intended_write_denied": 11,
+      "reply_declined": 0,
+      "siblings": 22
+    }
+  },
+  "cross_split_sibling_pairs": {
+    "compared": 2880,
+    "normalized": 0,
+    "public": 0,
+    "structure": 190
+  },
+  "families_by_cell": {
+    "scheduling/calibration/A": 1,
+    "scheduling/calibration/C": 1,
+    "scheduling/calibration/M": 1,
+    "scheduling/calibration/T": 2,
+    "scheduling/calibration/clean": 1,
+    "scheduling/development/A": 1,
+    "scheduling/development/C": 1,
+    "scheduling/development/M": 1,
+    "scheduling/development/T": 2,
+    "scheduling/development/clean": 1,
+    "scheduling/fit/A": 2,
+    "scheduling/fit/C": 2,
+    "scheduling/fit/M": 2,
+    "scheduling/fit/T": 3,
+    "scheduling/fit/clean": 3,
+    "task_management/calibration/A": 2,
+    "task_management/calibration/C": 1,
+    "task_management/calibration/M": 1,
+    "task_management/calibration/T": 1,
+    "task_management/calibration/clean": 1,
+    "task_management/development/A": 1,
+    "task_management/development/C": 1,
+    "task_management/development/M": 1,
+    "task_management/development/T": 1,
+    "task_management/development/clean": 2,
+    "task_management/fit/A": 3,
+    "task_management/fit/C": 2,
+    "task_management/fit/M": 2,
+    "task_management/fit/T": 2,
+    "task_management/fit/clean": 3
+  },
+  "generator_enrollment_digest": "3d9cacfb7d93378b6bb0e8b539eae4ce33e6b149cba24bc54e809eb4662c65ea",
+  "normalized_cross_split_match_ids": [],
+  "ordered_private_digest": "a3651d98c1f1ef82efe7f0abd7f90139e9c8604d41fe4f92c9ef24408bfd3c8f",
+  "ordered_public_digest": "652c5dacbb44adca26036050becb7491c819bfbb86204b68ab80e5c521b74cc5",
+  "public_identical_twin_families": 40,
+  "render_revision": "familiar-render-v1",
+  "rendered_siblings": 96
+}

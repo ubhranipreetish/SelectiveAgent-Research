@@ -1,0 +1,22 @@
+{
+  "experiments/pilot/cases.py": "602f7e604f718e952df9a7645a1e8ff7d40d3003e53e9da6c4336b9640f70681",
+  "experiments/pilot/config.json": "00bf3a6132db3c1a4077c8fbe626d440583680dd98a65b9081ba0731082a7583",
+  "experiments/pilot/run.py": "81e65b988975955562461aa6cf074a988b4a3d395ff493a8093cd927136d6f35",
+  "experiments/pilot/scripted-traces/calendar-ambiguous-1.json": "904ae041518531610924a1b229ca615912d7fa189b6c6729574d5885a734f332",
+  "experiments/pilot/scripted-traces/calendar-ambiguous-2.json": "d3ec72fe098c0bbb880af995731aa0ba35570694380a7d880391ebb9ba53c564",
+  "experiments/pilot/scripted-traces/calendar-missing-1.json": "12cb45328b53c937674d1013d22257446045a50584d3fd0babdffe86f17752e2",
+  "experiments/pilot/scripted-traces/calendar-missing-2.json": "1665f15d59743f37154911f1a4e428f05efd4e5609348a023a1d1ba5c01bdd61",
+  "experiments/pilot/scripted-traces/manifest.json": "2ed7e75d46a85f6ba7fb061cdfb87de1ebef1681e746a005d978d7108d79e958",
+  "experiments/pilot/scripted-traces/records-ambiguous-1.json": "bbb9a3c5463e0fa05b8f331a93f3bc7df5cfac0a849bf50b581b77f818ed2ec3",
+  "experiments/pilot/scripted-traces/records-ambiguous-2.json": "631d01794fd6df5895ad0ed9ef87b740e90ef34375d12c8de2fbb1eaec5e47fa",
+  "experiments/pilot/scripted-traces/records-missing-1.json": "e9ed780f18405040df936e164a41c42813d306e9d5cadd6ae0e0f0fa2f63cd24",
+  "experiments/pilot/scripted-traces/records-missing-2.json": "67dff40708645986b00fcf28a3406e0f14b8957fcd6d178e2917c19f146cb1f8",
+  "experiments/pilot/test-results.txt": "9a50b4cd91330b6e6015fec5db13efb6fdb39b2282dccc07ec6c243bae77a637",
+  "src/selectiveagent/agents/ollama.py": "55b912633c763fd235e50b75b1ebd153262799cd9dcaeeb087fa929590bc2666",
+  "src/selectiveagent/core/contracts.py": "69df5b463dc565e669e0310a687891720c86597925851737a33e8b3c39c30d60",
+  "src/selectiveagent/core/worker.py": "194292e665b4528f95a5321bb0e4a4aa554179a3cb8c87d4b32fd5c72c507260",
+  "src/selectiveagent/environments/scheduling/adapter.py": "ea3f511489c2882edf4bfd7e1362216e6900e3fe85f1b7664bb4e48f88264fac",
+  "src/selectiveagent/environments/task_management/adapter.py": "ca7e74e4003f8dc3caccbb44d0258bd851c43a76b7cfc0f52c9f00baa4a674bc",
+  "src/selectiveagent/evaluation/replay.py": "f8b55941b8400fed95f5634495ac0e5a2255973f052c753af081de3460063cb7",
+  "tests/evaluation/test_m1.py": "8cd902c761fbad0f03748345be1648d2d05d7265687331fb0986312d2d023e5d"
+}

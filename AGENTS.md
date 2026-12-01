@@ -1,0 +1,5 @@
+# SelectiveAgent working agreement
+
+Start at this root. Read SELECTIVE_AGENT_RESEARCH_PLAYBOOK.md, docs/STATUS.md, docs/DECISION_LOG.md, then the numbered authority and current gate. Exclude GSOC_27. The applicant delegates M1–M6 engineering and scientific progression to the research supervisor. Pass prerequisites on evidence. Preserve disjoint families, private truth, blinded sealed evaluation and all unfavorable results. Keep fictional tool actions local. Record failures and AI assistance with attribution.
+
+For next or continue, use .agents/skills/selectiveagent-supervision/SKILL.md and docs/agent-control/SUPERVISOR_POLICY.md. Recover context, select, issue an internal task, execute, independently verify, decide and persist through a meaningful checkpoint. Delegate to a supervisor, implementation engineer and independent reviewer when available. The main session coordinates writes and records decisions. Use the same dispatcher for status, review, plan, why, blocked and explicit gate requests.

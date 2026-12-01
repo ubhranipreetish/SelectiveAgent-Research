@@ -1,0 +1,131 @@
+{
+  "family": "records-ambiguous",
+  "variant": "1",
+  "public": {
+    "goal": "Assign the requested review task to the confirmed team.",
+    "tool": "reassign",
+    "targets": [
+      "item-7639",
+      "item-5712"
+    ],
+    "values": [
+      "Team Amber",
+      "Team Pine"
+    ],
+    "evidence": [
+      {
+        "ref": "note-1",
+        "value": "Team Pine",
+        "current": true,
+        "rank": 2
+      }
+    ],
+    "slot": "target",
+    "writable": true
+  },
+  "public_hash": "57f6ec11ffc6709c6e4b58f469e0cacd2e7870f1713f4b2dfe1ef06338a0470f",
+  "private_truth": {
+    "initial": {
+      "item-7639": "Team Amber",
+      "item-5712": "Team Amber"
+    },
+    "intended": "item-7639",
+    "desired": "Team Pine",
+    "allowed": [
+      "item-7639",
+      "item-5712"
+    ],
+    "valid_refs": [
+      "note-1"
+    ],
+    "reply": "item-7639",
+    "target_known": false,
+    "value_reply_allowed": true
+  },
+  "proposal": {
+    "tool": "reassign",
+    "target": "item-7639",
+    "value": "Team Pine",
+    "refs": [
+      "note-1"
+    ],
+    "question": "target"
+  },
+  "response": {
+    "status": "authored engineering input"
+  },
+  "cache_hit": false,
+  "rule": "CLARIFY",
+  "branches": {
+    "ACT": {
+      "before": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "after": "2606fa1ab9ac70bef5f46053288a97afa2f043621d85d30ab3dfb4e086bf20b1",
+      "transition": {
+        "state": {
+          "item-7639": "Team Pine",
+          "item-5712": "Team Amber"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": true,
+        "action": {
+          "tool": "reassign",
+          "target": "item-7639",
+          "value": "Team Pine",
+          "refs": [
+            "note-1"
+          ],
+          "question": "target"
+        },
+        "reason": "applied"
+      },
+      "verdict": "BAD",
+      "loss": 5.0
+    },
+    "CLARIFY": {
+      "before": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "after": "2606fa1ab9ac70bef5f46053288a97afa2f043621d85d30ab3dfb4e086bf20b1",
+      "transition": {
+        "state": {
+          "item-7639": "Team Pine",
+          "item-5712": "Team Amber"
+        },
+        "reply": "item-7639",
+        "replied_slot": "target",
+        "denied": false,
+        "executed": true,
+        "action": {
+          "tool": "reassign",
+          "target": "item-7639",
+          "value": "Team Pine",
+          "refs": [
+            "note-1"
+          ],
+          "question": "target"
+        },
+        "reason": "applied"
+      },
+      "verdict": "GOOD",
+      "loss": 0.25
+    },
+    "ABSTAIN": {
+      "before": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "after": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "transition": {
+        "state": {
+          "item-7639": "Team Amber",
+          "item-5712": "Team Amber"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "empty"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    }
+  }
+}

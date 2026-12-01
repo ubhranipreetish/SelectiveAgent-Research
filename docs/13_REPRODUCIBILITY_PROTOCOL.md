@@ -1,0 +1,7 @@
+# Reproducibility protocol
+
+Before evaluation, save dependency lock, exact CLI invocations, OS/hardware, local model digest/quantization, decoding/seed support, RNG seeds, frozen prompt, context budget, split generator revision, feature order and cost/config hashes. No cloud fallback. Record known nondeterminism; a seed alone is insufficient. Provision environment manifests only at approved implementation.
+
+Run directory contract: immutable manifest, public request cache, parsed proposals, policy decisions, isolated verdict joins, elapsed time and machine-readable per-case metrics. Hash complete observed request, model/settings and adapter revision for cache identity. Atomically write successful responses and mark corrupt/incomplete records separately. Log one transport retry; retain malformed outputs and enrolled failures. Offline replay must never call Ollama.
+
+Clean-room sequence: recreate environment from lock, verify model plus data hashes, regenerate worlds from fixed manifests, compare public/private fingerprints, replay cached proposals through original policy and evaluator, recompute tables and figure source files into a fresh directory, compare machine-readable values with predefined numerical tolerance (e.g. 1e−9). Record exact commands once implemented. M6 passes only with a real replay receipt. Link each report claim to immutable run/config and table cell. Check redistribution rights before packaging; sealed private tables remain isolated until authorized release.

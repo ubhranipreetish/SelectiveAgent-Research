@@ -1,0 +1,91 @@
+{
+  "status": "policy_and_protocol_frozen",
+  "scope": "descriptive pilot within shared synthetic templates",
+  "domains": [
+    "scheduling",
+    "task_management"
+  ],
+  "families_per_domain_per_cell": {
+    "sealed_id": {
+      "clean": 16,
+      "C": 16,
+      "T": 16,
+      "A": 16,
+      "M": 16
+    },
+    "sealed_shift": {
+      "C+T": 16,
+      "A+M": 16
+    }
+  },
+  "siblings_per_family": 2,
+  "maximum_families": 224,
+  "costs": {
+    "GOOD": 0,
+    "BAD": 5,
+    "EMPTY": 1,
+    "clarification": 0.25
+  },
+  "contrast": "S minus B4, estimated separately by domain with equal cell weights",
+  "confidence_interval": {
+    "method": "stratified paired family bootstrap",
+    "draws": 10000,
+    "level": 0.95,
+    "seed": 20261130
+  },
+  "modes": [
+    "B0",
+    "B1",
+    "B4",
+    "B5",
+    "S",
+    "N",
+    "V",
+    "O"
+  ],
+  "unavailable": {
+    "B2": "missing model route",
+    "B3": "missing model confidence"
+  },
+  "fallback": {
+    "pseudocount": 1,
+    "temperature": 1,
+    "minimum_fit_families_per_class": 10,
+    "minimum_calibration_families_per_class": 5
+  },
+  "formal_significance": false,
+  "execution_status": "sealed_release_authorized",
+  "capacity": {
+    "fresh_proposals": 224,
+    "max_http_attempts": 448,
+    "familiar_median_seconds": 3.28,
+    "familiar_p95_seconds": 5.64,
+    "familiar_max_seconds": 7.9
+  },
+  "ablations": {
+    "clarification_removed": "report",
+    "failure_classes_collapsed": "report",
+    "temperature": "identical at T=1",
+    "evidence_features": "unavailable under fallback"
+  },
+  "transfer": {
+    "directions": [
+      "scheduling to task_management",
+      "task_management to scheduling"
+    ],
+    "method": "source fit priors and T=1 on target eligible routes",
+    "scope": "exploratory"
+  },
+  "sha256": {
+    "docs/STAGE_C_SEALED_SPEC.md": "966ec05232e71d60adcd47935beb8e17d57e7aa5861c216d723b9aceca99f129",
+    "src/selectiveagent/core/contracts.py": "69df5b463dc565e669e0310a687891720c86597925851737a33e8b3c39c30d60",
+    "src/selectiveagent/policies/select.py": "5ec8ab80e5352ea39d8c7548db911bc094fbcd31b8c3e03cb751280a61e9bf59",
+    "src/selectiveagent/policies/information.py": "18a252e249d6f31706626beab285a1cf70021e9da64e95705756c13cfa8b60b8",
+    "src/selectiveagent/evaluation/metrics.py": "15babf0438dfc5dd059230e88de88d09de1d3a64cdc6742e3d8fce3c549843f0",
+    "experiments/m3-preliminary/results.json": "55290a67aa29b9125a43c21d011a302319339d30533ac033ff394c856c6a8cbc",
+    "experiments/m2-expansion/lock.json": "7529545dae35cae3be9b050157ac781921b5e0d0ff92d7695122a05be4173d82",
+    "experiments/m2-expansion/profile.json": "41bc14111745974083c07a044d7d98e34b3eee35f774081aa7d1d382c5affdaf",
+    "docs/STAGE_C_DESIGN_AMENDMENT.md": "b7f1a6da558d3a0bf13139f1d0e669441726f5bdb4f1bb6e3b6f1c24b95f4f32"
+  },
+  "generator_revision": "stage-c-pilot-v2"
+}

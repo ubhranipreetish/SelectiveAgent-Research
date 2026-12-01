@@ -1,0 +1,246 @@
+{
+  "case_digest": "e3d849e92a1bff0f4b84b8d2f8c2eee914a2c1b1b0ed12f5d1999a9a719d1dfd",
+  "cross_split_normalized_signatures": 1,
+  "strata": {
+    "scheduling/calibration/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "scheduling/calibration/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/calibration/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "scheduling/calibration/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/calibration/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/development/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "scheduling/development/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/development/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "scheduling/development/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/development/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/fit/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "scheduling/fit/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/fit/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "scheduling/fit/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "scheduling/fit/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/calibration/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "task_management/calibration/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/calibration/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "task_management/calibration/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/calibration/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/development/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "task_management/development/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/development/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "task_management/development/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/development/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/fit/A": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 32
+    },
+    "task_management/fit/C": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/fit/M": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 0,
+      "precondition_blocked": 16,
+      "target_slot": 0
+    },
+    "task_management/fit/T": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 64,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    },
+    "task_management/fit/clean": {
+      "cases": 32,
+      "declined": 16,
+      "denied": 16,
+      "evidence_items": 32,
+      "precondition_blocked": 16,
+      "target_slot": 16
+    }
+  }
+}

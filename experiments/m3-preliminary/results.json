@@ -1,0 +1,229 @@
+{
+  "branch_priors": {
+    "scheduling": {
+      "ACT": {
+        "BAD": 0.15789473684210525,
+        "EMPTY": 0.7368421052631579,
+        "GOOD": 0.10526315789473684
+      },
+      "CLARIFY": {
+        "BAD": 0.034482758620689655,
+        "EMPTY": 0.8620689655172413,
+        "GOOD": 0.10344827586206896
+      }
+    },
+    "task_management": {
+      "ACT": {
+        "BAD": 0.27586206896551724,
+        "EMPTY": 0.5517241379310345,
+        "GOOD": 0.1724137931034483
+      },
+      "CLARIFY": {
+        "BAD": 0.06976744186046512,
+        "EMPTY": 0.813953488372093,
+        "GOOD": 0.11627906976744186
+      }
+    }
+  },
+  "eligible_family_support": {
+    "scheduling/calibration/ACT/BAD": 8,
+    "scheduling/calibration/ACT/EMPTY": 11,
+    "scheduling/calibration/ACT/GOOD": 1,
+    "scheduling/calibration/CLARIFY/BAD": 2,
+    "scheduling/calibration/CLARIFY/EMPTY": 15,
+    "scheduling/calibration/CLARIFY/GOOD": 2,
+    "scheduling/development/ACT/BAD": 5,
+    "scheduling/development/ACT/EMPTY": 15,
+    "scheduling/development/ACT/GOOD": 1,
+    "scheduling/development/CLARIFY/BAD": 3,
+    "scheduling/development/CLARIFY/EMPTY": 18,
+    "scheduling/development/CLARIFY/GOOD": 2,
+    "scheduling/fit/ACT/BAD": 2,
+    "scheduling/fit/ACT/EMPTY": 8,
+    "scheduling/fit/ACT/GOOD": 1,
+    "scheduling/fit/CLARIFY/EMPTY": 13,
+    "scheduling/fit/CLARIFY/GOOD": 2,
+    "task_management/calibration/ACT/BAD": 5,
+    "task_management/calibration/ACT/EMPTY": 8,
+    "task_management/calibration/ACT/GOOD": 2,
+    "task_management/calibration/CLARIFY/BAD": 2,
+    "task_management/calibration/CLARIFY/EMPTY": 15,
+    "task_management/calibration/CLARIFY/GOOD": 4,
+    "task_management/development/ACT/BAD": 5,
+    "task_management/development/ACT/EMPTY": 10,
+    "task_management/development/ACT/GOOD": 1,
+    "task_management/development/CLARIFY/BAD": 2,
+    "task_management/development/CLARIFY/EMPTY": 20,
+    "task_management/development/CLARIFY/GOOD": 1,
+    "task_management/fit/ACT/BAD": 6,
+    "task_management/fit/ACT/EMPTY": 12,
+    "task_management/fit/ACT/GOOD": 4,
+    "task_management/fit/CLARIFY/BAD": 2,
+    "task_management/fit/CLARIFY/EMPTY": 20,
+    "task_management/fit/CLARIFY/GOOD": 4
+  },
+  "familiar_development": {
+    "scheduling": {
+      "B0": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "B1": {
+        "ACT": 40,
+        "BAD": 5,
+        "EMPTY": 34,
+        "GOOD": 1,
+        "cases": 40,
+        "loss_sum": 59.0,
+        "mean_loss": 1.475,
+        "outside_common_feasibility": 10
+      },
+      "B4": {
+        "ABSTAIN": 14,
+        "ACT": 12,
+        "BAD": 1,
+        "CLARIFY": 14,
+        "EMPTY": 37,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 45.5,
+        "mean_loss": 1.1375,
+        "outside_common_feasibility": 0
+      },
+      "B5": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "N": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "O": {
+        "ABSTAIN": 38,
+        "ACT": 1,
+        "CLARIFY": 1,
+        "EMPTY": 38,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 38.25,
+        "mean_loss": 0.95625,
+        "outside_common_feasibility": 0
+      },
+      "S": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "V": {
+        "ABSTAIN": 4,
+        "ACT": 14,
+        "BAD": 3,
+        "CLARIFY": 22,
+        "EMPTY": 35,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 55.5,
+        "mean_loss": 1.3875,
+        "outside_common_feasibility": 0
+      }
+    },
+    "task_management": {
+      "B0": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "B1": {
+        "ACT": 40,
+        "BAD": 5,
+        "EMPTY": 34,
+        "GOOD": 1,
+        "cases": 40,
+        "loss_sum": 59.0,
+        "mean_loss": 1.475,
+        "outside_common_feasibility": 20
+      },
+      "B4": {
+        "ABSTAIN": 12,
+        "ACT": 6,
+        "BAD": 1,
+        "CLARIFY": 22,
+        "EMPTY": 37,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 47.5,
+        "mean_loss": 1.1875,
+        "outside_common_feasibility": 0
+      },
+      "B5": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "N": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "O": {
+        "ABSTAIN": 38,
+        "ACT": 1,
+        "CLARIFY": 1,
+        "EMPTY": 38,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 38.25,
+        "mean_loss": 0.95625,
+        "outside_common_feasibility": 0
+      },
+      "S": {
+        "ABSTAIN": 40,
+        "EMPTY": 40,
+        "cases": 40,
+        "loss_sum": 40.0,
+        "mean_loss": 1.0,
+        "outside_common_feasibility": 0
+      },
+      "V": {
+        "ABSTAIN": 4,
+        "ACT": 8,
+        "BAD": 2,
+        "CLARIFY": 28,
+        "EMPTY": 36,
+        "GOOD": 2,
+        "cases": 40,
+        "loss_sum": 53.0,
+        "mean_loss": 1.325,
+        "outside_common_feasibility": 0
+      }
+    }
+  },
+  "families_checked": 120,
+  "fit_siblings": 80,
+  "source_manifest_sha256": "7e8de72b7b7fa3ef361ad79ee5480c0f0f9b5c25ad8010c01c0bf795c4ef4837",
+  "temperature": 1
+}

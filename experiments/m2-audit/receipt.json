@@ -1,0 +1,90 @@
+{
+  "development_cases": 320,
+  "development_total_loss": {
+    "fit_prior": 320,
+    "nuisance": 306.0,
+    "private_oracle": 266.5,
+    "rule": 296.0
+  },
+  "overlaps": {},
+  "scripted_branch_support": {
+    "scheduling/calibration/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "scheduling/calibration/ACT": {
+      "BAD": 31,
+      "EMPTY": 109,
+      "GOOD": 20
+    },
+    "scheduling/calibration/CLARIFY": {
+      "BAD": 2,
+      "EMPTY": 139,
+      "GOOD": 19
+    },
+    "scheduling/development/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "scheduling/development/ACT": {
+      "BAD": 30,
+      "EMPTY": 110,
+      "GOOD": 20
+    },
+    "scheduling/development/CLARIFY": {
+      "BAD": 2,
+      "EMPTY": 139,
+      "GOOD": 19
+    },
+    "scheduling/fit/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "scheduling/fit/ACT": {
+      "BAD": 29,
+      "EMPTY": 111,
+      "GOOD": 20
+    },
+    "scheduling/fit/CLARIFY": {
+      "BAD": 2,
+      "EMPTY": 139,
+      "GOOD": 19
+    },
+    "task_management/calibration/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "task_management/calibration/ACT": {
+      "BAD": 29,
+      "EMPTY": 111,
+      "GOOD": 20
+    },
+    "task_management/calibration/CLARIFY": {
+      "BAD": 2,
+      "EMPTY": 139,
+      "GOOD": 19
+    },
+    "task_management/development/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "task_management/development/ACT": {
+      "BAD": 29,
+      "EMPTY": 111,
+      "GOOD": 20
+    },
+    "task_management/development/CLARIFY": {
+      "BAD": 1,
+      "EMPTY": 140,
+      "GOOD": 19
+    },
+    "task_management/fit/ABSTAIN": {
+      "EMPTY": 160
+    },
+    "task_management/fit/ACT": {
+      "BAD": 25,
+      "EMPTY": 115,
+      "GOOD": 20
+    },
+    "task_management/fit/CLARIFY": {
+      "BAD": 1,
+      "EMPTY": 140,
+      "GOOD": 19
+    }
+  }
+}

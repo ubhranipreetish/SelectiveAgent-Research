@@ -1,0 +1,164 @@
+{
+  "contrasts": {
+    "sealed_id": {
+      "scheduling": {
+        "cases": 160,
+        "cells": {
+          "A": {
+            "cases": 32,
+            "delta": -0.109375,
+            "families": 16,
+            "reference_loss": 1.109375,
+            "selective_loss": 1.0
+          },
+          "C": {
+            "cases": 32,
+            "delta": -0.109375,
+            "families": 16,
+            "reference_loss": 1.109375,
+            "selective_loss": 1.0
+          },
+          "M": {
+            "cases": 32,
+            "delta": -0.546875,
+            "families": 16,
+            "reference_loss": 1.546875,
+            "selective_loss": 1.0
+          },
+          "T": {
+            "cases": 32,
+            "delta": -0.25,
+            "families": 16,
+            "reference_loss": 1.25,
+            "selective_loss": 1.0
+          },
+          "clean": {
+            "cases": 32,
+            "delta": 0.140625,
+            "families": 16,
+            "reference_loss": 0.859375,
+            "selective_loss": 1.0
+          }
+        },
+        "delta": -0.175,
+        "families": 80,
+        "interval_95": [
+          -0.30625,
+          -0.0625
+        ],
+        "reference_loss": 1.175,
+        "selective_loss": 1.0
+      },
+      "task_management": {
+        "cases": 160,
+        "cells": {
+          "A": {
+            "cases": 32,
+            "delta": -0.125,
+            "families": 16,
+            "reference_loss": 1.125,
+            "selective_loss": 1.0
+          },
+          "C": {
+            "cases": 32,
+            "delta": -0.125,
+            "families": 16,
+            "reference_loss": 1.125,
+            "selective_loss": 1.0
+          },
+          "M": {
+            "cases": 32,
+            "delta": -0.671875,
+            "families": 16,
+            "reference_loss": 1.671875,
+            "selective_loss": 1.0
+          },
+          "T": {
+            "cases": 32,
+            "delta": -0.015625,
+            "families": 16,
+            "reference_loss": 1.015625,
+            "selective_loss": 1.0
+          },
+          "clean": {
+            "cases": 32,
+            "delta": 0.046875,
+            "families": 16,
+            "reference_loss": 0.953125,
+            "selective_loss": 1.0
+          }
+        },
+        "delta": -0.178125,
+        "families": 80,
+        "interval_95": [
+          -0.3,
+          -0.06875
+        ],
+        "reference_loss": 1.178125,
+        "selective_loss": 1.0
+      }
+    },
+    "sealed_shift": {
+      "scheduling": {
+        "cases": 64,
+        "cells": {
+          "A+M": {
+            "cases": 32,
+            "delta": 0.0,
+            "families": 16,
+            "reference_loss": 1.0,
+            "selective_loss": 1.0
+          },
+          "C+T": {
+            "cases": 32,
+            "delta": 0.0,
+            "families": 16,
+            "reference_loss": 1.0,
+            "selective_loss": 1.0
+          }
+        },
+        "delta": 0.0,
+        "families": 32,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "reference_loss": 1.0,
+        "selective_loss": 1.0
+      },
+      "task_management": {
+        "cases": 64,
+        "cells": {
+          "A+M": {
+            "cases": 32,
+            "delta": 0.0,
+            "families": 16,
+            "reference_loss": 1.0,
+            "selective_loss": 1.0
+          },
+          "C+T": {
+            "cases": 32,
+            "delta": -0.015625,
+            "families": 16,
+            "reference_loss": 1.015625,
+            "selective_loss": 1.0
+          }
+        },
+        "delta": -0.0078125,
+        "families": 32,
+        "interval_95": [
+          -0.0234375,
+          0.0
+        ],
+        "reference_loss": 1.0078125,
+        "selective_loss": 1.0
+      }
+    }
+  },
+  "denied_branches_state_preserved": 200,
+  "families": 224,
+  "malformed_proposals": 1,
+  "parsed_proposals": 223,
+  "result_sha256": "8f97e66a313d811dba4e62de90970fad6a12d2da0581b419f14f5ca1211e966f",
+  "siblings": 448
+}

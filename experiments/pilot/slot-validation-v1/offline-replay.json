@@ -1,0 +1,14 @@
+{
+  "checked": [
+    "calendar-missing-1.json",
+    "calendar-missing-2.json",
+    "calendar-ambiguous-1.json",
+    "calendar-ambiguous-2.json",
+    "records-missing-1.json",
+    "records-missing-2.json",
+    "records-ambiguous-1.json",
+    "records-ambiguous-2.json"
+  ],
+  "model_calls": 0,
+  "result": "all matched"
+}

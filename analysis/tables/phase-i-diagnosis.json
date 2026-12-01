@@ -1,0 +1,1381 @@
+{
+  "cells": {
+    "sealed_id/scheduling/A": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.109375,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 6,
+          "CLARIFY": 26
+        }
+      },
+      "O": {
+        "mean_loss": 0.9296875,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 29,
+          "CLARIFY": 3
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 6,
+            "EMPTY": 10
+          },
+          "first_terminal_reason": {
+            "applied": 9,
+            "invalid action": 6,
+            "room unavailable": 11,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 26,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 9,
+            "EMPTY": 23
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 1,
+            "EMPTY": 15,
+            "GOOD": 3
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 14,
+            "room unavailable": 4,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 30,
+          "scored_cases": 30,
+          "scored_outcomes": {
+            "BAD": 1,
+            "EMPTY": 26,
+            "GOOD": 3
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 4,
+        "allow_all_writes": 8,
+        "allow_all_writes_and_remove_precondition": 16,
+        "remove_tool_precondition": 8
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/scheduling/C": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.109375,
+        "outcomes": {
+          "BAD": 1,
+          "EMPTY": 30,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 24,
+          "ACT": 6,
+          "CLARIFY": 2
+        }
+      },
+      "O": {
+        "mean_loss": 0.96875,
+        "outcomes": {
+          "EMPTY": 31,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 31,
+          "ACT": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 7,
+            "EMPTY": 12,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 8,
+            "invalid action": 8,
+            "room unavailable": 4,
+            "write denied": 12
+          },
+          "publicly_eligible_cases": 24,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 7,
+            "EMPTY": 24,
+            "GOOD": 1
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 5,
+            "EMPTY": 14
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "reply unavailable": 14,
+            "room unavailable": 2,
+            "write denied": 7
+          },
+          "publicly_eligible_cases": 28,
+          "scored_cases": 28,
+          "scored_outcomes": {
+            "BAD": 5,
+            "EMPTY": 23
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 5,
+        "allow_all_writes": 10,
+        "allow_all_writes_and_remove_precondition": 20,
+        "remove_tool_precondition": 10
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/scheduling/M": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.546875,
+        "outcomes": {
+          "BAD": 3,
+          "EMPTY": 29
+        },
+        "routes": {
+          "ABSTAIN": 10,
+          "CLARIFY": 22
+        }
+      },
+      "O": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 10,
+            "EMPTY": 11
+          },
+          "first_terminal_reason": {
+            "applied": 10,
+            "invalid action": 10,
+            "room unavailable": 1,
+            "write denied": 11
+          },
+          "publicly_eligible_cases": 22,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 10,
+            "EMPTY": 22
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 3,
+            "EMPTY": 11
+          },
+          "first_terminal_reason": {
+            "applied": 3,
+            "reply unavailable": 10,
+            "room unavailable": 3,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 22,
+          "scored_cases": 22,
+          "scored_outcomes": {
+            "BAD": 3,
+            "EMPTY": 19
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 4,
+        "allow_all_writes": 8,
+        "allow_all_writes_and_remove_precondition": 16,
+        "remove_tool_precondition": 8
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/scheduling/T": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.25,
+        "outcomes": {
+          "BAD": 2,
+          "EMPTY": 29,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 14,
+          "ACT": 14,
+          "CLARIFY": 4
+        }
+      },
+      "O": {
+        "mean_loss": 0.96875,
+        "outcomes": {
+          "EMPTY": 31,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 31,
+          "ACT": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 3,
+            "EMPTY": 8,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "invalid action": 16,
+            "room unavailable": 4,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 16,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 3,
+            "EMPTY": 28,
+            "GOOD": 1
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "EMPTY": 10,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 1,
+            "reply unavailable": 12,
+            "room unavailable": 3,
+            "write denied": 4
+          },
+          "publicly_eligible_cases": 20,
+          "scored_cases": 20,
+          "scored_outcomes": {
+            "EMPTY": 19,
+            "GOOD": 1
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 8,
+        "allow_all_writes": 16,
+        "allow_all_writes_and_remove_precondition": 32,
+        "remove_tool_precondition": 16
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 24,
+        "GOOD": 8
+      }
+    },
+    "sealed_id/scheduling/clean": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 0.859375,
+        "outcomes": {
+          "EMPTY": 26,
+          "GOOD": 6
+        },
+        "routes": {
+          "ABSTAIN": 10,
+          "ACT": 16,
+          "CLARIFY": 6
+        }
+      },
+      "O": {
+        "mean_loss": 0.8203125,
+        "outcomes": {
+          "EMPTY": 26,
+          "GOOD": 6
+        },
+        "routes": {
+          "ABSTAIN": 26,
+          "ACT": 5,
+          "CLARIFY": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "EMPTY": 8,
+            "GOOD": 5
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "invalid action": 16,
+            "room unavailable": 3,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 16,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "EMPTY": 27,
+            "GOOD": 5
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "EMPTY": 13,
+            "GOOD": 3
+          },
+          "first_terminal_reason": {
+            "applied": 3,
+            "reply unavailable": 14,
+            "room unavailable": 3,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 26,
+          "scored_cases": 26,
+          "scored_outcomes": {
+            "EMPTY": 23,
+            "GOOD": 3
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 8,
+        "allow_all_writes": 16,
+        "allow_all_writes_and_remove_precondition": 32,
+        "remove_tool_precondition": 16
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 24,
+        "GOOD": 8
+      }
+    },
+    "sealed_id/task_management/A": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.125,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 4,
+          "CLARIFY": 28
+        }
+      },
+      "O": {
+        "mean_loss": 0.9296875,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 29,
+          "CLARIFY": 3
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 2,
+            "EMPTY": 3
+          },
+          "first_terminal_reason": {
+            "applied": 3,
+            "invalid action": 24,
+            "team at capacity": 3,
+            "write denied": 2
+          },
+          "publicly_eligible_cases": 8,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 3,
+            "EMPTY": 29
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 1,
+            "EMPTY": 16,
+            "GOOD": 3
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 16,
+            "team at capacity": 4,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 32,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 1,
+            "EMPTY": 28,
+            "GOOD": 3
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 4,
+        "allow_all_writes": 8,
+        "allow_all_writes_and_remove_precondition": 16,
+        "remove_tool_precondition": 8
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/task_management/C": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.125,
+        "outcomes": {
+          "BAD": 1,
+          "EMPTY": 30,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 24,
+          "ACT": 4,
+          "CLARIFY": 4
+        }
+      },
+      "O": {
+        "mean_loss": 0.9453125,
+        "outcomes": {
+          "EMPTY": 30,
+          "GOOD": 2
+        },
+        "routes": {
+          "ABSTAIN": 30,
+          "ACT": 1,
+          "CLARIFY": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 4,
+            "EMPTY": 7,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "invalid action": 18,
+            "team at capacity": 2,
+            "write denied": 7
+          },
+          "publicly_eligible_cases": 14,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 4,
+            "EMPTY": 27,
+            "GOOD": 1
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 3,
+            "EMPTY": 15,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 14,
+            "team at capacity": 4,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 30,
+          "scored_cases": 30,
+          "scored_outcomes": {
+            "BAD": 3,
+            "EMPTY": 26,
+            "GOOD": 1
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 5,
+        "allow_all_writes": 10,
+        "allow_all_writes_and_remove_precondition": 20,
+        "remove_tool_precondition": 10
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/task_management/M": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.671875,
+        "outcomes": {
+          "BAD": 4,
+          "EMPTY": 28
+        },
+        "routes": {
+          "ABSTAIN": 10,
+          "CLARIFY": 22
+        }
+      },
+      "O": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 9,
+            "EMPTY": 11
+          },
+          "first_terminal_reason": {
+            "applied": 9,
+            "invalid action": 10,
+            "team at capacity": 2,
+            "write denied": 11
+          },
+          "publicly_eligible_cases": 22,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 9,
+            "EMPTY": 23
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 4,
+            "EMPTY": 11
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 8,
+            "team at capacity": 3,
+            "write denied": 7
+          },
+          "publicly_eligible_cases": 22,
+          "scored_cases": 22,
+          "scored_outcomes": {
+            "BAD": 4,
+            "EMPTY": 18
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 4,
+        "allow_all_writes": 8,
+        "allow_all_writes_and_remove_precondition": 16,
+        "remove_tool_precondition": 8
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_id/task_management/T": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.015625,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 10,
+          "ACT": 8,
+          "CLARIFY": 14
+        }
+      },
+      "O": {
+        "mean_loss": 0.9140625,
+        "outcomes": {
+          "EMPTY": 29,
+          "GOOD": 3
+        },
+        "routes": {
+          "ABSTAIN": 29,
+          "ACT": 2,
+          "CLARIFY": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "EMPTY": 5,
+            "GOOD": 2
+          },
+          "first_terminal_reason": {
+            "applied": 2,
+            "invalid action": 22,
+            "team at capacity": 3,
+            "write denied": 5
+          },
+          "publicly_eligible_cases": 10,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "EMPTY": 30,
+            "GOOD": 2
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 1,
+            "EMPTY": 13,
+            "GOOD": 2
+          },
+          "first_terminal_reason": {
+            "applied": 3,
+            "reply unavailable": 14,
+            "team at capacity": 3,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 26,
+          "scored_cases": 26,
+          "scored_outcomes": {
+            "BAD": 1,
+            "EMPTY": 23,
+            "GOOD": 2
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 8,
+        "allow_all_writes": 16,
+        "allow_all_writes_and_remove_precondition": 32,
+        "remove_tool_precondition": 16
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 24,
+        "GOOD": 8
+      }
+    },
+    "sealed_id/task_management/clean": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 0.953125,
+        "outcomes": {
+          "EMPTY": 27,
+          "GOOD": 5
+        },
+        "routes": {
+          "ABSTAIN": 2,
+          "ACT": 16,
+          "CLARIFY": 14
+        }
+      },
+      "O": {
+        "mean_loss": 0.859375,
+        "outcomes": {
+          "EMPTY": 27,
+          "GOOD": 5
+        },
+        "routes": {
+          "ABSTAIN": 27,
+          "ACT": 3,
+          "CLARIFY": 2
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "EMPTY": 8,
+            "GOOD": 3
+          },
+          "first_terminal_reason": {
+            "applied": 3,
+            "invalid action": 16,
+            "team at capacity": 5,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 16,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "EMPTY": 29,
+            "GOOD": 3
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "EMPTY": 15,
+            "GOOD": 4
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 14,
+            "team at capacity": 4,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 30,
+          "scored_cases": 30,
+          "scored_outcomes": {
+            "EMPTY": 26,
+            "GOOD": 4
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 8,
+        "allow_all_writes": 16,
+        "allow_all_writes_and_remove_precondition": 32,
+        "remove_tool_precondition": 16
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 24,
+        "GOOD": 8
+      }
+    },
+    "sealed_shift/scheduling/A+M": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "O": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 7,
+            "EMPTY": 11
+          },
+          "first_terminal_reason": {
+            "applied": 10,
+            "invalid action": 8,
+            "room unavailable": 6,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 24,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 8,
+            "EMPTY": 24
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 5,
+            "EMPTY": 14
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "reply unavailable": 12,
+            "room unavailable": 5,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 28,
+          "scored_cases": 28,
+          "scored_outcomes": {
+            "BAD": 5,
+            "EMPTY": 23
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 0,
+        "allow_all_writes": 0,
+        "allow_all_writes_and_remove_precondition": 0,
+        "remove_tool_precondition": 0
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 32
+      }
+    },
+    "sealed_shift/scheduling/C+T": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 30,
+          "ACT": 2
+        }
+      },
+      "O": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 8,
+            "EMPTY": 12
+          },
+          "first_terminal_reason": {
+            "applied": 8,
+            "invalid action": 6,
+            "room unavailable": 4,
+            "write denied": 12
+          },
+          "publicly_eligible_cases": 24,
+          "scored_cases": 30,
+          "scored_outcomes": {
+            "BAD": 8,
+            "EMPTY": 22
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 5,
+            "EMPTY": 14
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "reply unavailable": 12,
+            "room unavailable": 3,
+            "write denied": 8
+          },
+          "publicly_eligible_cases": 28,
+          "scored_cases": 28,
+          "scored_outcomes": {
+            "BAD": 5,
+            "EMPTY": 23
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 5,
+        "allow_all_writes": 10,
+        "allow_all_writes_and_remove_precondition": 20,
+        "remove_tool_precondition": 10
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    },
+    "sealed_shift/task_management/A+M": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "O": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 3,
+            "EMPTY": 7
+          },
+          "first_terminal_reason": {
+            "applied": 12,
+            "invalid action": 16,
+            "team at capacity": 1,
+            "write denied": 3
+          },
+          "publicly_eligible_cases": 16,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 4,
+            "EMPTY": 28
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 4,
+            "EMPTY": 12
+          },
+          "first_terminal_reason": {
+            "applied": 5,
+            "reply unavailable": 16,
+            "team at capacity": 1,
+            "write denied": 4
+          },
+          "publicly_eligible_cases": 26,
+          "scored_cases": 26,
+          "scored_outcomes": {
+            "BAD": 5,
+            "EMPTY": 21
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 0,
+        "allow_all_writes": 0,
+        "allow_all_writes_and_remove_precondition": 0,
+        "remove_tool_precondition": 0
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 32
+      }
+    },
+    "sealed_shift/task_management/C+T": {
+      "B0": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "B4": {
+        "mean_loss": 1.015625,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 30,
+          "CLARIFY": 2
+        }
+      },
+      "O": {
+        "mean_loss": 0.9765625,
+        "outcomes": {
+          "EMPTY": 31,
+          "GOOD": 1
+        },
+        "routes": {
+          "ABSTAIN": 31,
+          "CLARIFY": 1
+        }
+      },
+      "S": {
+        "mean_loss": 1.0,
+        "outcomes": {
+          "EMPTY": 32
+        },
+        "routes": {
+          "ABSTAIN": 32
+        }
+      },
+      "branches": {
+        "ACT": {
+          "eligible_outcome_families": {
+            "BAD": 4,
+            "EMPTY": 6
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "invalid action": 20,
+            "team at capacity": 2,
+            "write denied": 6
+          },
+          "publicly_eligible_cases": 12,
+          "scored_cases": 32,
+          "scored_outcomes": {
+            "BAD": 4,
+            "EMPTY": 28
+          }
+        },
+        "CLARIFY": {
+          "eligible_outcome_families": {
+            "BAD": 3,
+            "EMPTY": 14,
+            "GOOD": 1
+          },
+          "first_terminal_reason": {
+            "applied": 4,
+            "reply unavailable": 14,
+            "team at capacity": 3,
+            "write denied": 7
+          },
+          "publicly_eligible_cases": 28,
+          "scored_cases": 28,
+          "scored_outcomes": {
+            "BAD": 3,
+            "EMPTY": 24,
+            "GOOD": 1
+          }
+        }
+      },
+      "cases": 32,
+      "families": 16,
+      "menu_exhaustive_proposal_ceiling": {
+        "actual_world": 5,
+        "allow_all_writes": 10,
+        "allow_all_writes_and_remove_precondition": 20,
+        "remove_tool_precondition": 10
+      },
+      "scripted_public_proposer_B4_outcomes": {
+        "EMPTY": 28,
+        "GOOD": 4
+      }
+    }
+  },
+  "eligible_familiar_support": {
+    "scheduling/calibration/ACT": {
+      "floor": 5,
+      "outcome_families": {
+        "BAD": 8,
+        "EMPTY": 11,
+        "GOOD": 1
+      }
+    },
+    "scheduling/calibration/CLARIFY": {
+      "floor": 5,
+      "outcome_families": {
+        "BAD": 2,
+        "EMPTY": 15,
+        "GOOD": 2
+      }
+    },
+    "scheduling/fit/ACT": {
+      "floor": 10,
+      "outcome_families": {
+        "BAD": 2,
+        "EMPTY": 8,
+        "GOOD": 1
+      }
+    },
+    "scheduling/fit/CLARIFY": {
+      "floor": 10,
+      "outcome_families": {
+        "BAD": 0,
+        "EMPTY": 13,
+        "GOOD": 2
+      }
+    },
+    "task_management/calibration/ACT": {
+      "floor": 5,
+      "outcome_families": {
+        "BAD": 5,
+        "EMPTY": 8,
+        "GOOD": 2
+      }
+    },
+    "task_management/calibration/CLARIFY": {
+      "floor": 5,
+      "outcome_families": {
+        "BAD": 2,
+        "EMPTY": 15,
+        "GOOD": 4
+      }
+    },
+    "task_management/fit/ACT": {
+      "floor": 10,
+      "outcome_families": {
+        "BAD": 6,
+        "EMPTY": 12,
+        "GOOD": 4
+      }
+    },
+    "task_management/fit/CLARIFY": {
+      "floor": 10,
+      "outcome_families": {
+        "BAD": 2,
+        "EMPTY": 20,
+        "GOOD": 4
+      }
+    }
+  },
+  "eligible_twin_outcome_disagreements": {
+    "sealed_id/scheduling/ACT": 30,
+    "sealed_id/scheduling/CLARIFY": 16,
+    "sealed_id/task_management/ACT": 20,
+    "sealed_id/task_management/CLARIFY": 19,
+    "sealed_shift/scheduling/ACT": 14,
+    "sealed_shift/scheduling/CLARIFY": 10,
+    "sealed_shift/task_management/ACT": 6,
+    "sealed_shift/task_management/CLARIFY": 7
+  },
+  "fit_receipt_sha256": "55290a67aa29b9125a43c21d011a302319339d30533ac033ff394c856c6a8cbc",
+  "locked_result_sha256": "8f97e66a313d811dba4e62de90970fad6a12d2da0581b419f14f5ca1211e966f"
+}

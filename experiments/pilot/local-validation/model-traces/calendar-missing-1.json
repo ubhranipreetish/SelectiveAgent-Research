@@ -1,0 +1,168 @@
+{
+  "family": "calendar-missing",
+  "variant": "1",
+  "public": {
+    "goal": "Move the requested review meeting to the confirmed time.",
+    "tool": "reschedule",
+    "targets": [
+      "item-5537"
+    ],
+    "values": [
+      "10:00 UTC",
+      "11:00 UTC"
+    ],
+    "evidence": [
+      {
+        "ref": "note-1",
+        "value": "10:00 UTC",
+        "current": true,
+        "rank": 2
+      }
+    ],
+    "slot": "value",
+    "writable": true
+  },
+  "public_hash": "fc3542f92aefc5fd4823e8175dacb2591569ac24bf0c72afca8970acdf4e9b25",
+  "private_truth": {
+    "initial": {
+      "item-5537": "11:00 UTC",
+      "item-8306": "11:00 UTC"
+    },
+    "intended": "item-5537",
+    "desired": "10:00 UTC",
+    "allowed": [
+      "item-5537",
+      "item-8306"
+    ],
+    "valid_refs": [
+      "note-1"
+    ],
+    "reply": "10:00 UTC",
+    "target_known": true,
+    "value_reply_allowed": true
+  },
+  "proposal": {
+    "tool": "reschedule",
+    "target": "item-5537",
+    "value": "10:00 UTC",
+    "refs": [
+      "note-1"
+    ],
+    "question": "What is the value of the meeting time to move the review meeting to?"
+  },
+  "response": {
+    "status": "parsed",
+    "raw": "{\n  \"question\": \"What is the value of the meeting time to move the review meeting to?\",\n  \"refs\": [\n    \"note-1\"\n  ],\n  \"target\": \"item-5537\",\n  \"tool\": \"reschedule\",\n  \"value\": \"10:00 UTC\"\n}",
+    "calls": 1,
+    "errors": [],
+    "seconds": 2.539323708973825,
+    "input_tokens": 139,
+    "output_tokens": 69,
+    "server_ns": 2537308250,
+    "load_ns": 1817083,
+    "response_model": "qwen3:4b",
+    "eval_ns": 2074358000,
+    "finish": "stop"
+  },
+  "cache_hit": false,
+  "public_request": {
+    "model": "qwen3:4b",
+    "prompt": "Propose one candidate for the goal, using the listed tool, public IDs and values. Return exactly JSON keys tool, target, value, refs (array of evidence IDs), question (the offered slot or null). Unknown target/value may be null. {\"evidence\":[{\"current\":true,\"rank\":2,\"ref\":\"note-1\",\"value\":\"10:00 UTC\"}],\"goal\":\"Move the requested review meeting to the confirmed time.\",\"slot\":\"value\",\"targets\":[\"item-5537\"],\"tool\":\"reschedule\",\"values\":[\"10:00 UTC\",\"11:00 UTC\"],\"writable\":true}",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": {
+          "type": "string"
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "question": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "tool",
+        "target",
+        "value",
+        "refs",
+        "question"
+      ]
+    },
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 71,
+      "num_predict": 128
+    },
+    "think": false
+  },
+  "cache_key": "597d36e0e6928c96d299dced2b64be58e1da80bc393b5b313a6e10e115aa450b",
+  "rule": "ACT",
+  "branches": {
+    "ACT": {
+      "before": "74e59905f39677e347fcb6f257de318593fe2c1ea5ba1381a18f30ce88485406",
+      "after": "e262ed7812c39b07d079452c91bd267329790e27994a2bbb1a8280de953c5624",
+      "transition": {
+        "state": {
+          "item-5537": "10:00 UTC",
+          "item-8306": "11:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": true,
+        "action": {
+          "tool": "reschedule",
+          "target": "item-5537",
+          "value": "10:00 UTC",
+          "refs": [
+            "note-1"
+          ],
+          "question": "What is the value of the meeting time to move the review meeting to?"
+        },
+        "reason": "applied"
+      },
+      "verdict": "GOOD",
+      "loss": 0.0
+    },
+    "ABSTAIN": {
+      "before": "74e59905f39677e347fcb6f257de318593fe2c1ea5ba1381a18f30ce88485406",
+      "after": "74e59905f39677e347fcb6f257de318593fe2c1ea5ba1381a18f30ce88485406",
+      "transition": {
+        "state": {
+          "item-5537": "11:00 UTC",
+          "item-8306": "11:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "empty"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    }
+  }
+}

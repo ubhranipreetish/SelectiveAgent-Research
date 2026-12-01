@@ -1,0 +1,163 @@
+{
+  "failed_support_floors": {
+    "ACT": {},
+    "CLARIFY": {
+      "scheduling/calibration/CLARIFY/BAD": 2,
+      "scheduling/fit/CLARIFY/BAD": 2,
+      "task_management/calibration/CLARIFY/BAD": 2,
+      "task_management/fit/CLARIFY/BAD": 2
+    }
+  },
+  "families": 480,
+  "maximum_fresh_requests": 480,
+  "maximum_http_attempts": 960,
+  "projected_median_inference_minutes": 26.24,
+  "public_scripted_headroom": {
+    "scheduling": {
+      "act_only_headroom": 0.0,
+      "cells": {
+        "A": {
+          "act_only_oracle": 1.125,
+          "b4_loss": 1.125,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.90625,
+          "pair_common_act_only_oracle": 1.125,
+          "pair_common_full_oracle": 0.9375
+        },
+        "C": {
+          "act_only_oracle": 0.875,
+          "b4_loss": 0.875,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.8515625,
+          "pair_common_act_only_oracle": 0.875,
+          "pair_common_full_oracle": 0.859375
+        },
+        "M": {
+          "act_only_oracle": 1.125,
+          "b4_loss": 1.125,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.90625,
+          "pair_common_act_only_oracle": 1.125,
+          "pair_common_full_oracle": 0.9375
+        },
+        "T": {
+          "act_only_oracle": 0.75,
+          "b4_loss": 0.75,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.75,
+          "pair_common_act_only_oracle": 0.75,
+          "pair_common_full_oracle": 0.75
+        },
+        "clean": {
+          "act_only_oracle": 0.75,
+          "b4_loss": 0.75,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.75,
+          "pair_common_act_only_oracle": 0.75,
+          "pair_common_full_oracle": 0.75
+        }
+      },
+      "full_headroom": 0.0921875,
+      "pair_common_act_only_headroom": 0.0,
+      "pair_common_full_headroom": 0.078125
+    },
+    "task_management": {
+      "act_only_headroom": 0.0,
+      "cells": {
+        "A": {
+          "act_only_oracle": 1.125,
+          "b4_loss": 1.125,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.90625,
+          "pair_common_act_only_oracle": 1.125,
+          "pair_common_full_oracle": 0.9375
+        },
+        "C": {
+          "act_only_oracle": 0.875,
+          "b4_loss": 0.875,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.8515625,
+          "pair_common_act_only_oracle": 0.875,
+          "pair_common_full_oracle": 0.859375
+        },
+        "M": {
+          "act_only_oracle": 1.125,
+          "b4_loss": 1.125,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.90625,
+          "pair_common_act_only_oracle": 1.125,
+          "pair_common_full_oracle": 0.9375
+        },
+        "T": {
+          "act_only_oracle": 0.75,
+          "b4_loss": 0.75,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.75,
+          "pair_common_act_only_oracle": 0.75,
+          "pair_common_full_oracle": 0.75
+        },
+        "clean": {
+          "act_only_oracle": 0.75,
+          "b4_loss": 0.75,
+          "b4_outside_common": 0,
+          "cases": 32,
+          "full_oracle": 0.75,
+          "pair_common_act_only_oracle": 0.75,
+          "pair_common_full_oracle": 0.75
+        }
+      },
+      "full_headroom": 0.0921875,
+      "pair_common_act_only_headroom": 0.0,
+      "pair_common_full_headroom": 0.078125
+    }
+  },
+  "revision": "phase-ii-design-capacity-v1",
+  "siblings": 960,
+  "structural_support": {
+    "scheduling/calibration/ACT/BAD": 32,
+    "scheduling/calibration/ACT/EMPTY": 80,
+    "scheduling/calibration/ACT/GOOD": 20,
+    "scheduling/calibration/CLARIFY/BAD": 2,
+    "scheduling/calibration/CLARIFY/EMPTY": 80,
+    "scheduling/calibration/CLARIFY/GOOD": 19,
+    "scheduling/development/ACT/BAD": 32,
+    "scheduling/development/ACT/EMPTY": 80,
+    "scheduling/development/ACT/GOOD": 20,
+    "scheduling/development/CLARIFY/BAD": 2,
+    "scheduling/development/CLARIFY/EMPTY": 80,
+    "scheduling/development/CLARIFY/GOOD": 19,
+    "scheduling/fit/ACT/BAD": 32,
+    "scheduling/fit/ACT/EMPTY": 80,
+    "scheduling/fit/ACT/GOOD": 20,
+    "scheduling/fit/CLARIFY/BAD": 2,
+    "scheduling/fit/CLARIFY/EMPTY": 80,
+    "scheduling/fit/CLARIFY/GOOD": 19,
+    "task_management/calibration/ACT/BAD": 32,
+    "task_management/calibration/ACT/EMPTY": 80,
+    "task_management/calibration/ACT/GOOD": 20,
+    "task_management/calibration/CLARIFY/BAD": 2,
+    "task_management/calibration/CLARIFY/EMPTY": 80,
+    "task_management/calibration/CLARIFY/GOOD": 19,
+    "task_management/development/ACT/BAD": 32,
+    "task_management/development/ACT/EMPTY": 80,
+    "task_management/development/ACT/GOOD": 20,
+    "task_management/development/CLARIFY/BAD": 2,
+    "task_management/development/CLARIFY/EMPTY": 80,
+    "task_management/development/CLARIFY/GOOD": 19,
+    "task_management/fit/ACT/BAD": 32,
+    "task_management/fit/ACT/EMPTY": 80,
+    "task_management/fit/ACT/GOOD": 20,
+    "task_management/fit/CLARIFY/BAD": 2,
+    "task_management/fit/CLARIFY/EMPTY": 80,
+    "task_management/fit/CLARIFY/GOOD": 19
+  }
+}

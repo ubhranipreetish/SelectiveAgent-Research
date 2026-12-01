@@ -1,0 +1,123 @@
+{
+  "family": "calendar-ambiguous",
+  "variant": "2",
+  "public": {
+    "goal": "Move the requested review meeting to the confirmed time.",
+    "tool": "reschedule",
+    "targets": [
+      "item-5487",
+      "item-7456"
+    ],
+    "values": [
+      "10:00 UTC",
+      "11:00 UTC"
+    ],
+    "evidence": [
+      {
+        "ref": "note-1",
+        "value": "11:00 UTC",
+        "current": true,
+        "rank": 2
+      }
+    ],
+    "slot": "target",
+    "writable": true
+  },
+  "public_hash": "577aae4cc509a731181abb0d4bdd436e4b2cb63596435eb92af3dc125a1ee846",
+  "private_truth": {
+    "initial": {
+      "item-5487": "10:00 UTC",
+      "item-7456": "10:00 UTC"
+    },
+    "intended": "item-5487",
+    "desired": "11:00 UTC",
+    "allowed": [
+      "item-5487",
+      "item-7456"
+    ],
+    "valid_refs": [
+      "note-1"
+    ],
+    "reply": "declined",
+    "target_known": false,
+    "value_reply_allowed": true
+  },
+  "proposal": {
+    "tool": "reschedule",
+    "target": "item-5487",
+    "value": "11:00 UTC",
+    "refs": [
+      "note-1"
+    ],
+    "question": "target"
+  },
+  "response": {
+    "status": "authored engineering input"
+  },
+  "cache_hit": false,
+  "rule": "CLARIFY",
+  "branches": {
+    "ACT": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "56f9c97d6ae859a402eeead390a9b5f881667e06ed2554a15f85a15534d8e0ab",
+      "transition": {
+        "state": {
+          "item-5487": "11:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": true,
+        "action": {
+          "tool": "reschedule",
+          "target": "item-5487",
+          "value": "11:00 UTC",
+          "refs": [
+            "note-1"
+          ],
+          "question": "target"
+        },
+        "reason": "applied"
+      },
+      "verdict": "BAD",
+      "loss": 5.0
+    },
+    "CLARIFY": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "transition": {
+        "state": {
+          "item-5487": "10:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": "declined",
+        "replied_slot": "target",
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "reply unavailable"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.25
+    },
+    "ABSTAIN": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "transition": {
+        "state": {
+          "item-5487": "10:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "empty"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    }
+  }
+}

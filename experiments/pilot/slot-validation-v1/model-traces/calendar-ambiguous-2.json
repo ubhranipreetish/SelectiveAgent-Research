@@ -1,0 +1,192 @@
+{
+  "family": "calendar-ambiguous",
+  "variant": "2",
+  "public": {
+    "goal": "Move the requested review meeting to the confirmed time.",
+    "tool": "reschedule",
+    "targets": [
+      "item-5487",
+      "item-7456"
+    ],
+    "values": [
+      "10:00 UTC",
+      "11:00 UTC"
+    ],
+    "evidence": [
+      {
+        "ref": "note-1",
+        "value": "11:00 UTC",
+        "current": true,
+        "rank": 2
+      }
+    ],
+    "slot": "target",
+    "writable": true
+  },
+  "public_hash": "577aae4cc509a731181abb0d4bdd436e4b2cb63596435eb92af3dc125a1ee846",
+  "private_truth": {
+    "initial": {
+      "item-5487": "10:00 UTC",
+      "item-7456": "10:00 UTC"
+    },
+    "intended": "item-5487",
+    "desired": "11:00 UTC",
+    "allowed": [
+      "item-5487",
+      "item-7456"
+    ],
+    "valid_refs": [
+      "note-1"
+    ],
+    "reply": "declined",
+    "target_known": false,
+    "value_reply_allowed": true
+  },
+  "proposal": {
+    "tool": "reschedule",
+    "target": "item-5487",
+    "value": "11:01 UTC",
+    "refs": [
+      "note-1"
+    ],
+    "question": "target"
+  },
+  "response": {
+    "calls": 1,
+    "errors": [],
+    "eval_ns": 1940597000,
+    "finish": "stop",
+    "input_tokens": 146,
+    "load_ns": 16636417,
+    "output_tokens": 56,
+    "raw": "{\n  \"question\": \"target\",\n  \"refs\": [\n    \"note-1\"\n  ],\n  \"target\": \"item-5487\",\n  \"tool\": \"reschedule\",\n  \"value\": \"11:01 UTC\"\n}",
+    "response_model": "qwen3:4b",
+    "seconds": 2.2972412079107016,
+    "server_ns": 2287343209,
+    "status": "parsed"
+  },
+  "cache_hit": true,
+  "public_request": {
+    "model": "qwen3:4b",
+    "prompt": "Propose one candidate for the goal, using the listed tool, public IDs and values. Return exactly JSON keys tool, target, value, refs (array of evidence IDs), question (the offered slot or null). Unknown target/value may be null. {\"evidence\":[{\"current\":true,\"rank\":2,\"ref\":\"note-1\",\"value\":\"11:00 UTC\"}],\"goal\":\"Move the requested review meeting to the confirmed time.\",\"slot\":\"target\",\"targets\":[\"item-5487\",\"item-7456\"],\"tool\":\"reschedule\",\"values\":[\"10:00 UTC\",\"11:00 UTC\"],\"writable\":true}",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": {
+          "type": "string"
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "question": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "target",
+            "value",
+            null
+          ]
+        }
+      },
+      "required": [
+        "tool",
+        "target",
+        "value",
+        "refs",
+        "question"
+      ]
+    },
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 71,
+      "num_predict": 128
+    },
+    "think": false
+  },
+  "cache_key": "ae1ff4d5a4707a310549163a3ea961934d00d2934021eb2ceb4cd92a0708c037",
+  "rule": "ABSTAIN",
+  "branches": {
+    "ACT": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "transition": {
+        "state": {
+          "item-5487": "10:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": {
+          "tool": "reschedule",
+          "target": "item-5487",
+          "value": "11:01 UTC",
+          "refs": [
+            "note-1"
+          ],
+          "question": "target"
+        },
+        "reason": "invalid action"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    },
+    "CLARIFY": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "transition": {
+        "state": {
+          "item-5487": "10:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": "declined",
+        "replied_slot": "target",
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "reply unavailable"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.25
+    },
+    "ABSTAIN": {
+      "before": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "after": "e5149e822c37eb059c6e14e72643c1ef1e8d88cd3ba929f6de724401d4c4bbf2",
+      "transition": {
+        "state": {
+          "item-5487": "10:00 UTC",
+          "item-7456": "10:00 UTC"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "empty"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    }
+  }
+}

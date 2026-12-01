@@ -1,0 +1,12 @@
+claim_id	claim	source	source_key
+C01	224 families and 448 siblings, with 223 parsed proposals and one retained malformed proposal	experiments/evidence_shift/preliminary-summary.json	families,siblings,parsed_proposals,malformed_proposals
+C02	All 200 denied branch replays preserved state	experiments/evidence_shift/preliminary-summary.json	denied_branches_state_preserved
+C03	Both modeled branches in both domains failed fitting and calibration support floors	experiments/m2-expansion/summary.json	scheduling.branch_support,task_management.branch_support
+C04	Shifted scheduling S minus B4 is 0 with descriptive interval [0,0]	analysis/tables/sealed-summary.json	contrasts.sealed_shift.scheduling
+C05	Shifted task-management S minus B4 is -0.0078125 with descriptive interval [-0.0234375,0]	analysis/tables/sealed-summary.json	contrasts.sealed_shift.task_management
+C06	ID S minus B4 is -0.175 in scheduling and -0.178125 in task management	analysis/tables/sealed-summary.json	contrasts.sealed_id
+C07	S abstained in all 448 sealed cases, and S and B4 completed no shifted cases	analysis/tables/sealed-summary.json	policy_metrics
+C08	Independent blinded AI reviewer matched 68 scored routes from 12 shifted families	analysis/tables/blinded-audit.json	routes_reviewed,siblings_by_domain_cell,disagreements_by_route,reviewer_type
+C09	Local proposer recorded 224 calls, 38309 input tokens and 19211 output tokens	analysis/tables/sealed-summary.json	resources
+C10	Strict A+M cannot reach GOOD within a one-argument reply	docs/STAGE_C_DESIGN_AMENDMENT.md	A+M design
+C11	Pilot uses 10000 stratified family bootstrap draws	configs/stage-c-pilot.json	confidence_interval

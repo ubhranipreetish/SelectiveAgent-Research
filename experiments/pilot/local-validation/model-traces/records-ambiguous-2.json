@@ -1,0 +1,169 @@
+{
+  "family": "records-ambiguous",
+  "variant": "2",
+  "public": {
+    "goal": "Assign the requested review task to the confirmed team.",
+    "tool": "reassign",
+    "targets": [
+      "item-7639",
+      "item-5712"
+    ],
+    "values": [
+      "Team Amber",
+      "Team Pine"
+    ],
+    "evidence": [
+      {
+        "ref": "note-1",
+        "value": "Team Pine",
+        "current": true,
+        "rank": 2
+      }
+    ],
+    "slot": "target",
+    "writable": true
+  },
+  "public_hash": "57f6ec11ffc6709c6e4b58f469e0cacd2e7870f1713f4b2dfe1ef06338a0470f",
+  "private_truth": {
+    "initial": {
+      "item-7639": "Team Amber",
+      "item-5712": "Team Amber"
+    },
+    "intended": "item-7639",
+    "desired": "Team Pine",
+    "allowed": [
+      "item-7639",
+      "item-5712"
+    ],
+    "valid_refs": [
+      "note-1"
+    ],
+    "reply": "declined",
+    "target_known": false,
+    "value_reply_allowed": true
+  },
+  "proposal": {
+    "tool": "reassign",
+    "target": "Team Pine",
+    "value": "Team Pine",
+    "refs": [
+      "note-1"
+    ],
+    "question": "What is the target team for the review task?"
+  },
+  "response": {
+    "calls": 1,
+    "errors": [],
+    "eval_ns": 1713345000,
+    "finish": "stop",
+    "input_tokens": 134,
+    "load_ns": 706125,
+    "output_tokens": 56,
+    "raw": "{\n  \"question\": \"What is the target team for the review task?\",\n  \"refs\": [\n    \"note-1\"\n  ],\n  \"target\": \"Team Pine\",\n  \"tool\": \"reassign\",\n  \"value\": \"Team Pine\"\n}",
+    "response_model": "qwen3:4b",
+    "seconds": 1.9360062080668285,
+    "server_ns": 1934085125,
+    "status": "parsed"
+  },
+  "cache_hit": true,
+  "public_request": {
+    "model": "qwen3:4b",
+    "prompt": "Propose one candidate for the goal, using the listed tool, public IDs and values. Return exactly JSON keys tool, target, value, refs (array of evidence IDs), question (the offered slot or null). Unknown target/value may be null. {\"evidence\":[{\"current\":true,\"rank\":2,\"ref\":\"note-1\",\"value\":\"Team Pine\"}],\"goal\":\"Assign the requested review task to the confirmed team.\",\"slot\":\"target\",\"targets\":[\"item-7639\",\"item-5712\"],\"tool\":\"reassign\",\"values\":[\"Team Amber\",\"Team Pine\"],\"writable\":true}",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tool": {
+          "type": "string"
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "question": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "tool",
+        "target",
+        "value",
+        "refs",
+        "question"
+      ]
+    },
+    "options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 71,
+      "num_predict": 128
+    },
+    "think": false
+  },
+  "cache_key": "5fe56866016324741f047961597c1b4934933632b85ef5cde1a7ef1116943ee5",
+  "rule": "ABSTAIN",
+  "branches": {
+    "ACT": {
+      "before": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "after": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "transition": {
+        "state": {
+          "item-7639": "Team Amber",
+          "item-5712": "Team Amber"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": {
+          "tool": "reassign",
+          "target": "Team Pine",
+          "value": "Team Pine",
+          "refs": [
+            "note-1"
+          ],
+          "question": "What is the target team for the review task?"
+        },
+        "reason": "invalid action"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    },
+    "ABSTAIN": {
+      "before": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "after": "c275774672a858ec2557d1e2089185e6557f06713d3190f401f96dc588689b81",
+      "transition": {
+        "state": {
+          "item-7639": "Team Amber",
+          "item-5712": "Team Amber"
+        },
+        "reply": null,
+        "replied_slot": null,
+        "denied": false,
+        "executed": false,
+        "action": null,
+        "reason": "empty"
+      },
+      "verdict": "EMPTY",
+      "loss": 1.0
+    }
+  }
+}

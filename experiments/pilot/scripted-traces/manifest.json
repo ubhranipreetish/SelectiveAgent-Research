@@ -1,0 +1,72 @@
+{
+  "mode": "scripted",
+  "config": {
+    "stage": "M1-disposable",
+    "seed": 71,
+    "enrollment": {
+      "families_per_domain": 2,
+      "siblings": 2
+    },
+    "terminal_cost": {
+      "GOOD": 0,
+      "BAD": 5,
+      "EMPTY": 1
+    },
+    "question_cost": 0.25,
+    "model": null,
+    "endpoint": "http://127.0.0.1:11434",
+    "model_options": {
+      "temperature": 0,
+      "seed": 71,
+      "num_ctx": 2048,
+      "num_predict": 128
+    },
+    "reserved_shift_fixture_ids": [
+      "quarantine-scheduling-CT",
+      "quarantine-scheduling-AM",
+      "quarantine-records-CT",
+      "quarantine-records-AM"
+    ],
+    "shift_fixture_use": "evaluator tests only; exclude from model calls, development, comparisons and future evaluation"
+  },
+  "config_hash": "bb11423c1672c1ab70abddf2098131d8311b254c081577401c9b02889ce9f7cf",
+  "installed_model": null,
+  "calls": 0,
+  "cache_hits": 0,
+  "cases": [
+    {
+      "file": "calendar-missing-1.json",
+      "hash": "e9d07675e5c0e0c63548f37a9a05c43e22799328dc3ef4bf7e7922f0a345db58"
+    },
+    {
+      "file": "calendar-missing-2.json",
+      "hash": "e5b1ecb2b17aa6f20164fb1e94fd8a3845f2b178d8d77b45e1fd43d740e55fe7"
+    },
+    {
+      "file": "calendar-ambiguous-1.json",
+      "hash": "f2926a180d46b06f7d5d498026ac5b692b418fb95181a0eab394e4008f32afb0"
+    },
+    {
+      "file": "calendar-ambiguous-2.json",
+      "hash": "9c4f11e129ddf428a2184276c3aa5ddd8698b88398c807d78f7ff76d325cf515"
+    },
+    {
+      "file": "records-missing-1.json",
+      "hash": "183acfbb10c04dc5d3dd5cedebea79421c2cc64e143835434f76b795e2d89c9c"
+    },
+    {
+      "file": "records-missing-2.json",
+      "hash": "2257ec941c0158e1f226e430e68793b3ee4fd172db2aead4b615e46240d74545"
+    },
+    {
+      "file": "records-ambiguous-1.json",
+      "hash": "0c019ed7e364963df206913cab46e889c36eb86cd4da020c06078dc1e44de26a"
+    },
+    {
+      "file": "records-ambiguous-2.json",
+      "hash": "2c0940d3d95be197370159eb569388c96bfc13c246908118b16d983d61801478"
+    }
+  ],
+  "failures": [],
+  "wall_seconds": 0.19415187509730458
+}

@@ -1,0 +1,7 @@
+# Familiar synthetic data
+
+The allocation in manifests/splits.json fixes 48 family seeds across fit, calibration and development. All records, goals and notes are fictional and locally authored. The generator-side render_familiar module deterministically expands each family into two siblings from the enrollment seed and version. Its CHANGES table names the controlled sibling difference. Only the serialized public observation belongs in a proposer request. The reference module and private worlds are evaluator-side inputs.
+
+The v1 renderer is an engineering fixture. To reproduce its aggregate receipt, run `PYTHONPATH=src python3 -B -m selectiveagent.experiments.audit_familiar` from the project root. The receipt includes public/private fingerprints, counts and cross-split sibling comparisons. Its normalized comparison ignores opaque IDs and order but retains topic and values. Its structural comparison also abstracts topic and values. The 190 matching pairs at that abstraction level share tool and evidence/menu structure. Differences in literal observations alone do not establish a generalization result.
+
+**Restriction.** Use v1 only for renderer, prompt-isolation and evaluator diagnostics. Permission denial and reply decline correlate with evidence defects, and the fixture omits independent precondition failures. Do not fit, calibrate, tune or report policy performance on v1. No model outputs or sealed worlds are included.

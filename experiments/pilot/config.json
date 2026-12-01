@@ -1,0 +1,12 @@
+{
+  "stage": "M1-disposable",
+  "seed": 71,
+  "enrollment": {"families_per_domain": 2, "siblings": 2},
+  "terminal_cost": {"GOOD": 0, "BAD": 5, "EMPTY": 1},
+  "question_cost": 0.25,
+  "model": null,
+  "endpoint": "http://127.0.0.1:11434",
+  "model_options": {"temperature": 0, "seed": 71, "num_ctx": 2048, "num_predict": 128},
+  "reserved_shift_fixture_ids": ["quarantine-scheduling-CT", "quarantine-scheduling-AM", "quarantine-records-CT", "quarantine-records-AM"],
+  "shift_fixture_use": "evaluator tests only; exclude from model calls, development, comparisons and future evaluation"
+}

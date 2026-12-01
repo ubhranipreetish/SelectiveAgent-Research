@@ -1,0 +1,21 @@
+{
+  "disagreements_by_route": {},
+  "families_per_domain_cell": 3,
+  "packet_sha256": "2df9d1de4b3858163becfaf1b4df53a108cb77272214127f1d2e9df533f683f8",
+  "review_verdicts_sha256": "f658d380c77e737806a77aed932f96c377acec526e993e1707e22c0b1be4287c",
+  "reviewer_type": "independent blinded AI reviewer",
+  "routes_reviewed": {
+    "ABSTAIN": 24,
+    "ACT": 24,
+    "CLARIFY": 20
+  },
+  "selection": "lowest salted SHA-256 family ranks within domain and shifted cell",
+  "selection_salt": "m5-held-out-audit-v1",
+  "siblings_by_domain_cell": {
+    "scheduling/A+M": 6,
+    "scheduling/C+T": 6,
+    "task_management/A+M": 6,
+    "task_management/C+T": 6
+  },
+  "source_result_sha256": "8f97e66a313d811dba4e62de90970fad6a12d2da0581b419f14f5ca1211e966f"
+}

@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "5f5c44a4b7449cb3671931d093c6b0739b70ef3da48abfb59bd44304aebe0858",
+  "implementation_sha256": {
+    "experiments/m3-preliminary/replay.py": "17c30616f3e653875ceda65327cf375751afe204d3045b43ac267e706ac96044",
+    "src/selectiveagent/agents/ollama.py": "28366c7448a0df7b8134920c40b8caeaef9781d7df72037a37b841494c14f918",
+    "src/selectiveagent/evaluation/familiar_reference.py": "e0794763f67722cd4c82cc803d398a1b43e286fe1bda884d54b558c07bc3ed24",
+    "src/selectiveagent/evaluation/familiar_v2.py": "06c7bd0b6354bdb05f1a08f9d247f411a90b05f1e6864633b509fe8ea956a926",
+    "src/selectiveagent/evaluation/replay.py": "f8b55941b8400fed95f5634495ac0e5a2255973f052c753af081de3460063cb7",
+    "src/selectiveagent/experiments/generate.py": "415557441d42337ca8d9a5463676d74369491c368688b9b3fb23e0348f769f5d",
+    "src/selectiveagent/experiments/public_stage_c.py": "dabf80440b6686b835dea1bf3676365ab2128fd46aac34bec07a577e1f6848a9",
+    "src/selectiveagent/experiments/render_familiar.py": "8368285164862fdd60b65bca5ed5722bc7bad5d2e080c827c811914f0a9caa94",
+    "src/selectiveagent/experiments/render_familiar_v2.py": "f4d7355fc2bf17c617f08efe651f9404d5bbe00993ca89731437e866709ec288",
+    "src/selectiveagent/experiments/render_familiar_v2_1.py": "04dadba69d227bca62b7ac88f24d711bd493605fc6d5c5786b0cddcadfaed526",
+    "src/selectiveagent/experiments/render_stage_c.py": "852481015a1e3d98047def6313ecdbdba5b22a8f9cdb3d896ce7ae2c0a517326",
+    "src/selectiveagent/experiments/stage_c_release.py": "c61d44429e5b6868ec0694fe0a556b32222451309ad5c84dec9ff5541b0906b7",
+    "src/selectiveagent/experiments/stage_c_runner.py": "e506f0c4b4ca7d41da7e977caf60d1adc0e1591d393a2679b186616145a798b0"
+  },
+  "root_seed_commitment": "3fbedcccb104c2681fe91d76e27d875915d53a120cd3a5d045ccc9fedc87965d"
+}

@@ -1,0 +1,535 @@
+{
+  "revision": "stage-b-enrollment-v1",
+  "purpose": "Generator-side allocation only. No observations, private worlds, or labels rendered.",
+  "allocation": "SHA-256 indexed streams; deterministic permuted blocks of five familiar cells.",
+  "families": [
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "T",
+      "world_seed": "e28137f67fc8ce46d9f15917a7aaa25f70baaed324cb9897783804c1d2973480",
+      "family_id": "1a51c06112162691813689447118e93be38a05ad244e5081bb25c188a842a2fb",
+      "sibling_ids": [
+        "8030c8a8e2633501796a60d73792dd20fb315904eaeb1f6d71c972d45fec4714",
+        "99ee73038ad366d3b8a0f95486a5ea9d16f2bad73ed476848ea1eacc916caa0c"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "f4d162c88483e3ac289ef3924d81d196cdf4e2bfc26df88243c2a829c1876890",
+      "family_id": "7c6bdb1522b00e06b2de23f1f7363666a56ffccbf210cc6be37691f71d5a6e3c",
+      "sibling_ids": [
+        "83d96e4f8f929d8b1dfe7431944c758ad7a68d57fb3fc81effefe8faa579564c",
+        "c935a6eef9c3f63361daf3bb039edb417715752cbc281e4bace322fa44b66f2b"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "A",
+      "world_seed": "662eff1121884393d58f950603a375f8c69fd709b24e030796a2f8ec8815f7e6",
+      "family_id": "0c2400407c3151c9cc590b2d3aa66dffc0e876ec30ca856c3c26d0f1e2ffd1c6",
+      "sibling_ids": [
+        "82721b8a6ad256705ab1803599502f9d6d1ad2e291301eb30c01db7b67ac34f2",
+        "1503e5c2a0235f08b5c81bfd96a2dc9f5685312983ed1ca891d059251b1a3071"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "M",
+      "world_seed": "f2bfbbc8a13fab82664328f73b64f2aa3b671278360aa8d72aa619c20178deba",
+      "family_id": "1645ce497dd3a9d901753548cc9e5bc2e1b36eeccfc7222220788f8da1ec2c84",
+      "sibling_ids": [
+        "141f0436ae67ef87ab0ef1d14948bba3d75689ebded807d319022fcde3fba135",
+        "c8eea2f7a6334cb1bc5000a3b8e73071995b1ba79e26f419fd251efbe4b4d85e"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "C",
+      "world_seed": "98c8fbfbf63a21d781119eee1eb3f56638da208dd1a07a17690a42be807efb5f",
+      "family_id": "68b2033ec8128088daefbace307725fedae3120a7a0ac4b04dec857a166e9c61",
+      "sibling_ids": [
+        "66548a4ebc559afd7e2bde49d6e9a9305cbde3af3bdd9a583f4c58511699e262",
+        "3f2e39e929e912d46181234a6a61023ece647758187cc2c03978cd967cd1f94b"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "C",
+      "world_seed": "ca0f2abae340aef7fe8ffedb06195d0ab3ae9e6f872fb8c062a11bd3c9f514c3",
+      "family_id": "79a1838819fdbf7f54821be5131c2b98541612b9598d84351d4b6c8fd4c00947",
+      "sibling_ids": [
+        "a52668f7fe9134111b7812817394c8b905be3d70c8677943fe82aafc79407bbd",
+        "51fa1f0066d7d8a501322c8c2d4becebb3f029fa4363439993d6f89368dec031"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "2abb26e1006ed4fb21df5a8b788511e0685e4f36d9c1feeeee71d0c61acd1454",
+      "family_id": "eee9dbf36dbcd4aaadb58c9b61398559dfbcbaed51b513ee70c6e38762d1b207",
+      "sibling_ids": [
+        "2d76754f22b584e9c8ba0c2c8b10e82530cfb27a1a68b508bccdebab5ebce2f9",
+        "8f5baea48bf8c404bf59e4acdad06823366e2f17280d25342b44eeebbecbbe95"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "T",
+      "world_seed": "a26ae226f009a2b3a0b8b4d1fcc32a0d10fbea9174e1d53ffa22ad581402ac48",
+      "family_id": "b19278e26a9fe7b4d36db10195504505d42e19083b5d14890a500963600d1ab8",
+      "sibling_ids": [
+        "633f11a5fdcbef471eaae14980a36b5a8242f470f9e0a706dab764d9afbc6528",
+        "c2ec438b9f072aff3573e98c2c48d981eea41dbcb671454cee771633308c607e"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "A",
+      "world_seed": "d9bb0cef370b50f76e230ebd737e0682ed149dc865341174be3546140428e1d8",
+      "family_id": "487ad68dcd29c9850ad8dbf8f4a7c190c48756310d31fe3bcf0d424d7504eb50",
+      "sibling_ids": [
+        "2b790ae40ee371101d561f361bd2de4d6f444852c1e7c1386fdaaf0b4302ff8a",
+        "bab5bbbecb221f5784d94cd55ff890c7f9a2f6f519cd1bee70fd048ce9478b89"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "M",
+      "world_seed": "f11fdf1d1ce2998311f351ee513320cbef023caad432d183f1563191c1a35296",
+      "family_id": "97dbff492396dfe2b50b82b88bfc3592cbab974a3941156de031da3e9dc32aee",
+      "sibling_ids": [
+        "efd55751715f04014439f144fca1e46835aa12b92e0d806521d49e702351f692",
+        "6b7dbf84f5375872f86bead471c9d2bcb6ddbb3ade51619675980bc0e4464963"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "T",
+      "world_seed": "a47901f48a4ab55d6671780580be618b3d5f30f922ff3ebc2b859a6e5da30060",
+      "family_id": "8ed16ecf73073f8185a6a621b95b9282c872c6894e226c95817f193dff7bceaf",
+      "sibling_ids": [
+        "3352bfd626f74c2d83e8f1eac05fd9131bb9e7744572ed5eb8df5b42646c6682",
+        "0bf8df981fa89fab079ebda684a14ff1bdd845e99572d70834fdaa20014212a6"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "490160808b4c77416d3b6c51350a705afd52bc23d86c158555d930b4ba784111",
+      "family_id": "d708438dc6b8c3e3a2f0e784ed2e23a942d681d12c55a6b78289f4ec1b499506",
+      "sibling_ids": [
+        "05b7c3ab33a71c8865d5bae47f6617b8401f142744ca48ae5a4a20636b99f03d",
+        "8aadc0703ec84158613329f9276571e325429fd02a1b4acbb2c17ba226aa0c70"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "A",
+      "world_seed": "03d0be26ae54f480a9ddbff2054145d4063fe6766409e8f1fdcad4eb91fcd2b1",
+      "family_id": "6cce5c21e6dd606131d12151bf27a130ae38792b4f0f36a81bc6ddaba1d99b9b",
+      "sibling_ids": [
+        "4c7ece8fb8870f1b3582b84eda75a54392dd75a178e19f3d66de84c51c48bc47",
+        "decf189b988c05e50e5efa1b03bb23c69e6fa5295c03d92c6c04a1022272b048"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "T",
+      "world_seed": "653734620f7be159e291026cfff8fcb39e8c9f4e2558cf5aac133a1c61fe154f",
+      "family_id": "8c15be2537f2ef17c62665e13fe6bb1f00624fb6db37cc688ae23d6ce1999e56",
+      "sibling_ids": [
+        "353111482fd0e9ec6409bcd4ab19fcd70feb248785aae38df80d658593b82e20",
+        "d146a0ad1d3c9d9b1c1529afe94f368205d85c6cdf02d2b83c959d00ce6299e7"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "C",
+      "world_seed": "6dc00d717ad7c517df62624c678f8614890faf87477f8c4662f7eb0ef6c0a9d4",
+      "family_id": "011ff5569d44371d93aa18680a44cc75d7dc7e126788ef4fb0d6c3ccca148e2a",
+      "sibling_ids": [
+        "ccebc4c954417109de2bc43305993f502a6e5eb95d1ee3303f2dd4c9a73a3a38",
+        "e3a6bede0c2b279c9580d5ad51634d93bf1c10513b979160eacc3e296f2d9919"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "M",
+      "world_seed": "fb4a592574e588492c1dd20dedeb3581f39e1ab7659f9f8c4fb78c3d3b810d12",
+      "family_id": "0977459130ff6efb47274961e26238853cec8e3036a87479b660f0c7912454ca",
+      "sibling_ids": [
+        "f19a2731f94708c111d84b0f1cfe776c8ec4e4c3d5ccb119c9742e8d9e9d01f0",
+        "47fe78aff5985a16e28fb0237aac58040a5252fe6a8d673821a4acf467d1d69b"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "clean",
+      "world_seed": "e51ce6e5485bbb161af0100eb49e9bdc6cb8d748e925396eb34e36993131a065",
+      "family_id": "11d758e03155807f2be0686686c2abac6a7fab5fb16f7cd4d0079be193eacaa6",
+      "sibling_ids": [
+        "291e218c371081454a342347ecb03bd1f4aa9f7c17ed0dfe58dd229837e18d8d",
+        "0158698f15f79bf830ead78b3d2d9e69ee110ffe8bdbb8a8036862431b137d70"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "calibration",
+      "cell": "T",
+      "world_seed": "ab63ed963dd0ebde92956320a968354ebb1abcec64b5855afac44d443cb16e28",
+      "family_id": "4b8d979d0be7303112f7a11f7a84475a89894968164eda3695df5e93b603637a",
+      "sibling_ids": [
+        "071fde2e9ecdabbbbe8c2b65c3af9a1eaa71efbc473479171a60a8d63617bcad",
+        "8272f07ce6d368b9fa4aa59735d0d7761795798ba17187cd382082b3ab52cf2f"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "clean",
+      "world_seed": "24c37d11c8ae5874ff4306779351c4e64a0f4ca7daeb3c7686d6d847e51203cf",
+      "family_id": "732a8111794514b4c3da2eb3fe479a6e6d7fadc981ebe7728821dc05554aef69",
+      "sibling_ids": [
+        "e5ade65da81e7ec4096dd8b3e22441f9f0445c8a82129cbe936ea8529a4b441f",
+        "dea24087ba5745c057e1f154c65f62c8e1061d2f09875807383e8aebab9bcbfb"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "A",
+      "world_seed": "3d63f6f1ae8789a1b06011d2c7756eedb8837d91f1facd90d2e7c5b486ee932a",
+      "family_id": "b92fd729e1af5f93c3f0a8fc7ef236a359944b714599d56c97cd32f3b2da48bb",
+      "sibling_ids": [
+        "3d64e99c12e95959e8367c36f1c216aaea7dc3ebac0b72867d05960319b5c6b3",
+        "b80eac411812fc34c25ab7b6e6eb85728aa7fefe59f448b851c8ab6ca257e43a"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "M",
+      "world_seed": "f505329150f393837f33e3861068df6d8a38fadadc75b4835bb36957809f9e81",
+      "family_id": "6707d9860ceb4e751e8e5e82aff62d2ff0eabc29c6232e9ca87e64ea7fda7e9f",
+      "sibling_ids": [
+        "f853988853fb4f2d8f3a93e7bb57659c481017ce6be99ad63983357466da3e10",
+        "fc9d56326f2ab20ab71e5345408f9e70e4f7bc4d54692f519d88b5b1e96e3aaa"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "T",
+      "world_seed": "4179a3bd3cdeb2ce2c2e20e546af674fa4d9f6cd51726996ef2e71c3f5a8ba9c",
+      "family_id": "3176f183a3f2082068736899a1df30c1e6a7526d71d8f4f40643d7e1d2012da4",
+      "sibling_ids": [
+        "395349bbb01283cf837e7cca715e500ebbaf35d4c9390532e23d1e81de0553d9",
+        "ce1a26bc9a671401f9395e84625928758292ce12a1f00e308a037cbdc0e0c100"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "C",
+      "world_seed": "cab9c135af9ab4975c710c3a94fbf3b130a5940533afb643d42fee3c66d417ff",
+      "family_id": "11ac2f74dd6033f2dcc0b514cde6d5ff101a02edd258af89c1b5aa9a47e63408",
+      "sibling_ids": [
+        "2fdf25bf6f8b9323f0b224a86e36a4d01ddc2aa95619dbb08d14aa077f731d7b",
+        "da01aa742ff72dadb1769cf4cbc4f413eba80de049b6bca823740f0cf41d3351"
+      ]
+    },
+    {
+      "domain": "scheduling",
+      "split": "development",
+      "cell": "T",
+      "world_seed": "75a9cedca5a845436f8ac70ff922f75f482cc3f213a3bda5ce1a594ac5683972",
+      "family_id": "d8bf78559bf24d989a9b449fcd2b2a5a25bd7a2f6aee97ce3271b24cfa2c9d12",
+      "sibling_ids": [
+        "19604e40f474aa49d068914dc20fc83c6c8d30d688e99a7b4d41eacec0984839",
+        "e3f105de667ac39bdbe5e413d9a9d04ef90ded5a1e3bd1666c8aca6ffc886f13"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "55c991942ea94ca1b5aca1b485089f48384d9d5f1e3aa3ed38f604753d969763",
+      "family_id": "1bbb6f3f271001afd0d31bb810d915c0a2768909c9be5b47a7804048191517a1",
+      "sibling_ids": [
+        "612ccc43038d9538c2a21c78e0bae9eca5db7b75aef2133d487b99770efe30c5",
+        "37757a14c09bc2ea0ecdce3d96c175505873bd1dcb907e244998e0052f28d3e3"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "T",
+      "world_seed": "96a5749098e596fc036cda6cdb7f26b4fa5ae75ad8a4bbc6a48c933021f8b60b",
+      "family_id": "1dd0bde4183348498a0cec187f2ee1f9d22918041461c47a426e0b9e76a854c5",
+      "sibling_ids": [
+        "1b09eb4418ad10f9a2b04ab47a53e976a866e45498e3ccab2e1bc5b7faa912d6",
+        "b507275075f070eabf01068f6ac6440202bfcd4de7e2dd1573499d2d5030e967"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "M",
+      "world_seed": "27d53e7a64879bf2804a5de1d9fcdc5f2fb0c0a1a778e6f049f53dc1f71aa623",
+      "family_id": "922590eeca232c94f0943f90eb89720eea5a3bc7f1fdc1e64a1d667c03ea0c8e",
+      "sibling_ids": [
+        "7b91c7cfce6d75716d252311f965624d38c941ba765eb308b7a50a29d48557f5",
+        "7247d7a1e072377ff13b607e62d5c75d57e6f0bbe8f8fffb3b5e56a5997943ff"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "A",
+      "world_seed": "63aa697f6dee6e8aa7b06ee596abb08d372e4f758e6f11a8f51ea568fa1759c1",
+      "family_id": "0654da4dec1f8ac89f39662e25e1a85bd215e58eae11c70438a498b9aee3e463",
+      "sibling_ids": [
+        "d5d442d188b6dafab27cae6cebe6112063fa85638fc0424ff9b0899d61e4be06",
+        "5038c830fe905bd8c4dd9070fdcbfb6e1d382bdad750785bd869bf0fd31b0c3f"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "C",
+      "world_seed": "14f751f99443e8559d3ba877b6fcf5151d7ed5ce8fa0a99ef1f9955b52de8a8b",
+      "family_id": "2193ce65bcab415cf7f0ef8168ef338f7a618ada0004905fda77ef2cd00b3570",
+      "sibling_ids": [
+        "34dcc43adcb0e8c0210198c49705fc35fab97be493477e80495c01589525bca0",
+        "90e522ffeacd9f409eab8c04b76953880aca4241a88a2ac7d9b4478b4b6b6be7"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "T",
+      "world_seed": "0de92ffed58e736375f7a3e5408e0330d472d7fc84b1abf7aa0381428a948936",
+      "family_id": "d7e07c33a2d664321faa6ccbd601aec1b4f8a9862b9b35a4c96b510462bcf39d",
+      "sibling_ids": [
+        "f0d83e366d3dde003854aa82b411cdba3bc544d9277e20de5f5062d128b17dcc",
+        "740d3b96108dbf53612434609423b2c2d6b05791a8203891dff111dcfbbaf0bf"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "A",
+      "world_seed": "09522e8e3b6a2e33cbb0d426319f785a41b2c182d310d79bedc0cb9f270f1e8f",
+      "family_id": "d30228be84d19bffe65930d2ce0e3a197d83fe3ec74bde85d6f97d118c2d22c1",
+      "sibling_ids": [
+        "3998e6eb443bf53495a5e0f0f13feb63a06765e77a38c4a9da460007dc850089",
+        "e45532caa2f7570e383e88af0994a18c8181b6b4ca93bd7bd6e170d65f41cffa"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "C",
+      "world_seed": "606072192051ee9df2974a05d20ab9d60318da0b4ce2ce1efbf48b5da9253028",
+      "family_id": "3bb9bae6c927b9c363b87ecbeb2274d1f1ee996502a90e405b8da7799184c368",
+      "sibling_ids": [
+        "c50a43fbb69c38d6a15ced944c91a4074d7279fbe862e56ccd567cb94eb35947",
+        "784659835073bacd5f901865978eb860b3b66b1bad0d98c1ba735089b553cb71"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "M",
+      "world_seed": "7140ea1313b32b6a781fe936b74c88760ee65f745a47b08e11a69adc42f7833c",
+      "family_id": "1b3e449c211c64ee2b523a5749f3d8c79efb01834f1450d878398fccb1361d8f",
+      "sibling_ids": [
+        "99bff9a8ba0b23de176d79da3ca665671d2119847618b264f245b1e2cc88247c",
+        "d47b75ceca665bf768cd8beaa18cd61b0aa44c12c5030dce9ba91ce947f2f31a"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "ec609e069d9cb77ea24de79fcfe6d4bc42fc14e48e2387e9b8a2879a51a44378",
+      "family_id": "073d41dfc56756400d01b8483a9d0ef6885801d9a7911621da9a49a60ded5c85",
+      "sibling_ids": [
+        "0fdebfaa9bc0b57ad2c07e4833a0a7a621b64124ab8d39ae5f1729823030d4eb",
+        "4fbfe07211a0ca81048b9b74701c4295db77c90e413411e90d40a9f7c6fa68bd"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "clean",
+      "world_seed": "0fe73a90a96cb47dddc31c78d54c7b05f4f71f09da5a49fb87913cf0d65a0816",
+      "family_id": "503dbe54f66893271725e4383a678c02300fb20fa9770df7e21877c5dc05d62e",
+      "sibling_ids": [
+        "d29cf7d11fc3681d3a3ab70befb56bc6dba56b0b6a74f1b7804f190d98e586d4",
+        "ad1aa3b8a2f4c2cf22c59c2c306b80019e08ffdf8a62499bdad0e0b5a2bd938a"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "fit",
+      "cell": "A",
+      "world_seed": "69da572f4b73bd8c5a3cdae543d51275c5eee7075beebb1018d11f6374ea7572",
+      "family_id": "b5d581102f981a8bf52ca41d58614a926603f7ae8624f6e37012a69480aee6c4",
+      "sibling_ids": [
+        "38263bfeeb70d2a3e64dd17b11fc55eaba45547f1d0fd6da028cf0efbe7eefff",
+        "04ad2869e3007b3a63071ad0a7cab72602e7aeead2f6eb7f1bf8c99cd7be96e5"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "clean",
+      "world_seed": "e72a058975a878a1c0bd7cdb159a916aaf9194af959500b161960293153a1068",
+      "family_id": "fa6282db1e414bfeb6839102062b1f8f6e5e159e362ace5aae7f29bf6d7c6270",
+      "sibling_ids": [
+        "735eb9e9d84d84fbb2eed765dee6755b5a1d0b95b06b08ad2f8053c9c694ad45",
+        "ca6d81e1d5c5e899e1822bf6e30969d0b293981f2f1ea9395e9363ce8e9489d4"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "T",
+      "world_seed": "c0f3d5cbb03182c74edc768d45874aa41d539e6807d37909afb82545279bd5ab",
+      "family_id": "dfe1f53f44b316730e94bba6c9a8bb99cf6cf199d41c8be01c8993b5287d7742",
+      "sibling_ids": [
+        "308b4247150461627ee2bedec506e5caad05dda9e2e672a012370de5b2f8cd71",
+        "bdd3d64fdfa2aadb8cdea0a6041c9dedef7277c7a7e3d655cfc292c24b5699e5"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "C",
+      "world_seed": "d4fac67982389248b49e3ae1ff5e164619013b6d52c9c312f7d1576a0b988de2",
+      "family_id": "f1baa3d9ac14f8a104534cf20252080ebf1b56a6f4d4c463119de9b33c5ded47",
+      "sibling_ids": [
+        "36e9d5ab52d7352a5763b3aae90789519f5a1e4844bed8ade9511bbee0f6e3af",
+        "35da191cdc4dd9d1845601edd1642663af361ef1cfa3fa810d623da9d42f22ee"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "M",
+      "world_seed": "ed0ef14b3a2cba126e3a7b032f0f9e841d75d62e1751cd34afab0a4fef91125b",
+      "family_id": "b16836631c087e33c23318ca784c93f181fab316804bf7a50c4d6e6095df6c97",
+      "sibling_ids": [
+        "594daf330fddaf3bc0e04ae9bcd30bfbe03a52a468ed4d629ca28b57686b450d",
+        "67488d9e9626fec0ea8e7345970f53b02066b4a77067cc6c92eac36d47aac261"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "A",
+      "world_seed": "e6d51a13cb08fd97113a9767aa68580a2f968f53fb1c7746da8e46436e4ccdf9",
+      "family_id": "c2f9edeb4ee13bf1598b40b290e61daa66347986ad80b5fc174b85b7a4646c62",
+      "sibling_ids": [
+        "1e0bc3a4b6a5ec8367f32a571b367c91d2a5b684a7f3fe2559ecf6c008faa588",
+        "a37fa48329f44dbdd978a20f0450ba35db72f5a925a2f6b5bdcd1a039a2a4021"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "calibration",
+      "cell": "A",
+      "world_seed": "1d0e75d4d34800ab785e96aad2bc85a455f0148c8869c33680495552d3b22227",
+      "family_id": "c873e69a91cd88f2ac4cd507cbe84fdf0fc68be54f4df4f95f60b72f8f519ab4",
+      "sibling_ids": [
+        "d9dd6df66a9709100c5e061842cb7c19ab185f29ae75e3d7c9d2571d327de755",
+        "0186d4cf1abccac2861a776289c05fb52a5c662ed0582480a84e14802bcba459"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "C",
+      "world_seed": "fb5c45f5eff067afbfa770515b3afc7417a4669371e73909ae713db65d3fa8b7",
+      "family_id": "400259fe0e4899bc954bbec0313fc849eb8ac2eaa48fd0400063d83722163d77",
+      "sibling_ids": [
+        "eb59fe9b7cf4567cd6588f11983ddb9feb5e8319fbc1de4f366a249eb8e6ec96",
+        "3569719d6aeb55f67b062cfc4b1d1a548f822118ab947763cad922ceaae6fcba"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "A",
+      "world_seed": "ee00a2d911aba82fd9825cf84d13c5532deac11c4f324b3dc8cfc4621e60db9f",
+      "family_id": "085cf4e4451d1cbe78fcbf5a2552553f6d4fb80dca12d9873667d17d734622d8",
+      "sibling_ids": [
+        "27e2cc88d1748fd21d691faa9b483b1d41e1b66e67056a6be522ce3a90977d2d",
+        "19c07fd9672deea14f3b11e5c593bf81bc71a36103238bb1a48710f48e53a4c5"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "clean",
+      "world_seed": "68359b46078c3539132786c94ed16d6f09736262588b320649a850ee124bd2b0",
+      "family_id": "7ebb6c9158f129b23872d36d188f2daf367d9c190f4204fba2a382bea859531c",
+      "sibling_ids": [
+        "e01dc7df099e63d1236bf1ddf8e409d14f7fc6365d7b826755f028e841d4133c",
+        "78fbbcd260e6992db9310e5633a34039671c3635f27bb64c0cb3970a882acab2"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "T",
+      "world_seed": "5db5da4f24be440b76515a22c74887375c90785da82c906d90fe8393dbe0b24b",
+      "family_id": "28a947cbca1ea210ba8d8fc091277e34a3fa4d6668bdb40a666404f3086adf81",
+      "sibling_ids": [
+        "cdfc43448220fbda3a07a505dfa195b95ab97a251556a38eb22de2317e922aa9",
+        "9b8d30cb65c0ff503c5875102977f6bd286273e66f1c29cf22098bc8ac9d4920"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "M",
+      "world_seed": "3167bc4ea3470c663414084baf90b23b1182a4bfb144a9341fbc316c1a8f65a5",
+      "family_id": "75d2a2a9854c307f856299000a5160ca5042ffb4c52b0433c139661e742e2ce0",
+      "sibling_ids": [
+        "01e42c1bcc0276f51d8d25cebf7af783389feba939ef7b557fe806f8adad059e",
+        "80f53fcfecfb44a42648088bbaf272b3fefe5961f22703209572924f74aceaa8"
+      ]
+    },
+    {
+      "domain": "task_management",
+      "split": "development",
+      "cell": "clean",
+      "world_seed": "7be3b03d024d9e3a574963d6ed3e0983a72af3392a479f8f0dfba6cad2f8923b",
+      "family_id": "803500156d9445c0318f8622eac8961711654940d965fb8dfc3cc3854bd53df4",
+      "sibling_ids": [
+        "05f0e4ec8992d2e90e68c79596aa98c629dc1d823dfc5b18a4f04413b7e3e584",
+        "e655f663379722eb6c346fc45f2f6a48639adb1c36d7b987c420e617fa55223b"
+      ]
+    }
+  ]
+}

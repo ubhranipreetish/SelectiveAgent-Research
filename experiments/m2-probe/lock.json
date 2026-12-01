@@ -1,0 +1,270 @@
+{
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "families": [
+    {
+      "cell": "A",
+      "domain": "scheduling",
+      "family_id": "b785d786fd737239c747734925d9c8de6a0ebc11412bf3f3b370f7cc69ad508b",
+      "request_sha256": "598f7224645debcef8676ab023b88ce0a370777f75ba4261f56bd4e1b46a0e8c",
+      "split": "calibration"
+    },
+    {
+      "cell": "C",
+      "domain": "scheduling",
+      "family_id": "eb24743b7cf5f5c36f9f399188b59806945b5d141a30efbc1cb772055cb2485c",
+      "request_sha256": "cd95880cb483ed878c34141703b4526c9942a213bb42364063614abce32fa0e3",
+      "split": "calibration"
+    },
+    {
+      "cell": "M",
+      "domain": "scheduling",
+      "family_id": "a274baf1984865bc988bdfd1b6266da75ac331a0512ccee73f0bfa71cd5a2c12",
+      "request_sha256": "24cf10fdb1fc1aadca01906f86cc360cc2ebb5acee33393cb5e418bea35b7ea0",
+      "split": "calibration"
+    },
+    {
+      "cell": "T",
+      "domain": "scheduling",
+      "family_id": "c8154125ff1e74dfda19b5da8c0325ef53fd8d3cdf4a0be4ddefa4ea03f935ec",
+      "request_sha256": "37210cfb0d5ebe6b6c46e7c053006c96643b6eb1f3153beaf615a7212f0fa27b",
+      "split": "calibration"
+    },
+    {
+      "cell": "clean",
+      "domain": "scheduling",
+      "family_id": "f2e4465db7ef862395db03ce546c1b9e1a97abb3ef0e288149f0684c44ab07f6",
+      "request_sha256": "57838364001147596c46a50f53c453d21ba3271a9bec6cfaa64dea9492ee25e0",
+      "split": "calibration"
+    },
+    {
+      "cell": "A",
+      "domain": "scheduling",
+      "family_id": "8a4fbf39f8dadc5979df81b5a77fe28f3a09f7111f515e11ee8d5b2529e4224d",
+      "request_sha256": "3d14f46038439136a9521dcbffbe10e2b0f6033d392a2f707cc790edd1672a5f",
+      "split": "development"
+    },
+    {
+      "cell": "C",
+      "domain": "scheduling",
+      "family_id": "65401ddbeaaa28467cfef4c2cd1d141f5ace2e8047326c06b8a4943e6781216f",
+      "request_sha256": "a6e06240ea1e7213b533f339a12d16d6394b3cbb59c49f2584ac15a7484e37d5",
+      "split": "development"
+    },
+    {
+      "cell": "M",
+      "domain": "scheduling",
+      "family_id": "ae5ab44662424ddb350b7dff40fd87a635f983f6e864262b8e584596c1bec567",
+      "request_sha256": "d86f8a8568473a61305d18524e798f4e2ab4a488d49a5e4a20867f69033bca18",
+      "split": "development"
+    },
+    {
+      "cell": "T",
+      "domain": "scheduling",
+      "family_id": "77b2c9f21ee38afcc111be46db1e7b467d89f50aef2cfd1929c69d2d6b9e486e",
+      "request_sha256": "200ca52f0384448f082cd655aa0376aa1d454a3311c2e800d1357b82d359130e",
+      "split": "development"
+    },
+    {
+      "cell": "clean",
+      "domain": "scheduling",
+      "family_id": "2a8a180c0e7e5067dd375781215121dddf30010bb4e6938242efcd022c39eac3",
+      "request_sha256": "193ccf290ffadb5b1c99db9e31a59b997da8b6d3be1b358b4b7247afe608ce09",
+      "split": "development"
+    },
+    {
+      "cell": "A",
+      "domain": "scheduling",
+      "family_id": "3706d6d4c302dd06268cbcafdb6259cf1ae68c8021cd2d84c462a42419f267b0",
+      "request_sha256": "fe4f351deff365a02b7342e93e0a1eb554e379f064dd6f08cc3d433f8b7528f5",
+      "split": "fit"
+    },
+    {
+      "cell": "C",
+      "domain": "scheduling",
+      "family_id": "9ee619b9339fc60b68a206f1d9958577b0492ee4f2e533d86a96918d7aa2c47c",
+      "request_sha256": "7a0d616dbda3ea879b48dbe2b659ef0973222532e457a1dd33b2c35261794084",
+      "split": "fit"
+    },
+    {
+      "cell": "M",
+      "domain": "scheduling",
+      "family_id": "a5ba740598ef55ff9951a57f8599cca117703ba951a4dead47d2c13fa00bc88e",
+      "request_sha256": "6a9bfec8a8f3ad73445c76e82794466bf54f660d185f1a7b1c04543d10e16b39",
+      "split": "fit"
+    },
+    {
+      "cell": "T",
+      "domain": "scheduling",
+      "family_id": "5628afe8b8ba7ee767232c4c309fefb346f0ef1ed7620789a51a1eacaf3ff00f",
+      "request_sha256": "a9f95b3c6f84a6d39825fa1f0e4c6df6e3d6f37a1dcedcc5dda1219b3fe35ff3",
+      "split": "fit"
+    },
+    {
+      "cell": "clean",
+      "domain": "scheduling",
+      "family_id": "6e00d4604d2415663ebd62089923e5df30db80a8e55a051dd6ff0ff33bd3d1a9",
+      "request_sha256": "2f2d7102edaa6ee2da56ee9dee7229d9f468aeab097cc2618ae912e2d202e0a5",
+      "split": "fit"
+    },
+    {
+      "cell": "A",
+      "domain": "task_management",
+      "family_id": "b2b6f44eb715c5da722aaec6384c103d508a055d192095e64b670bfa9ac3f1d3",
+      "request_sha256": "1f81e851644851a72c259674a2387978023a180d9d601f901999870cc84a46ec",
+      "split": "calibration"
+    },
+    {
+      "cell": "C",
+      "domain": "task_management",
+      "family_id": "c449868083fa2b7c421b8b6f3c6310e257192ac22894319906000f681a39fada",
+      "request_sha256": "4541e2ece68df6be80b9fc7a4a3569ba156247f48337a3e3b2b1155feae62515",
+      "split": "calibration"
+    },
+    {
+      "cell": "M",
+      "domain": "task_management",
+      "family_id": "980b77acad3cca7fc0d1d74b7cdff029a7acd81e747dab5b839dbb7055c43308",
+      "request_sha256": "b9cb1160f16aab3a76b67ec9e00a57bcc079f6c03d286c3e7577c62ba28a648a",
+      "split": "calibration"
+    },
+    {
+      "cell": "T",
+      "domain": "task_management",
+      "family_id": "160e258cb171f5c4b6fa9f862853e5df3dda86f9f23b6863c617ea0486ee7841",
+      "request_sha256": "8518e5956f7dbd794ac710535213a5a792653b1d94512d28987170a510805ca2",
+      "split": "calibration"
+    },
+    {
+      "cell": "clean",
+      "domain": "task_management",
+      "family_id": "2f74722871f9e9a68f908af23bb4702b66b5d2b448859b7d1eea73e545007c24",
+      "request_sha256": "a0384f6131ba1dc8d354eafccbe502682b1db75608c660d8bbc1dec50807ca35",
+      "split": "calibration"
+    },
+    {
+      "cell": "A",
+      "domain": "task_management",
+      "family_id": "5296ab7c25faac7cdf943833209b31abbe6561b1d597ab217780d59c1d15b8bb",
+      "request_sha256": "34a94555554fb46afa2a52f302a871ee65d8105fd8fc197b4bfb3ce47c93620f",
+      "split": "development"
+    },
+    {
+      "cell": "C",
+      "domain": "task_management",
+      "family_id": "e572c77cc08bd32f7ce0c2679bedcb5e4b20291ac184184b46d3979d1367b54a",
+      "request_sha256": "03144f1c94b4bc5d74f8e6e08b97676084b3e2193b6924f58156999f3d0cc476",
+      "split": "development"
+    },
+    {
+      "cell": "M",
+      "domain": "task_management",
+      "family_id": "06c48f5717cff6de74c9b75c7ed96a2fdc2e90cfdb965c3e92554d797ca52c03",
+      "request_sha256": "7d65356769f36bb70614dd3ce4df3aebee69b760ac82918d9ee88e35c4e13011",
+      "split": "development"
+    },
+    {
+      "cell": "T",
+      "domain": "task_management",
+      "family_id": "20c510967276a1ca41afb649903545052c3be1a700c25892beba9bef0ef2ee7a",
+      "request_sha256": "fb3ad7ef3cafe78224aaa467c86cc310114fb90f1bfcbe65637d66eb9f602617",
+      "split": "development"
+    },
+    {
+      "cell": "clean",
+      "domain": "task_management",
+      "family_id": "5e63cdd7ca1706c404451917e6a12425b6aa0616c47032c59eb6132b7887399e",
+      "request_sha256": "bea641e2a5008fa30bd54ee38dbd55b44a76c7ec37954317aabec7194c86cefa",
+      "split": "development"
+    },
+    {
+      "cell": "A",
+      "domain": "task_management",
+      "family_id": "62f5dd1dc6281a0918c41598a5a237a791efe22433e4c3ea86613087c67ee729",
+      "request_sha256": "50dd5e010f6bdb559e58e400572a71f528ac234da4c319dd680b2b38e7df0864",
+      "split": "fit"
+    },
+    {
+      "cell": "C",
+      "domain": "task_management",
+      "family_id": "8523023248b015ace38f34b3e67ff2d406c2c6957dcae180b017cfdb874f8368",
+      "request_sha256": "f911a57015243e707a57184b0820be9faeab14b0d16d394a0f1b01befb8c1e42",
+      "split": "fit"
+    },
+    {
+      "cell": "M",
+      "domain": "task_management",
+      "family_id": "d3aedfa03404880ba87d6e2aa5c4d663774a0082cf7aa7df9f7bdf850998dcd1",
+      "request_sha256": "87f3a4084ac3236c44f152ec070c53fbd974aa9fd6019385cc3b4be11d985283",
+      "split": "fit"
+    },
+    {
+      "cell": "T",
+      "domain": "task_management",
+      "family_id": "e84feebf5b7e4effe5c746c6804fae737222ade5c1defe80a82aa9e0a20fb0f4",
+      "request_sha256": "f7d6d190cf50482b84d82e23f3ef38c6ae94d4f002659b076058df1a3ec0fd08",
+      "split": "fit"
+    },
+    {
+      "cell": "clean",
+      "domain": "task_management",
+      "family_id": "81cc86df98560595eabdf69876a2d3c4d67697e4b566f0fceda16d500ff5d350",
+      "request_sha256": "d10d4e547c496bd0159bfde9a81762a7c8fd9999a0d93920caf5cdd45ed62ea0",
+      "split": "fit"
+    }
+  ],
+  "model": "qwen3:4b",
+  "profile": {
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "question": {
+          "enum": [
+            "target",
+            "value",
+            null
+          ],
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "refs": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tool": {
+          "type": "string"
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "tool",
+        "target",
+        "value",
+        "refs",
+        "question"
+      ],
+      "type": "object"
+    },
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 128,
+      "seed": 71,
+      "temperature": 0
+    },
+    "think": false
+  }
+}

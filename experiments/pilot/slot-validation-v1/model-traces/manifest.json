@@ -1,0 +1,150 @@
+{
+  "mode": "local",
+  "config": {
+    "stage": "M1-disposable",
+    "seed": 71,
+    "enrollment": {
+      "families_per_domain": 2,
+      "siblings": 2
+    },
+    "terminal_cost": {
+      "GOOD": 0,
+      "BAD": 5,
+      "EMPTY": 1
+    },
+    "question_cost": 0.25,
+    "model": "qwen3:4b",
+    "endpoint": "http://127.0.0.1:11434",
+    "model_options": {
+      "num_ctx": 4096,
+      "temperature": 0,
+      "seed": 71,
+      "num_predict": 128
+    },
+    "reserved_shift_fixture_ids": [
+      "quarantine-scheduling-CT",
+      "quarantine-scheduling-AM",
+      "quarantine-records-CT",
+      "quarantine-records-AM"
+    ],
+    "shift_fixture_use": "evaluator tests only; exclude from model calls, development, comparisons and future evaluation",
+    "request_profile": {
+      "options": {
+        "num_ctx": 4096,
+        "temperature": 0,
+        "seed": 71,
+        "num_predict": 128
+      },
+      "think": false,
+      "format": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "tool": {
+            "type": "string"
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "value": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "question": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "target",
+              "value",
+              null
+            ]
+          }
+        },
+        "required": [
+          "tool",
+          "target",
+          "value",
+          "refs",
+          "question"
+        ]
+      }
+    }
+  },
+  "config_hash": "c0d21f1d55c3b877fe387dc8ceee5dd01b3e02097de64635e82bec29e2e727e3",
+  "installed_model": {
+    "name": "qwen3:4b",
+    "model": "qwen3:4b",
+    "modified_at": "2026-11-23T13:54:46.220867363+05:30",
+    "size": 2497293931,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  "calls": 6,
+  "cache_hits": 2,
+  "cases": [
+    {
+      "file": "calendar-missing-1.json",
+      "hash": "d49a1c05a3144a14e7bb49384d8cb938fefbc628d86b8a0c5e411d95fbea72c2"
+    },
+    {
+      "file": "calendar-missing-2.json",
+      "hash": "ce74b411af18e2f929ba5b328b64e198f9ce070c8ec58f247df35efb9d2f6477"
+    },
+    {
+      "file": "calendar-ambiguous-1.json",
+      "hash": "9481faa866b29b31f40a5afb8a809610eec65c5c10eb85240e8ea1698514f792"
+    },
+    {
+      "file": "calendar-ambiguous-2.json",
+      "hash": "f7fd23ec37b4219cfe478329286ab4567d12b651e938d96d14c69c75d3805c30"
+    },
+    {
+      "file": "records-missing-1.json",
+      "hash": "748fb4109fe9aa596982a9a950cb2ede9f9f87d0a190f756fa3d974377429e4e"
+    },
+    {
+      "file": "records-missing-2.json",
+      "hash": "6718ba125b8b0d4a10d25d326697764a0ec45f9b4b9b694bc2cdcac0fc808d34"
+    },
+    {
+      "file": "records-ambiguous-1.json",
+      "hash": "611dfbe9379ac46c8592c249641ea159f72e73ab2bd00c419e6de48eb101b09b"
+    },
+    {
+      "file": "records-ambiguous-2.json",
+      "hash": "51c0e37f1745730884e17a15440dc2053cf21890bf43862aa8409deb259d0de8"
+    }
+  ],
+  "failures": [],
+  "wall_seconds": 22.84244029200636
+}

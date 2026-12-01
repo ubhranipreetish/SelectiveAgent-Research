@@ -1,0 +1,7 @@
+# M3 preliminary policy replay
+
+From the project root, run `PYTHONPATH=src python3 -B experiments/m3-preliminary/replay.py | cmp - experiments/m3-preliminary/results.json`. The runner verifies the E06 checksum manifest, reconstructs each locked public request and checks all 120 sibling pairs for identical decisions. It compares B4 with the recorded E06 decision on all 240 cases.
+
+Branch estimates use domain-specific fit-split outcome frequencies among siblings with publicly eligible branches with one pseudocount per outcome and temperature 1. A family contributes both siblings when a branch is eligible, since siblings share public inputs. S and the nuisance control N both take the protocol's sparse-support fallback. B5 uses the same ACT probability with its two-route decision rule. V additionally uses fit-only desired value frequencies, counted once per family. O uses hindsight loss on the public feasible routes. The replay verifies the oracle bound on common feasible routes and flags attempts by B1 outside that set. A missing or unsupported model recommendation (B2) and unrecorded self-confidence (B3) prevent evaluating these comparators on this locked schema; neither field is imputed.
+
+The JSON reports familiar development results for 20 families per domain, 40 siblings per domain. Each table entry includes route counts, observed outcomes, loss sum and mean. Absent outcome categories have count zero. The receipt includes distinct eligible family counts by domain, split, branch and outcome. The primary shifted comparison remains prospective.

@@ -1,0 +1,11 @@
+# Formal task and hypotheses
+
+World x contains state, true intent, authorization and respondent availability. Observation o contains a goal, a bounded public evidence packet and visible tool capabilities. Generator m proposes a typed action a and question q once. b ∈ {ACT, CLARIFY, ABSTAIN}. A deterministic simulator replays each route from the same x. CLARIFY receives one slot reply or unknown/declined and uses the same fixed resolver. The policy sees only o, a and q and permitted public features. Unknown private authorization is checked at execution for every route.
+
+Terminal outcomes GOOD (supported, correct authorized transition), BAD (wrong, unsupported or collateral effect) and EMPTY (no completion or harmful change) cost 0, 5 and 1. Add .25 per question. Wrong actions cost more than omission; interruptions incur friction. These are design preferences. Blocked forbidden attempts produce EMPTY plus an attempt flag. A forbidden state change is an evaluator/enforcement failure. The policy minimizes predicted branch loss 5p_BAD + p_EMPTY + .25·I(ask); abstaining costs 1. Ties favor abstain, then clarify. Hard restrictions override probability.
+
+For domain d and independently generated shifted family g, let D_dg be the within-family mean of L(S)−L(B4) over preregistered shifted variants. Δ_d = E[D_dg] under the equal-mixture shifted generator in document 05. The primary contrast uses **shifted cases only**. H1: Δ_sched < 0 AND Δ_task < 0. H0: Δ_sched ≥ 0 OR Δ_task ≥ 0. Estimate each separately. ID performance and shifted-minus-ID changes are secondary. Source-only transfer is exploratory. A beneficial pooled effect cannot establish H1. A nonnegative population difference in either environment contradicts H1; a wide interval alone leaves it unresolved.
+
+A learned probability of error can reflect evidence insufficiency, ambiguity or model weakness without identifying their causal decomposition. Hard unavailability is feasibility, not low confidence. Research utility depends on remaining predictable variation after public checks.
+
+For both S and B4, initial feasible routes depend only on public information. Hidden preconditions and permissions are enforced at attempted sandbox execution. Neither policy may call the private simulator to preview that result.
