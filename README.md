@@ -1,31 +1,37 @@
-# SelectiveAgent
+# SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift
 
-[Download the public release](https://github.com/ubhranipreetish/SelectiveAgent-Research/releases/tag/v1.2-publication) · [MIT license](LICENSE)
+**Preetish Ubhrani** · Independent Undergraduate Research
 
-SelectiveAgent studies when local tool-using models should act, clarify, abstain, or repair a proposal under incomplete or conflicting evidence. The studies use synthetic scheduling and task management with state-based evaluation.
+Newton School of Technology, Rishihood University, India · December 2026
 
-## Research at a glance
+[Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/) · [Read the academic report](https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html) · [PDF and release artifacts](https://github.com/ubhranipreetish/SelectiveAgent-Research/releases/tag/v1.3-research-portfolio) · [Research brief](report/research-brief.md)
 
-| Phase | Result |
-|---|---|
-| I · Sealed pilot | 224 families and 448 cases. Sparse support triggered universal abstention. The learned-policy hypothesis remains unresolved. |
-| II · Diagnosis | Retrospective replay found 1/128 supported completions with frozen-proposal hindsight, 10/128 with menu hindsight, and 8/128 with a public-evidence proposer and B4. All ten menu opportunities were conflict-plus-staleness cases. |
-| III · Repair pilot | Public defect labels and count-aware reconsideration produced the same paired routes, outcomes, and losses on 64 cases. Both increased completions. Scheduling loss rose and task-management loss fell. |
-| IV · External validity review | Inspected AgentAbstain releases and scoring. Closed before task execution because local outcome scoring and isolated execution remained unverified. |
+## Research contributions
 
-- [Start here](START_HERE.md) for the full evidence map and exact ZIP verification steps
-- [Integrated technical report](report/paper/integrated-report.md) and [academic PDF](report/paper/integrated-report.pdf)
-- [Research brief](report/research-brief.md), [architecture](report/figures/architecture.md), and [claims ledger](report/appendices/integrated-claims.tsv)
-- [Original Phase I report](report/paper/report.md), [figures](analysis/README.md), and [reproduction guide](release/README.md)
+SelectiveAgent evaluates how a local tool-using model acts, clarifies, abstains, or repairs a proposal when public evidence is incomplete or conflicting. It combines paired synthetic scenarios, sandbox execution and a separate private evaluator to distinguish limits on task feasibility, proposal quality and selection.
 
-AI assisted implementation, writing and review. A separate blinded AI reviewer assessed 68 scored routes across 12 held-out families. [Audit receipt](analysis/tables/blinded-audit.json)
+![System architecture](analysis/figures/portfolio/architecture.svg)
 
-## Verify the package
+- **Sealed evaluation.** 224 families and 448 cases across scheduling and task management. Sparse outcome support activated the prior fallback, which abstained on every case. [Sealed aggregate](analysis/tables/sealed-summary.json)
+- **Oracle diagnosis.** On 128 shifted cases, frozen-proposal hindsight completed 1, full-menu hindsight completed 10, and retrospective public-proposer replay with B4 completed 8. [Diagnostic evidence](analysis/tables/phase-i-diagnosis.json)
+- **Matched repair pilot.** Across 64 cases, specific defect feedback and count-aware retry produced identical paired decisions, outcomes and losses. Both increased supported completions. Mean loss rose in scheduling and fell in task management. [Anonymous paired results](analysis/tables/phase-iii-paired.tsv)
 
-From the extracted release or repository root, run the portable checks with Python 3.12 and its standard library. They run the four test suites, verify regenerated figures against the distributed checksums, and reconstruct the anonymous Phase III paired results.
+![Retrospective supported completion counts](analysis/figures/portfolio/oracle-opportunity.svg)
+
+![Retry outcomes by method and domain](analysis/figures/portfolio/retry-outcomes.svg)
+
+## Scope
+
+The intended fitted-policy comparison remains unresolved. Results are descriptive for the tested local model and synthetic task distribution. Hindsight uses private evaluation information. The external benchmark phase ended at compatibility review before any AgentAbstain task execution. Full inference and private oracle replay require owner-side artifacts. [Claims ledger](report/appendices/integrated-claims.tsv) · [External feasibility review](docs/PHASE_IV_FEASIBILITY.md)
+
+## Reproduce and cite
+
+With Python 3.12, run this command from a clone or extracted release ZIP:
 
 ```sh
 sh release/verify_portable.sh
 ```
 
-Recomputing the sealed aggregate requires the original restricted evaluator run. The reproduction guide documents which checks work from an extracted ZIP or clone and which require those local artifacts. [Reproduction guide](release/README.md)
+The command runs 68 tests, checks Phase II and III receipts and regenerates the audited figures. The [reproduction guide](release/README.md) covers restricted replay and presentation builds. Cite the independent technical report using [CITATION.cff](CITATION.cff) or the [website BibTeX](https://ubhranipreetish.github.io/SelectiveAgent-Research/#reproduce).
+
+Preetish Ubhrani directed the research and oversaw the project. AI assisted implementation, documentation and independent artifact review. Original software and associated documentation are [MIT licensed](LICENSE). [Third-party attributions](release/PUBLICATION.md)

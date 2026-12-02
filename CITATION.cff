@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the independent technical report or this research software artifact."
+title: "SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift"
+type: software
+authors:
+  - family-names: Ubhrani
+    given-names: Preetish
+    alias: ubhranipreetish
+version: "1.3"
+date-released: "2026-12-02"
+repository-code: "https://github.com/ubhranipreetish/SelectiveAgent-Research"
+url: "https://ubhranipreetish.github.io/SelectiveAgent-Research/"
+license: MIT
+preferred-citation:
+  type: report
+  title: "SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift"
+  authors:
+    - family-names: Ubhrani
+      given-names: Preetish
+  year: 2026
+  month: 12
+  url: "https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html"

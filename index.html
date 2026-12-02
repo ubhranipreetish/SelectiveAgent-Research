@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Academic research portfolio and browser-readable report for SelectiveAgent"><title>SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift</title>
+<link rel="stylesheet" href="site/style.css"></head><body><header><div class="wrap hero">
+<p class="meta">Independent technical report · December 2026</p>
+<h1>SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift</h1><p class="subtitle">An Empirical Study of Selective Decision-Making, Action Generation and Inference-Time Repair</p>
+<p><a href="https://github.com/ubhranipreetish"><strong>Preetish Ubhrani</strong></a><br>
+<span class="meta">Independent Undergraduate Research<br>Newton School of Technology, Rishihood University, India</span></p><nav aria-label="Research links"><a href="research-report.html">Read report</a><a href="report/paper/integrated-report.pdf" download>Download PDF</a><a href="https://github.com/ubhranipreetish/SelectiveAgent-Research">GitHub</a><a href="https://github.com/ubhranipreetish/SelectiveAgent-Research/releases/tag/v1.3-research-portfolio">Research artifacts</a><a href="index.html#reproduce">Reproduce results</a><a href="https://preetish-ubhrani-portfolio.vercel.app/">Personal portfolio</a></nav>
+</div></header><main class="wrap body">
+<div class="metrics">
+<div><b>448</b>sealed cases</div><div><b>128</b>shifted cases in diagnosis</div><div><b>64</b>matched repair cases</div><div><b>68</b>passing portable tests</div>
+</div>
+<h2>Abstract</h2><p>SelectiveAgent introduces a controlled evaluation and an oracle-based diagnostic framework for local tool-using agents facing incomplete or conflicting evidence. A sealed evaluation of 224 families and 448 cases exposed a practical calibration constraint: the available outcome classes triggered a prior fallback, which abstained throughout. Retrospective replay on 128 shifted cases separated proposal quality from task solvability: frozen-proposal hindsight supported 1 completion, full-menu hindsight supported 10, and a scripted public proposer with deterministic verification recovered 8. A matched 64-case repair pilot found identical paired decisions, outcomes and losses for specific defect labels and count-aware retry. Retries increased supported completions in both domains, while cost-sensitive loss rose in scheduling and fell in task management. These results show how to identify the source of a reliability bottleneck before scaling a policy or inference intervention. <a href="https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.3-research-portfolio/report/appendices/integrated-claims.tsv">Claims ledger</a></p>
+<h2>Controlled evaluation</h2>
+<p>Public evidence feeds the local proposer and verifier. The simulator enforces permissions, and an evaluator checks supported completion using private truth. Family-level pairing keeps sibling observations and proposals fixed.</p>
+<figure><div class="plot"><img src="analysis/figures/portfolio/architecture.svg" alt="Public decision pipeline and separate private evaluation." loading="lazy"></div><figcaption>Public decision pipeline and separate private evaluation.</figcaption></figure>
+<figure><div class="plot"><img src="analysis/figures/portfolio/progression.svg" alt="Study progression ending in an external feasibility review." loading="lazy"></div><figcaption>Study progression ending in an external feasibility review.</figcaption></figure>
+<h2>Experimental findings</h2>
+<h3>Sealed evaluation</h3><p>The prior fallback abstained throughout the sealed evaluation. On 64 shifted cases per domain, the scheduling loss tied B4 and the task-management difference was −0.0078, with a descriptive interval including zero.</p>
+<figure><div class="plot"><img src="analysis/figures/portfolio/sealed-loss.svg" alt="Fallback and B4 mean loss, plus paired 95% descriptive intervals." loading="lazy"></div><figcaption>Fallback and B4 mean loss, plus paired 95% descriptive intervals.</figcaption></figure>
+<h3>Oracle diagnosis</h3><p>Among 128 shifted cases, hindsight using frozen proposals completed <strong>1</strong>. Full-menu hindsight completed <strong>10</strong>, and retrospective replay with a public proposer and B4 completed <strong>8</strong>. All ten menu-reachable cases came from conflict plus staleness.</p>
+<figure><div class="plot"><img src="analysis/figures/portfolio/oracle-opportunity.svg" alt="Blue represents evaluator-side hindsight. Teal represents retrospective method replay." loading="lazy"></div><figcaption>Blue represents evaluator-side hindsight. Teal represents retrospective method replay.</figcaption></figure>
+<h3>Matched retries</h3><p>Specific defect labels and count-aware retry produced identical paired outcomes on the 64-case pilot. Both improved completion. Two additional incorrect scheduling outcomes raised mean loss, while task-management loss fell.</p>
+<div class="grid"><figure><div class="plot"><img src="analysis/figures/portfolio/retry-outcomes.svg" alt="Supported completions and incorrect outcomes per 32 cases." loading="lazy"></div><figcaption>Supported completions and incorrect outcomes per 32 cases.</figcaption></figure><figure><div class="plot"><img src="analysis/figures/portfolio/retry-loss.svg" alt="Mean realized loss by domain and method." loading="lazy"></div><figcaption>Mean realized loss by domain and method.</figcaption></figure></div>
+<figure><div class="plot"><img src="analysis/figures/portfolio/retry-budget.svg" alt="Actual token counts over 28 retries per arm." loading="lazy"></div><figcaption>Actual token counts over 28 retries per arm.</figcaption></figure>
+<h2>Read the report</h2><p><a href="research-report.html">Open the complete HTML report</a> · <a href="report/paper/integrated-report.pdf" download>Download the academic PDF</a></p>
+<iframe src="report/paper/integrated-report.pdf" title="Academic report PDF" loading="lazy"></iframe>
+<h2>Scope and external feasibility</h2><p>The learned-policy question remains unresolved. Findings are descriptive for one local model and the tested synthetic environments. Phase IV reviewed AgentAbstain compatibility and stopped before external task execution. Full inference and private oracle replay require restricted owner-side inputs.</p>
+<h2 id="reproduce">Reproduce and cite</h2><p>Download and extract the release ZIP. From its SelectiveAgent directory run:</p><pre><code>sh release/verify_portable.sh</code></pre>
+<p>AI assisted implementation, documentation and independent artifact review. Preetish Ubhrani directed the research and oversaw the project.</p>
+<p><a href="https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.3-research-portfolio/LICENSE">MIT license</a> · <a href="https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.3-research-portfolio/CITATION.cff">Citation metadata</a> · <a href="https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.3-research-portfolio/release/README.md">Reproduction guide</a></p>
+<pre><code>@techreport{ubhrani2026selectiveagent,
+  author = {Ubhrani, Preetish},
+  title = {SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift},
+  year = {2026},
+  month = dec,
+  type = {Independent technical report},
+  note = {Version 1.3},
+  url = {https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html}
+}</code></pre></main>
+<footer><div class="wrap">Preetish Ubhrani · Independent Undergraduate Research · December 2026</div></footer></body></html>

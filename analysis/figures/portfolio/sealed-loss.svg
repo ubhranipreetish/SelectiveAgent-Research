@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="110" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 110" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="110"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-110)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 387,25 L 387,91 Z" style="stroke: rgb(62%,26%,19%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="225" y="96" style="font-family: Helvetica; font-size: 9px;fill: rgb(27%,35%,43%); stroke:none;" transform="translate(0,192) scale(1,-1)">Fallback minus B4 · descriptive 95% interval</text>
+			<text x="5" y="70" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,140) scale(1,-1)">Scheduling</text>
+			<text x="101" y="70" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,140) scale(1,-1)">1.0000 / 1.0000</text>
+			<path d="M 387,73 L 387,73 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="383 73, 387 77, 391 73, 387 69" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="5" y="41" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,82) scale(1,-1)">Task management</text>
+			<text x="101" y="41" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,82) scale(1,-1)">1.0000 / 1.0078</text>
+			<path d="M 260.4375,44 L 387,44 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polygon points="340.8125 44, 344.8125 48, 348.8125 44, 344.8125 40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="217.0" y="12" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,24) scale(1,-1)">-0.03</text>
+			<text x="271.0" y="12" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,24) scale(1,-1)">-0.02</text>
+			<text x="325.0" y="12" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,24) scale(1,-1)">-0.01</text>
+			<text x="379.0" y="12" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,24) scale(1,-1)">0.00</text>
+		</g>
+	</g>
+</svg>

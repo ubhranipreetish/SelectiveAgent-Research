@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="160" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 160" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="160"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-160)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="16" y="125" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="135" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,270) scale(1,-1)">Full-menu oracle</text>
+			<text x="188" y="135" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,270) scale(1,-1)">Best loss across enumerated eligible actions and abstention</text>
+			<path d="M 240,119 L 240,125 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="91" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="101" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,202) scale(1,-1)">Generation gap</text>
+			<text x="188" y="101" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,202) scale(1,-1)">Candidate-oracle loss minus full-menu oracle loss</text>
+			<path d="M 240,85 L 240,91 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="57" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="67" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">Selection gap</text>
+			<text x="188" y="67" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">Deployed loss minus candidate-oracle loss</text>
+			<path d="M 240,51 L 240,57 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="23" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="33" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,66) scale(1,-1)">Total regret</text>
+			<text x="188" y="33" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,66) scale(1,-1)">Generation gap plus selection gap</text>
+		</g>
+	</g>
+</svg>

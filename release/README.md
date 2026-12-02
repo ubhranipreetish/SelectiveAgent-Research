@@ -42,3 +42,15 @@ The historical exclusion manifest carries hashes of normalized public signatures
 For owner-side Phase III replay on the original lock, extract source commit `2033aec` into a temporary directory. In that extraction, supply the original restricted `runs/stage-c-pilot/results.json` at its corresponding path. From the extraction run `PYTHONPATH=src python3 -B -m selectiveagent.experiments.repair_live offline /path/to/original/phase-iii-pilot`. The current source tree differs from the historical lock. Run the portable verifier to check the released claims on the current tree.
 
 AgentAbstain source and dataset were inspected by reference, and their upstream licenses are recorded in the [feasibility audit](../docs/PHASE_IV_FEASIBILITY.md). Neither is bundled. Public distribution and licensing for SelectiveAgent remain owner decisions.
+
+## Presentation build
+
+Version 1.3 adds a browser-readable report and eight figures derived from the published aggregates or the documented experimental design. From the repository root, use Python 3.12 and ReportLab 4.4.9 for the figure and PDF commands.
+
+```sh
+python3 -B report/paper/portfolio_figures.py
+python3 -B report/paper/render_pdf.py
+python3 -B site/build.py
+```
+
+The HTML build uses the standard library. GitHub Pages serves the root with no Jekyll build. [Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/)

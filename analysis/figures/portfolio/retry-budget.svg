@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="136" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 136" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="136"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-136)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="188" y="122" style="font-family: Helvetica; font-size: 9px;fill: rgb(27%,35%,43%); stroke:none;" transform="translate(0,244) scale(1,-1)">0 to 8000 tokens</text>
+			<text x="5" y="99" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,198) scale(1,-1)">Count-aware retry · input</text>
+			<rect x="188" y="96" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="96" width="219.539" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="412.539" y="98" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,196) scale(1,-1)">7198</text>
+			<text x="5" y="75" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,150) scale(1,-1)">Count-aware retry · output</text>
+			<rect x="188" y="72" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="72" width="66.5205" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="259.52049999999997" y="74" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,148) scale(1,-1)">2181</text>
+			<text x="5" y="51" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,102) scale(1,-1)">Guided repair · input</text>
+			<rect x="188" y="48" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="48" width="220.48450000000003" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,46%); fill-rule: evenodd;"/>
+			<text x="413.4845" y="50" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,100) scale(1,-1)">7229</text>
+			<text x="5" y="27" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,54) scale(1,-1)">Guided repair · output</text>
+			<rect x="188" y="24" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="24" width="66.06299999999999" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,46%); fill-rule: evenodd;"/>
+			<text x="259.063" y="26" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,52) scale(1,-1)">2166</text>
+		</g>
+	</g>
+</svg>

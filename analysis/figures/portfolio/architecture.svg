@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="228" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 228" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="228"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-228)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="16" y="193" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="203" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,406) scale(1,-1)">Input</text>
+			<text x="188" y="203" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,406) scale(1,-1)">User request + public evidence, schemas and constraints</text>
+			<path d="M 240,187 L 240,193 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="159" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="169" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,338) scale(1,-1)">Local proposer</text>
+			<text x="188" y="169" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,338) scale(1,-1)">Qwen3-4B generates an action and an optional question</text>
+			<path d="M 240,153 L 240,159 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="125" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="135" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,270) scale(1,-1)">Bounded repair</text>
+			<text x="188" y="135" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,270) scale(1,-1)">Public trigger allows one retry in the repair study</text>
+			<path d="M 240,119 L 240,125 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="91" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="101" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,202) scale(1,-1)">Verifier and route</text>
+			<text x="188" y="101" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,202) scale(1,-1)">Public B4 checks precede ACT, CLARIFY or ABSTAIN</text>
+			<path d="M 240,85 L 240,91 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="57" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="67" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">Sandbox</text>
+			<text x="188" y="67" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">Simulated execution enforces permission and prerequisites</text>
+			<path d="M 240,51 L 240,57 Z" style="stroke: rgb(16%,32%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="16" y="23" width="447" height="27" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<text x="26" y="33" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,66) scale(1,-1)">Private evaluation</text>
+			<text x="188" y="33" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,66) scale(1,-1)">Evaluator alone reads hidden truth and scores outcomes</text>
+		</g>
+	</g>
+</svg>

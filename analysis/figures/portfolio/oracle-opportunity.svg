@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="112" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 112" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="112"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-112)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="188" y="98" style="font-family: Helvetica; font-size: 9px;fill: rgb(27%,35%,43%); stroke:none;" transform="translate(0,196) scale(1,-1)">0 to 12 supported completions</text>
+			<text x="5" y="75" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,150) scale(1,-1)">Frozen-proposal hindsight</text>
+			<rect x="188" y="72" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="72" width="20.333333333333343" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="213.33333333333334" y="74" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,148) scale(1,-1)">1</text>
+			<text x="5" y="51" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,102) scale(1,-1)">Full-menu hindsight</text>
+			<rect x="188" y="48" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="48" width="203.33333333333337" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(16%,32%,52%); fill-rule: evenodd;"/>
+			<text x="396.33333333333337" y="50" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,100) scale(1,-1)">10</text>
+			<text x="5" y="27" style="font-family: Helvetica; font-size: 9px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,54) scale(1,-1)">Public proposer + B4 replay</text>
+			<rect x="188" y="24" width="244" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+			<rect x="188" y="24" width="162.66666666666663" height="11" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,46%); fill-rule: evenodd;"/>
+			<text x="355.66666666666663" y="26" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,52) scale(1,-1)">8</text>
+		</g>
+	</g>
+</svg>

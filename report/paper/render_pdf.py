@@ -1,4 +1,5 @@
 import re
+from portfolio_figures import figures
 from html import escape
 from urllib.parse import urljoin
 from pathlib import Path
@@ -25,7 +26,7 @@ def inline(line):
     links = []
     def mark_link(match):
         label, target = match.groups()
-        base = "https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.2-publication/report/paper/"
+        base = "https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.3-research-portfolio/report/paper/"
         links.append((label, urljoin(base, target)))
         return f"LINKMARK{len(links)-1}ENDMARK"
 
@@ -39,6 +40,7 @@ def inline(line):
     return line
 
 story=[]
+charts = dict(figures())
 lines=source.read_text().splitlines()
 i=0
 while i<len(lines):
@@ -48,6 +50,9 @@ while i<len(lines):
         continue
     if line.startswith('# '):
         story.extend([Paragraph('SELECTIVEAGENT / INTEGRATED RESEARCH REPORT',styles['Caption']),Paragraph(inline(line[2:]),styles['PaperTitle']),Spacer(1,5)])
+    elif line.startswith('!['):
+        caption, path = re.fullmatch(r'!\[([^\]]+)\]\(([^)]+)\)', line).groups()
+        story.extend([charts[Path(path).stem], Paragraph(inline(caption), styles['Caption'])])
     elif line.startswith(('## ','### ')):
         story.append(Paragraph(inline(line.split(' ',1)[1]),styles['Section' if line.startswith('## ') else 'Subsection']))
     elif line.startswith('|`'):
@@ -95,5 +100,5 @@ def footer(canvas, doc):
     canvas.drawRightString(A4[0]-57,30,str(doc.page))
     canvas.restoreState()
 
-doc=SimpleDocTemplate(str(out),pagesize=A4, leftMargin=57,rightMargin=57,topMargin=56,bottomMargin=56,title='SelectiveAgent — Integrated Research Report',author='ubhranipreetish')
+doc=SimpleDocTemplate(str(out),pagesize=A4, leftMargin=57,rightMargin=57,topMargin=56,bottomMargin=56,title='SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift',author='Preetish Ubhrani')
 doc.build(story,onFirstPage=footer,onLaterPages=footer)

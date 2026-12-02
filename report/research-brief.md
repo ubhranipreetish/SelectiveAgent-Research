@@ -1,5 +1,11 @@
 # SelectiveAgent · Research brief
 
+**Preetish Ubhrani** · Independent Undergraduate Research
+
+Newton School of Technology, Rishihood University, India · December 2026
+
+[Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/) · [Browser-readable report](https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html)
+
 SelectiveAgent asks when a tool-using language model should act, clarify, or abstain as evidence becomes unreliable. The project uses one local Qwen3-4B model, synthetic scheduling and task management, deterministic replay, and evaluator-side checks for permissions and supported state changes.
 
 **Phase I · Preliminary evaluation.** On 224 sealed families and 448 cases, too few independent families supported all modeled outcomes. The fallback abstained on every case. Under combined evidence defects, it tied B4 in scheduling and had 0.0078 lower mean loss in task management. The descriptive interval included zero. Neither policy completed a shifted case.
@@ -10,4 +16,4 @@ SelectiveAgent asks when a tool-using language model should act, clarify, or abs
 
 **Phase IV · External benchmark investigation.** The AgentAbstain source review identified outcome-scoring and isolation gaps for a local-only adaptation. No external tasks ran. [Compatibility audit](../docs/PHASE_IV_FEASIBILITY.md)
 
-The contribution is a replay-based method to trace reliability failures from task feasibility through proposal generation to final selection. The study does not establish a learned-policy advantage or external generalization. AI assisted implementation and review. A separate blinded AI reviewer assessed 68 scored routes across 12 held-out families. [Audit receipt](../analysis/tables/blinded-audit.json) [Integrated report](paper/integrated-report.md) · [Reproduction guide](../release/README.md)
+The main contribution is a controlled evaluation and oracle diagnosis that identifies where achievable actions are lost. The public package includes 68 portable tests, anonymous paired outcomes and regenerable figures. The study does not establish a learned-policy advantage or external generalization. AI assisted implementation and review. A separate blinded AI reviewer assessed 68 scored routes across 12 held-out families. [Audit receipt](../analysis/tables/blinded-audit.json) [Integrated report](paper/integrated-report.md) · [Reproduction guide](../release/README.md)
