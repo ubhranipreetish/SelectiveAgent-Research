@@ -1,0 +1,27 @@
+\section{Reliability decomposition and discussion}
+The evaluator compares three nested choices under the same route eligibility and loss. The deployed policy selects a route from generated candidates. A candidate oracle picks the lowest-loss eligible route across those same candidates. A full-menu reference also considers enumerated public argument menus and the offered clarification slot. Both references include abstention. Generation gap is candidate-oracle loss minus menu-reference loss. Selection gap is deployed loss minus candidate-oracle loss. Their sum is total regret, as shown in \cref{eq:regret}. Permission denial, unavailable replies, and failed prerequisites describe causes within these scored routes. Hindsight can exploit private conditions that public features cannot reveal. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/PHASE_III_ORACLES.md}{Oracle definitions and limits}
+\begin{equation}\label{eq:regret}
+\underbrace{L_{\mathrm{policy}}-L_{\mathrm{menu}}}_{\text{total regret}}
+=
+\underbrace{L_{\mathrm{candidate}}-L_{\mathrm{menu}}}_{\text{generation gap}}
++
+\underbrace{L_{\mathrm{policy}}-L_{\mathrm{candidate}}}_{\text{selection gap}}.
+\end{equation}
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{decomposition.pdf}
+\caption{Nested oracle loss differences. Supported-completion reachability is checked separately under the same interaction budget.}
+\end{figure}
+
+The retrospective analysis locates a proposal bottleneck before policy selection: with unchanged evaluator rules, the menu search exposed nine additional supported completions. Public rules recovered most of the observed opportunity. In the repair pilot, a higher completion count raised utility in task management, while two additional incorrect scheduling outcomes outweighed its completion gain under the frozen costs.
+
+\section{Limitations and future research}
+Sparse class support left the original fitted-policy hypothesis unresolved. The one-question budget, shared synthetic templates, single local model, and bounded public action menu define the scope of the estimates. Hindsight may exploit private conditions unavailable at decision time. The 64-case repair comparison is descriptive and provides no statistical equivalence claim. Full inference replay and private oracle verification require restricted artifacts. Future work would benefit from independently authored tasks with validated state-level evaluators and enough independent families to estimate outcomes under each offered route.
+
+\section{Conclusion}
+The benchmark and nested oracles make distinct limitations measurable. The sealed study identifies where calibration support ran short. Retrospective replay identifies the opportunity available to better proposal generation. Matched retries show how additional useful completions can coexist with worse cost-sensitive reliability. Together these results support measuring solvability, proposal quality and the decision cost separately before investing in more model calls or a more complex selector.
+
+\section{Contributions and disclosure}
+Preetish Ubhrani directed the research and oversaw project decisions. AI assisted implementation, documentation and independent artifact review. A separate blinded AI reviewer assessed 68 scored routes across 24 siblings in 12 held-out families, with zero disagreements in that audit. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/tables/blinded-audit.json}{Audit receipt}

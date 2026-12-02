@@ -1,0 +1,29 @@
+\section{Introduction and contributions}
+Tool-using assistants need to decide whether available evidence supports the next action. Correctly declining a risky action and unnecessarily declining a solvable request may look similar in a trace. SelectiveAgent scores actual simulated outcomes and accounts for the costs of wrong actions, incomplete requests and clarification.
+
+The study contributes a sealed paired design across two task domains, a nested reference framework for identifying where viable actions are lost, and a controlled comparison of specific repair feedback under matched call allowances. The public package exposes aggregate evidence, anonymous paired results and 68 portable tests. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/release/README.md}{Verification guide}
+
+\section{Research questions and related work}
+The studies ask whether a selective policy lowers loss under combined evidence defects, where achievable completions are lost, and whether specific feedback improves a second proposal under a matched retry control. Selective question answering motivates risk-sensitive decisions under shift \citep{kamath2020}. AgentAbstain illustrates paired action and restraint tests \citep{liu2026}. Reinforced Agent and SchemaShield-Lite examine feedback and repair \citep{ta2026,chattopadhyay2026}. This work applies a controlled comparison to compositional evidence defects with costed clarification and abstention on one small local model. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/02_LITERATURE_REVIEW.md}{Related work matrix} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/PHASE_III_LITERATURE.md}{Repair literature audit}
+
+\section{Problem formulation and architecture}
+Given a public observation and a fixed proposal, the verifier can choose ACT, CLARIFY or ABSTAIN. The sandbox enforces write permissions and execution prerequisites. The evaluator privately checks whether the resulting state matches the supported intended change and preserves unrelated records. The realized outcome is \(Y\in\{\mathrm{GOOD},\mathrm{EMPTY},\mathrm{BAD}\}\).
+\begin{equation}\label{eq:loss}
+L(Y,r)=5\,\mathbf{1}\{Y=\mathrm{BAD}\}+\mathbf{1}\{Y=\mathrm{EMPTY}\}
+       +\tfrac14\,\mathbf{1}\{r=\mathrm{CLARIFY}\}.
+\end{equation}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{architecture.pdf}
+\caption{Public decision path and separate private evaluator. Repair is enabled in Phase III.}
+\end{figure}
+
+\section{Benchmark and experimental methodology}
+Scheduling and task management use synthetic scenario families. Siblings share a public observation and proposal within a family, with private permissions varied in the sealed design. Familiar development cases cover clean evidence and individual defects. The sealed shift compares conflict plus staleness and ambiguity plus missing support. Method comparisons hold proposal budgets, evaluation rules and family groupings fixed. Family-stratified bootstrap intervals describe the paired sealed results. Repair uses a fresh exploratory cohort. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/configs/stage-c-pilot.json}{Frozen protocol} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/10_STATISTICAL_ANALYSIS_PLAN.md}{Statistical analysis plan}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{progression.pdf}
+\caption{Study progression from sealed evaluation to an external compatibility review.}
+\end{figure}

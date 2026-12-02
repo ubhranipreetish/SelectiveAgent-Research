@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb,booktabs,graphicx,float,microtype,tabularx,array}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[section]{placeins}
+\usepackage{xcolor}
+\definecolor{researchblue}{HTML}{245775}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=researchblue,citecolor=researchblue,urlcolor=researchblue,
+  pdftitle={SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift},
+  pdfauthor={Preetish Ubhrani},pdfsubject={Independent undergraduate technical report}]{hyperref}
+\usepackage{cleveref}
+\usepackage{bookmark}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{2em}
+\graphicspath{{figures/}}
+\title{\bfseries SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift\\[4pt]
+\large An Empirical Study of Selective Decision-Making, Action Generation and Inference-Time Repair}
+\author{\textbf{Preetish Ubhrani}\\
+\small Independent Undergraduate Research\\
+\small Newton School of Technology, Rishihood University, India\\
+\small \href{https://github.com/ubhranipreetish}{GitHub} \quad
+\href{https://ubhranipreetish.github.io/SelectiveAgent-Research/}{Project website}}
+\date{December 2, 2026}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\input{sections/design}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/reproducibility}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,95 @@
+\section{Sealed selective decision-making evaluation}
+The study fixed the local Qwen3-4B proposer and compared SelectiveAgent with a deterministic public-evidence verifier, B4. A family shared one public observation and proposal across two siblings with different hidden write permissions. Scheduling and task management each contributed five familiar conditions and two shifted conditions combining conflict with staleness or target ambiguity with missing support. The evaluator tested supported completion and imposed hard checks on permission and execution prerequisites. Costs were 0 for a supported completion, 1 for an incomplete outcome, 5 for an incorrect or unsupported outcome, and 0.25 extra for a clarification.
+
+Using the realized loss in \cref{eq:loss}, the locked study included 224 families and 448 cases. All four modeled branch-by-domain combinations fell below the prespecified fitting and calibration support floors. The add-one prior fallback therefore abstained on every case. The table shows the separate shifted contrasts, each based on 32 families and 64 cases.
+
+
+\begin{table}[!htbp]\small
+\caption{Shifted decision loss and paired descriptive uncertainty.}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Domain & Fallback loss & B4 loss & Fallback minus B4 & 95\% descriptive interval \\
+\midrule
+Scheduling & 1.0000 & 1.0000 & 0.0000 & [0.0000, 0.0000] \\
+Task management & 1.0000 & 1.0078 & \ensuremath{-}0.0078 & [\ensuremath{-}0.0234, 0.0000] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{sealed-loss.pdf}
+\caption{Shifted loss comparison. Each domain contains 64 shifted cases. Values beside each domain show fallback and B4 mean losses.}
+\end{figure}
+
+The paired bootstrap resampled families within condition. Every observed shifted scheduling family difference was zero, so the interval for that cohort collapses. Neither policy completed a shifted case. The small task-management loss difference reflects avoided clarification costs in this sample. Evidence for the original joint hypothesis remains unresolved because the intended selector was never fitted. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/report/paper/report.md}{Phase I report} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/figures/paired-loss.svg}{Paired loss figure} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/tables/sealed-summary.json}{Aggregate results}
+
+\section{Oracle diagnosis of completion opportunity}
+Retrospective replay separates three sources of failure. Hindsight using the frozen proposals reached \textbf{1 of 128} supported completions. Exhaustive search of the defined action menu and eligible routes reached \textbf{10 of 128}. A scripted public-evidence proposer paired with B4 reached \textbf{8 of 128} when replayed retrospectively on those same worlds.
+
+
+\begin{table}[H]\small
+\caption{Retrospective supported completion by domain and condition.}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Domain & Condition & Cases & Frozen-proposal hindsight & Full-menu hindsight & Scripted public proposer + B4 \\
+\midrule
+Scheduling & Conflict + staleness & 32 & 0 & 5 & 4 \\
+Scheduling & Ambiguity + missing support & 32 & 0 & 0 & 0 \\
+Task management & Conflict + staleness & 32 & 1 & 5 & 4 \\
+Task management & Ambiguity + missing support & 32 & 0 & 0 & 0 \\
+Both domains & All shifted cases & 128 & 1 & 10 & 8 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\begin{figure}[H]
+\centering
+\includegraphics[width=.94\linewidth]{oracle-opportunity.pdf}
+\caption{Supported completions across 128 shifted cases. Blue shows hindsight references. Teal shows retrospective replay with a public proposer and B4.}
+\end{figure}
+
+All menu-reachable cases came from conflict plus staleness, five per domain. For ambiguity plus missing support, neither domain had a reachable completion under the one-question interaction budget. These counts depend on the simulator, available action menu, and interaction budget. The hindsight columns use evaluator-side information. The scripted comparison used public information and was replayed retrospectively. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/tables/phase-i-diagnosis.json}{Phase II diagnosis table}
+
+A 480-family structural analysis found at most two CLARIFY-BAD families per domain in each fit and calibration split of the larger two-branch design. The prespecified floors were ten and five respectively. The ACT-only design passed optimistic support checks, but had zero hindsight headroom over B4 when clarification was fixed, conditional on the scripted proposals used for the comparison. Those screens justified stopping both configurations before inference or a new holdout. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/report/appendices/phase-i-failure-diagnosis.md}{Failure diagnosis} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/PHASE_II_PROTOCOL.md}{Phase II stop decision}
+
+\section{Matched inference-time repair pilot}
+A fresh disposable pilot used 32 independent families and 64 cases across the same two domains. Both retry methods shared the initial local-model proposal, public retry trigger, one additional call per triggered family, output limit, candidate selector, and final verification. Count-aware generic retry received neutral labels revealing the number of flagged defects. Guided retry received the specific public defect codes. This isolates the incremental value of defect specificity under a count-aware control. Actual token use differed slightly and was recorded.
+
+Both methods retried 28 families. Three task-management families produced different raw retry responses. Deployed routes, outcomes, and realized losses still matched on all 64 cases. The deterministic public-evidence proposer completed 22 of 32 cases per domain with zero incorrect outcomes and reached the observed environmental completion ceiling.
+
+
+\begin{table}[!htbp]\small
+\caption{Outcomes and realized loss in the matched repair pilot.}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Domain & Proposal method & Supported completions & Incorrect outcomes & Mean loss \\
+\midrule
+Scheduling & Initial proposal & 11 & 2 & 1.000000 \\
+Scheduling & Count-aware retry or guided repair & 13 & 4 & 1.156250 \\
+Scheduling & Deterministic public-evidence proposer & 22 & 0 & 0.406250 \\
+Task management & Initial proposal & 11 & 0 & 0.796875 \\
+Task management & Count-aware retry or guided repair & 15 & 0 & 0.703125 \\
+Task management & Deterministic public-evidence proposer & 22 & 0 & 0.406250 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{retry-outcomes.pdf}
+\caption{Supported completions and incorrect outcomes. Each row summarizes 32 cases per domain. Both retry arms match.}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{retry-loss.pdf}
+\caption{Realized mean loss on 32 cases per domain. Lower is better.}
+\end{figure}
+
+The additional call improved useful completion in both domains. Scheduling also accrued more incorrect outcomes, so its average loss rose. Task management retained zero incorrect outcomes and improved mean loss. The comparison is descriptive and concerns this disposable pilot. The anonymous paired table makes the exact route, outcome, and loss tie independently checkable. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/tables/phase-iii-paired.tsv}{Paired rows} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/analysis/scripts/verify_phase_iii_pairs.py}{Verifier}
+
+Across both domains, generic retries used 7,198 input and 2,181 output tokens. Guided retries used 7,229 input and 2,166 output tokens. This comparison holds call allowances equal and records the residual token difference. The observed tie quantifies the incremental effect of specific defect feedback on this pilot cohort. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/PHASE_III_PILOT_PLAN.md}{Pilot design} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/report/appendices/phase-iii-repair-feasibility.md}{Paired audit and stop decision}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.94\linewidth]{retry-budget.pdf}
+\caption{Input and output tokens summed over 28 retries per arm across both domains.}
+\end{figure}

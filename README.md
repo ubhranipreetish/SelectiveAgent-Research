@@ -4,7 +4,7 @@
 
 Newton School of Technology, Rishihood University, India · December 2026
 
-[Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/) · [Read the academic report](https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html) · [PDF and release artifacts](https://github.com/ubhranipreetish/SelectiveAgent-Research/releases/tag/v1.3-research-portfolio) · [Research brief](report/research-brief.md)
+[Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/) · [Read the academic report](https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html) · [PDF and release artifacts](https://github.com/ubhranipreetish/SelectiveAgent-Research/releases/tag/v1.4-latex-report) · [Research brief](report/research-brief.md)
 
 ## Research contributions
 
@@ -32,6 +32,6 @@ With Python 3.12, run this command from a clone or extracted release ZIP:
 sh release/verify_portable.sh
 ```
 
-The command runs 68 tests, checks Phase II and III receipts and regenerates the audited figures. The [reproduction guide](release/README.md) covers restricted replay and presentation builds. Cite the independent technical report using [CITATION.cff](CITATION.cff) or the [website BibTeX](https://ubhranipreetish.github.io/SelectiveAgent-Research/#reproduce).
+The command runs 68 tests, checks Phase II and III receipts and regenerates the audited figures. The [reproduction guide](release/README.md) covers restricted replay and the [LaTeX build](report/paper/README.md). Cite the independent technical report using [CITATION.cff](CITATION.cff) or the [website BibTeX](https://ubhranipreetish.github.io/SelectiveAgent-Research/#reproduce).
 
 Preetish Ubhrani directed the research and oversaw the project. AI assisted implementation, documentation and independent artifact review. Original software and associated documentation are [MIT licensed](LICENSE). [Third-party attributions](release/PUBLICATION.md)

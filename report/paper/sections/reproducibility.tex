@@ -1,0 +1,21 @@
+\section{Reproducibility}
+The portable package includes implementation, tests, released aggregates, independently regenerable figures, and anonymous Phase III result pairs. The verification command reconstructs the matched retry comparisons. From the extracted archive root, run the portable verifier with Python~3.12:
+\begin{verbatim}
+sh release/verify_portable.sh
+\end{verbatim}
+The release archive contains the evidence at these paths:
+\begin{itemize}
+  \item Phase I results: \path{analysis/tables/sealed-summary.json}
+  \item Phase II diagnosis: \path{analysis/tables/phase-i-diagnosis.json}
+  \item Phase III paired cases: \path{analysis/tables/phase-iii-paired.tsv}
+\end{itemize}
+Full replay of restricted evaluator runs requires the original local artifacts.
+
+The Phase III run can be reproduced with its original source tree and restricted caches as described in the release guide.
+
+
+\href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/release/README.md}{Reproduction guide} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/report/appendices/integrated-claims.tsv}{Claims ledger} · \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/report/figures/architecture.md}{Architecture detail}
+
+\appendix
+\section{External feasibility review}
+AgentAbstain provided an independently authored comparison candidate. Its trace check verifies successful critical tool names. Argument correctness, resulting state and explicit abstention require further validation. The official terminal scoring uses a separate judge. Phase IV ended at pinned source and compatibility review. No external benchmark tasks ran. \href{https://github.com/ubhranipreetish/SelectiveAgent-Research/blob/v1.4-latex-report/docs/PHASE_IV_FEASIBILITY.md}{Compatibility audit}

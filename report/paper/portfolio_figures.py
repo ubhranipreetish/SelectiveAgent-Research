@@ -2,7 +2,8 @@
 import json
 from pathlib import Path
 
-from reportlab.graphics import renderSVG
+from reportlab.graphics import renderPDF, renderSVG
+from reportlab import rl_config
 from reportlab.graphics.shapes import Drawing, Line, Polygon, Rect, String
 from reportlab.lib.colors import HexColor
 
@@ -117,5 +118,7 @@ def figures():
 
 
 if __name__ == "__main__":
+    rl_config.invariant = 1
     for name, drawing in figures():
         renderSVG.drawToFile(drawing, str(ROOT / "analysis/figures/portfolio" / f"{name}.svg"))
+        renderPDF.drawToFile(drawing, str(ROOT / "report/paper/figures" / f"{name}.pdf"))

@@ -45,12 +45,14 @@ AgentAbstain source and dataset were inspected by reference, and their upstream 
 
 ## Presentation build
 
-Version 1.3 adds a browser-readable report and eight figures derived from the published aggregates or the documented experimental design. From the repository root, use Python 3.12 and ReportLab 4.4.9 for the figure and PDF commands.
+The presentation release adds a browser-readable report and eight figures derived from the published aggregates or the documented experimental design. From the repository root, use Python 3.12 and ReportLab 4.4.9 for the figure command and Tectonic 0.17.0 for the PDF.
 
 ```sh
 python3 -B report/paper/portfolio_figures.py
-python3 -B report/paper/render_pdf.py
+sh report/paper/build.sh
 python3 -B site/build.py
 ```
 
 The HTML build uses the standard library. GitHub Pages serves the root with no Jekyll build. [Research website](https://ubhranipreetish.github.io/SelectiveAgent-Research/)
+
+See the [LaTeX build guide](../report/paper/README.md) for source layout and the pinned bundle.

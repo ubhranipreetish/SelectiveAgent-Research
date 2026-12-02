@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TITLE = "SelectiveAgent: Investigating Autonomous Agent Reliability Under Evidence Shift"
 SUBTITLE = "An Empirical Study of Selective Decision-Making, Action Generation and Inference-Time Repair"
 REPO = "https://github.com/ubhranipreetish/SelectiveAgent-Research"
-TAG = "v1.3-research-portfolio"
+TAG = "v1.4-latex-report"
 PORTFOLIO = "https://preetish-ubhrani-portfolio.vercel.app/"
 PDF = "report/paper/integrated-report.pdf"
 REPORT = ROOT / "report/paper/integrated-report.md"
@@ -126,7 +126,7 @@ def index():
   year = {{2026}},
   month = dec,
   type = {{Independent technical report}},
-  note = {{Version 1.3}},
+  note = {{Version 1.4}},
   url = {{https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html}}
 }}</code></pre></main>""", "Academic research portfolio and browser-readable report for SelectiveAgent")
 

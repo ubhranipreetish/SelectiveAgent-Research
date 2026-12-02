@@ -1,6 +1,6 @@
 # Start here
 
-SelectiveAgent asks when a local tool-using model should act, clarify, abstain, or repair its proposal under incomplete or conflicting evidence. The work uses state-based scoring in synthetic scheduling and task management. [Academic report](report/paper/integrated-report.pdf) · [One-page brief](report/research-brief.md) · [Architecture](report/figures/architecture.md)
+SelectiveAgent asks when a local tool-using model should act, clarify, abstain, or repair its proposal under incomplete or conflicting evidence. The work uses state-based scoring in synthetic scheduling and task management. [Read online](https://ubhranipreetish.github.io/SelectiveAgent-Research/research-report.html) · [Academic report](report/paper/integrated-report.pdf) · [One-page brief](report/research-brief.md) · [Architecture](report/figures/architecture.md)
 
 | Phase | Main finding |
 |---|---|
